@@ -8,6 +8,7 @@ Ce dépôt est **public** : n'y mettre que du contenu destiné aux clients du ma
 - `index.html` : le lecteur (autonome, aucune dépendance externe). Compatible avec le navigateur Tizen 6.5 / 7 (Chromium 85+) : pas de `?.` ni de `??`.
 - `playlist.json` : ce qui passe à l'écran.
 - `media/` : vidéos MP4 (H.264, 1920 x 1080, sans son, 30 Mo maximum par fichier, idéalement 5 à 20 Mo) et images JPG/PNG.
+  - **Obligatoire : MP4 fragmenté.** Le navigateur de l'écran (Tizen 6.5, SamsungBrowser 5.0 / Chrome 85) ne lit pas une vidéo depuis une URL `blob:` ; le lecteur la lui passe par Media Source, ce qui exige un MP4 fragmenté, H.264 niveau 4.1 au plus. Conversion : `ffmpeg -i source.mp4 -an -c:v libx264 -preset veryfast -crf 23 -maxrate 4M -bufsize 8M -pix_fmt yuv420p -profile:v high -level 4.1 -r 25 -movflags frag_keyframe+empty_moov+default_base_moof media/nom.mp4` (ou `-c:v copy` si la source est déjà en H.264 ≤ 4.1). `build.py` ajoute tout seul le `codec` lu dans le fichier. Un film non fragmenté est lu en direct depuis le site (plus de bande passante) ou sauté.
 - `fonts/` : Barlow et Barlow Condensed (SIL Open Font License 1.1).
 
 ## playlist.json
@@ -36,7 +37,7 @@ Champs de chaque élément de `items` :
 - Une promotion est validée par Damien avant publication. Mettre `from` / `to` pour qu'elle s'arrête toute seule.
 
 ## Contrôle
-- `?debug=1` : bandeau d'état (version, vidéos en mémoire, erreurs).
+- `?debug=1` : bandeau d'état (version, vidéos en mémoire, erreurs). Activable à distance par `"debug": true` dans `content/config.json` (puis `build.py`) : pratique pour faire photographier l'écran ; « mse lu » = film lu depuis la mémoire, « direct lu » = lu depuis le site.
 - `?item=N` : affiche seulement l'élément N (aperçu d'une slide).
 - Un élément en erreur (fichier absent, vidéo illisible) est sauté automatiquement.
 
