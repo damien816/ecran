@@ -1,5 +1,5 @@
 {
- "version": "2026-11-26 17:14",
+ "version": "2026-11-26 17:37",
  "player": "1.1",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -97,10 +97,464 @@
   },
   {
    "type": "video",
+   "id": "nike-rip-the-script",
+   "brand": "Nike",
+   "src": "media/nike-rip-the-script-trailer.mp4",
+   "source": "Nike « Rip the Script », bande-annonce 16:9, about.nike.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26"
+  },
+  {
+   "type": "scores",
+   "id": "l1-prog",
+   "eyebrow": "Ligue 1",
+   "title": "Le programme",
+   "when": "Du 27 au 29 novembre",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Brest",
+     "away": "Paris FC",
+     "time": "ven."
+    },
+    {
+     "home": "Angers",
+     "away": "Lens",
+     "time": "sam."
+    },
+    {
+     "home": "Le Havre",
+     "away": "Strasbourg",
+     "time": "sam."
+    },
+    {
+     "home": "Le Mans",
+     "away": "Lille",
+     "time": "sam."
+    },
+    {
+     "home": "Nice",
+     "away": "Troyes",
+     "time": "sam."
+    },
+    {
+     "home": "Paris SG",
+     "away": "Lorient",
+     "time": "sam."
+    },
+    {
+     "home": "Auxerre",
+     "away": "Marseille",
+     "time": "dim."
+    },
+    {
+     "home": "Toulouse",
+     "away": "Rennes",
+     "time": "dim."
+    },
+    {
+     "home": "Lyon",
+     "away": "Monaco",
+     "time": "dim."
+    }
+   ],
+   "to": "2026-11-29"
+  },
+  {
+   "type": "scores",
+   "id": "l1-res",
+   "eyebrow": "Ligue 1",
+   "title": "Les derniers résultats",
+   "when": "Du 20 au 22 novembre",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Nice",
+     "away": "Paris SG",
+     "hs": 2,
+     "as": 3
+    },
+    {
+     "home": "Marseille",
+     "away": "Le Mans",
+     "hs": 2,
+     "as": 3
+    },
+    {
+     "home": "Lille",
+     "away": "Lyon",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "home": "Lens",
+     "away": "Toulouse",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "home": "Monaco",
+     "away": "Auxerre",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "home": "Strasbourg",
+     "away": "Brest",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "home": "Paris FC",
+     "away": "Angers",
+     "hs": 4,
+     "as": 0
+    },
+    {
+     "home": "Lorient",
+     "away": "Rennes",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "home": "Troyes",
+     "away": "Le Havre",
+     "hs": 3,
+     "as": 1
+    }
+   ],
+   "to": "2026-11-29"
+  },
+  {
+   "type": "video",
+   "id": "adidas-predator-f50",
+   "brand": "adidas",
+   "src": "media/adidas-predator-vs-f50-30s.mp4",
+   "source": "adidas « Predator vs F50 / Choose a Side », 30 s 16:9 sans sous-titres, news.adidas.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26"
+  },
+  {
+   "type": "scores",
+   "id": "ldc-res",
+   "eyebrow": "Ligue des champions",
+   "title": "Les résultats",
+   "when": "Mercredi 25 novembre",
+   "bg": "#0b1640",
+   "accent": "#4fc3ff",
+   "accentInk": "#071027",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Lille",
+     "away": "Bayern Munich",
+     "hs": 2,
+     "as": 1,
+     "hl": true
+    },
+    {
+     "home": "Paris SG",
+     "away": "AS Rome",
+     "hs": 2,
+     "as": 2,
+     "hl": true
+    },
+    {
+     "home": "Club Bruges",
+     "away": "Liverpool",
+     "hs": 0,
+     "as": 3
+    },
+    {
+     "home": "Inter Milan",
+     "away": "VfB Stuttgart",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "Atlético Madrid",
+     "away": "Viking FK",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "Sporting CP",
+     "away": "Manchester United",
+     "hs": 2,
+     "as": 2
+    },
+    {
+     "home": "Sabah",
+     "away": "FC Barcelone",
+     "hs": 1,
+     "as": 4
+    },
+    {
+     "home": "Slavia Prague",
+     "away": "Villarreal",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "home": "Shakhtar Donetsk",
+     "away": "Fenerbahçe",
+     "hs": 0,
+     "as": 1
+    }
+   ],
+   "to": "2026-12-07"
+  },
+  {
+   "type": "fixture",
+   "id": "affiche-om",
+   "eyebrow": "Ligue 1 · ce week-end",
+   "home": "Auxerre",
+   "away": "Marseille",
+   "homeColor": "#1f4fa3",
+   "awayColor": "#2faee0",
+   "date": "Dimanche 29 novembre",
+   "bg": "#071a3d",
+   "accent": "#2faee0",
+   "duration": 10,
+   "to": "2026-11-29"
+  },
+  {
+   "type": "video",
+   "id": "puma-portugal",
+   "brand": "Puma",
+   "src": "media/puma-portugal-por-amor-60s.mp4",
+   "source": "Puma « Por Amor à Camisola » (Portugal), 60 s 16:9, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26"
+  },
+  {
+   "type": "scores",
+   "id": "l1-prog",
+   "eyebrow": "Ligue 1",
+   "title": "Le programme",
+   "when": "Du 27 au 29 novembre",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Brest",
+     "away": "Paris FC",
+     "time": "ven."
+    },
+    {
+     "home": "Angers",
+     "away": "Lens",
+     "time": "sam."
+    },
+    {
+     "home": "Le Havre",
+     "away": "Strasbourg",
+     "time": "sam."
+    },
+    {
+     "home": "Le Mans",
+     "away": "Lille",
+     "time": "sam."
+    },
+    {
+     "home": "Nice",
+     "away": "Troyes",
+     "time": "sam."
+    },
+    {
+     "home": "Paris SG",
+     "away": "Lorient",
+     "time": "sam."
+    },
+    {
+     "home": "Auxerre",
+     "away": "Marseille",
+     "time": "dim."
+    },
+    {
+     "home": "Toulouse",
+     "away": "Rennes",
+     "time": "dim."
+    },
+    {
+     "home": "Lyon",
+     "away": "Monaco",
+     "time": "dim."
+    }
+   ],
+   "to": "2026-11-29"
+  },
+  {
+   "type": "scores",
+   "id": "l1-res",
+   "eyebrow": "Ligue 1",
+   "title": "Les derniers résultats",
+   "when": "Du 20 au 22 novembre",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Nice",
+     "away": "Paris SG",
+     "hs": 2,
+     "as": 3
+    },
+    {
+     "home": "Marseille",
+     "away": "Le Mans",
+     "hs": 2,
+     "as": 3
+    },
+    {
+     "home": "Lille",
+     "away": "Lyon",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "home": "Lens",
+     "away": "Toulouse",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "home": "Monaco",
+     "away": "Auxerre",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "home": "Strasbourg",
+     "away": "Brest",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "home": "Paris FC",
+     "away": "Angers",
+     "hs": 4,
+     "as": 0
+    },
+    {
+     "home": "Lorient",
+     "away": "Rennes",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "home": "Troyes",
+     "away": "Le Havre",
+     "hs": 3,
+     "as": 1
+    }
+   ],
+   "to": "2026-11-29"
+  },
+  {
+   "type": "video",
    "id": "its-engages-foot",
    "brand": "Intersport",
    "src": "media/intersport-engages-foot-15s.mp4",
    "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
+   "from": "2026-11-26"
+  },
+  {
+   "type": "scores",
+   "id": "ldc-res",
+   "eyebrow": "Ligue des champions",
+   "title": "Les résultats",
+   "when": "Mercredi 25 novembre",
+   "bg": "#0b1640",
+   "accent": "#4fc3ff",
+   "accentInk": "#071027",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Lille",
+     "away": "Bayern Munich",
+     "hs": 2,
+     "as": 1,
+     "hl": true
+    },
+    {
+     "home": "Paris SG",
+     "away": "AS Rome",
+     "hs": 2,
+     "as": 2,
+     "hl": true
+    },
+    {
+     "home": "Club Bruges",
+     "away": "Liverpool",
+     "hs": 0,
+     "as": 3
+    },
+    {
+     "home": "Inter Milan",
+     "away": "VfB Stuttgart",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "Atlético Madrid",
+     "away": "Viking FK",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "Sporting CP",
+     "away": "Manchester United",
+     "hs": 2,
+     "as": 2
+    },
+    {
+     "home": "Sabah",
+     "away": "FC Barcelone",
+     "hs": 1,
+     "as": 4
+    },
+    {
+     "home": "Slavia Prague",
+     "away": "Villarreal",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "home": "Shakhtar Donetsk",
+     "away": "Fenerbahçe",
+     "hs": 0,
+     "as": 1
+    }
+   ],
+   "to": "2026-12-07"
+  },
+  {
+   "type": "fixture",
+   "id": "affiche-om",
+   "eyebrow": "Ligue 1 · ce week-end",
+   "home": "Auxerre",
+   "away": "Marseille",
+   "homeColor": "#1f4fa3",
+   "awayColor": "#2faee0",
+   "date": "Dimanche 29 novembre",
+   "bg": "#071a3d",
+   "accent": "#2faee0",
+   "duration": 10,
+   "to": "2026-11-29"
+  },
+  {
+   "type": "video",
+   "id": "puma-be-the-future",
+   "brand": "Puma",
+   "src": "media/puma-be-the-future.mp4",
+   "source": "Puma « Be the Future », film vertical recadré 16:9 sur fond flou, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
    "from": "2026-11-26"
   },
   {
