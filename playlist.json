@@ -1,5 +1,5 @@
 {
- "version": "2026-11-26 18:08",
+ "version": "2026-11-26 18:30",
  "player": "1.3",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -13,88 +13,36 @@
  "debug": true,
  "items": [
   {
-   "type": "scores",
-   "id": "ldc-res",
-   "eyebrow": "Ligue des champions",
-   "title": "Les résultats",
-   "when": "Mercredi 25 novembre",
-   "bg": "#0b1640",
-   "accent": "#4fc3ff",
-   "accentInk": "#071027",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Lille",
-     "away": "Bayern Munich",
-     "hs": 2,
-     "as": 1,
-     "hl": true
-    },
-    {
-     "home": "Paris SG",
-     "away": "AS Rome",
-     "hs": 2,
-     "as": 2,
-     "hl": true
-    },
-    {
-     "home": "Club Bruges",
-     "away": "Liverpool",
-     "hs": 0,
-     "as": 3
-    },
-    {
-     "home": "Inter Milan",
-     "away": "VfB Stuttgart",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "home": "Atlético Madrid",
-     "away": "Viking FK",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "home": "Sporting CP",
-     "away": "Manchester United",
-     "hs": 2,
-     "as": 2
-    },
-    {
-     "home": "Sabah",
-     "away": "FC Barcelone",
-     "hs": 1,
-     "as": 4
-    },
-    {
-     "home": "Slavia Prague",
-     "away": "Villarreal",
-     "hs": 0,
-     "as": 1
-    },
-    {
-     "home": "Shakhtar Donetsk",
-     "away": "Fenerbahçe",
-     "hs": 0,
-     "as": 1
-    }
-   ],
-   "to": "2026-12-07"
+   "type": "fixture",
+   "id": "affiche-om",
+   "eyebrow": "Ligue Europa · ce soir",
+   "home": "Marseille",
+   "away": "Levski Sofia",
+   "homeColor": "#2faee0",
+   "awayColor": "#1d4fa0",
+   "date": "Jeudi 26 novembre · 18h45",
+   "place": "Phase de ligue · 5e journée",
+   "bg": "#1a1030",
+   "accent": "#ff8a1f",
+   "accentInk": "#1a1030",
+   "duration": 10,
+   "to": "2026-11-26"
   },
   {
    "type": "fixture",
-   "id": "affiche-om",
-   "eyebrow": "Ligue 1 · ce week-end",
-   "home": "Auxerre",
-   "away": "Marseille",
-   "homeColor": "#1f4fa3",
-   "awayColor": "#2faee0",
-   "date": "Dimanche 29 novembre",
-   "bg": "#071a3d",
-   "accent": "#2faee0",
+   "id": "affiche-ol",
+   "eyebrow": "Ligue Europa · ce soir",
+   "home": "Lyon",
+   "away": "Lillestrøm",
+   "homeColor": "#da291c",
+   "awayColor": "#ffd200",
+   "date": "Jeudi 26 novembre · 21h00",
+   "place": "Phase de ligue · 5e journée",
+   "bg": "#1a1030",
+   "accent": "#ff8a1f",
+   "accentInk": "#1a1030",
    "duration": 10,
-   "to": "2026-11-29"
+   "to": "2026-11-26"
   },
   {
    "type": "video",
@@ -108,144 +56,7 @@
   },
   {
    "type": "scores",
-   "id": "l1-prog",
-   "eyebrow": "Ligue 1",
-   "title": "Le programme",
-   "when": "Du 27 au 29 novembre",
-   "bg": "#101a2c",
-   "accent": "#ffd400",
-   "accentInk": "#101a2c",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Brest",
-     "away": "Paris FC",
-     "time": "ven."
-    },
-    {
-     "home": "Angers",
-     "away": "Lens",
-     "time": "sam."
-    },
-    {
-     "home": "Le Havre",
-     "away": "Strasbourg",
-     "time": "sam."
-    },
-    {
-     "home": "Le Mans",
-     "away": "Lille",
-     "time": "sam."
-    },
-    {
-     "home": "Nice",
-     "away": "Troyes",
-     "time": "sam."
-    },
-    {
-     "home": "Paris SG",
-     "away": "Lorient",
-     "time": "sam."
-    },
-    {
-     "home": "Auxerre",
-     "away": "Marseille",
-     "time": "dim."
-    },
-    {
-     "home": "Toulouse",
-     "away": "Rennes",
-     "time": "dim."
-    },
-    {
-     "home": "Lyon",
-     "away": "Monaco",
-     "time": "dim."
-    }
-   ],
-   "to": "2026-11-29"
-  },
-  {
-   "type": "scores",
-   "id": "l1-res",
-   "eyebrow": "Ligue 1",
-   "title": "Les derniers résultats",
-   "when": "Du 20 au 22 novembre",
-   "bg": "#101a2c",
-   "accent": "#ffd400",
-   "accentInk": "#101a2c",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Nice",
-     "away": "Paris SG",
-     "hs": 2,
-     "as": 3
-    },
-    {
-     "home": "Marseille",
-     "away": "Le Mans",
-     "hs": 2,
-     "as": 3
-    },
-    {
-     "home": "Lille",
-     "away": "Lyon",
-     "hs": 0,
-     "as": 1
-    },
-    {
-     "home": "Lens",
-     "away": "Toulouse",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "home": "Monaco",
-     "away": "Auxerre",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "home": "Strasbourg",
-     "away": "Brest",
-     "hs": 0,
-     "as": 1
-    },
-    {
-     "home": "Paris FC",
-     "away": "Angers",
-     "hs": 4,
-     "as": 0
-    },
-    {
-     "home": "Lorient",
-     "away": "Rennes",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "home": "Troyes",
-     "away": "Le Havre",
-     "hs": 3,
-     "as": 1
-    }
-   ],
-   "to": "2026-11-29"
-  },
-  {
-   "type": "video",
-   "id": "adidas-predator-f50",
-   "brand": "adidas",
-   "src": "media/adidas-predator-vs-f50-30s.mp4",
-   "source": "adidas « Predator vs F50 / Choose a Side », 30 s 16:9 sans sous-titres, news.adidas.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26",
-   "duration": 33,
-   "codec": "avc1.640029"
-  },
-  {
-   "type": "scores",
-   "id": "ldc-res",
+   "id": "ldc-res-mer",
    "eyebrow": "Ligue des champions",
    "title": "Les résultats",
    "when": "Mercredi 25 novembre",
@@ -269,22 +80,16 @@
      "hl": true
     },
     {
+     "home": "Sabah",
+     "away": "FC Barcelone",
+     "hs": 1,
+     "as": 4
+    },
+    {
      "home": "Club Bruges",
      "away": "Liverpool",
      "hs": 0,
      "as": 3
-    },
-    {
-     "home": "Inter Milan",
-     "away": "VfB Stuttgart",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "home": "Atlético Madrid",
-     "away": "Viking FK",
-     "hs": 2,
-     "as": 0
     },
     {
      "home": "Sporting CP",
@@ -293,10 +98,16 @@
      "as": 2
     },
     {
-     "home": "Sabah",
-     "away": "FC Barcelone",
-     "hs": 1,
-     "as": 4
+     "home": "Inter Milan",
+     "away": "Stuttgart",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "Atlético Madrid",
+     "away": "Viking",
+     "hs": 2,
+     "as": 0
     },
     {
      "home": "Slavia Prague",
@@ -311,21 +122,208 @@
      "as": 1
     }
    ],
-   "to": "2026-12-07"
+   "to": "2026-12-02"
   },
   {
-   "type": "fixture",
-   "id": "affiche-om",
-   "eyebrow": "Ligue 1 · ce week-end",
-   "home": "Auxerre",
-   "away": "Marseille",
-   "homeColor": "#1f4fa3",
-   "awayColor": "#2faee0",
-   "date": "Dimanche 29 novembre",
-   "bg": "#071a3d",
-   "accent": "#2faee0",
-   "duration": 10,
-   "to": "2026-11-29"
+   "type": "scores",
+   "id": "ldc-res-mar",
+   "eyebrow": "Ligue des champions",
+   "title": "Les résultats",
+   "when": "Mardi 24 novembre",
+   "bg": "#0b1640",
+   "accent": "#4fc3ff",
+   "accentInk": "#071027",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Leipzig",
+     "away": "Lens",
+     "hs": 3,
+     "as": 1,
+     "hl": true
+    },
+    {
+     "home": "Real Madrid",
+     "away": "PSV Eindhoven",
+     "hs": 5,
+     "as": 1
+    },
+    {
+     "home": "Arsenal",
+     "away": "Dortmund",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "home": "Manchester City",
+     "away": "Naples",
+     "hs": 2,
+     "as": 2
+    },
+    {
+     "home": "Feyenoord",
+     "away": "FC Porto",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "home": "Galatasaray",
+     "away": "Aston Villa",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "home": "Slovan Bratislava",
+     "away": "Betis Séville",
+     "hs": 0,
+     "as": 2
+    },
+    {
+     "home": "Côme",
+     "away": "AEK Athènes",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "home": "Bodø/Glimt",
+     "away": "LASK",
+     "hs": 1,
+     "as": 0
+    }
+   ],
+   "to": "2026-12-01"
+  },
+  {
+   "type": "video",
+   "id": "adidas-predator-f50",
+   "brand": "adidas",
+   "src": "media/adidas-predator-vs-f50-30s.mp4",
+   "source": "adidas « Predator vs F50 / Choose a Side », 30 s 16:9 sans sous-titres, news.adidas.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26",
+   "duration": 33,
+   "codec": "avc1.640029"
+  },
+  {
+   "type": "scores",
+   "id": "le-prog",
+   "eyebrow": "Ligue Europa",
+   "title": "Ce soir",
+   "when": "Jeudi 26 novembre",
+   "bg": "#1a1030",
+   "accent": "#ff8a1f",
+   "accentInk": "#1a1030",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Marseille",
+     "away": "Levski Sofia",
+     "time": "18h45",
+     "hl": true
+    },
+    {
+     "home": "Lyon",
+     "away": "Lillestrøm",
+     "time": "21h00",
+     "hl": true
+    },
+    {
+     "home": "NEC Nimègue",
+     "away": "Rennes",
+     "time": "21h00",
+     "hl": true
+    },
+    {
+     "home": "Olympiakos",
+     "away": "AC Milan",
+     "time": "18h45"
+    },
+    {
+     "home": "Viktoria Plzeň",
+     "away": "Benfica",
+     "time": "18h45"
+    },
+    {
+     "home": "Dinamo Zagreb",
+     "away": "Leverkusen",
+     "time": "18h45"
+    },
+    {
+     "home": "Union SG",
+     "away": "Lech Poznań",
+     "time": "18h45"
+    },
+    {
+     "home": "Juventus",
+     "away": "Omonia Nicosie",
+     "time": "21h00"
+    },
+    {
+     "home": "Crystal Palace",
+     "away": "Real Sociedad",
+     "time": "21h00"
+    }
+   ],
+   "to": "2026-11-26"
+  },
+  {
+   "type": "scores",
+   "id": "lc-prog",
+   "eyebrow": "Ligue Conférence",
+   "title": "Ce soir",
+   "when": "Jeudi 26 novembre",
+   "bg": "#06281f",
+   "accent": "#3ee08f",
+   "accentInk": "#06281f",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Hearts",
+     "away": "Monaco",
+     "time": "18h45",
+     "hl": true
+    },
+    {
+     "home": "Brighton",
+     "away": "Craiova",
+     "time": "18h45"
+    },
+    {
+     "home": "Ajax",
+     "away": "Thoune",
+     "time": "18h45"
+    },
+    {
+     "home": "Iberia Tbilissi",
+     "away": "Getafe",
+     "time": "18h45"
+    },
+    {
+     "home": "Borac Banja Luka",
+     "away": "Atalanta",
+     "time": "21h00"
+    },
+    {
+     "home": "La Gantoise",
+     "away": "Étoile rouge",
+     "time": "21h00"
+    },
+    {
+     "home": "Hajduk Split",
+     "away": "Saint-Trond",
+     "time": "21h00"
+    },
+    {
+     "home": "Braga",
+     "away": "KuPS",
+     "time": "21h00"
+    },
+    {
+     "home": "Fribourg",
+     "away": "Twente",
+     "time": "21h00"
+    }
+   ],
+   "to": "2026-11-26"
   },
   {
    "type": "video",
@@ -339,69 +337,10 @@
   },
   {
    "type": "scores",
-   "id": "l1-prog",
-   "eyebrow": "Ligue 1",
-   "title": "Le programme",
-   "when": "Du 27 au 29 novembre",
-   "bg": "#101a2c",
-   "accent": "#ffd400",
-   "accentInk": "#101a2c",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Brest",
-     "away": "Paris FC",
-     "time": "ven."
-    },
-    {
-     "home": "Angers",
-     "away": "Lens",
-     "time": "sam."
-    },
-    {
-     "home": "Le Havre",
-     "away": "Strasbourg",
-     "time": "sam."
-    },
-    {
-     "home": "Le Mans",
-     "away": "Lille",
-     "time": "sam."
-    },
-    {
-     "home": "Nice",
-     "away": "Troyes",
-     "time": "sam."
-    },
-    {
-     "home": "Paris SG",
-     "away": "Lorient",
-     "time": "sam."
-    },
-    {
-     "home": "Auxerre",
-     "away": "Marseille",
-     "time": "dim."
-    },
-    {
-     "home": "Toulouse",
-     "away": "Rennes",
-     "time": "dim."
-    },
-    {
-     "home": "Lyon",
-     "away": "Monaco",
-     "time": "dim."
-    }
-   ],
-   "to": "2026-11-29"
-  },
-  {
-   "type": "scores",
    "id": "l1-res",
    "eyebrow": "Ligue 1",
    "title": "Les derniers résultats",
-   "when": "Du 20 au 22 novembre",
+   "when": "11e journée · 20 au 22 novembre",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
@@ -460,6 +399,65 @@
      "away": "Le Havre",
      "hs": 3,
      "as": 1
+    }
+   ],
+   "to": "2026-11-29"
+  },
+  {
+   "type": "scores",
+   "id": "l1-prog",
+   "eyebrow": "Ligue 1",
+   "title": "Le programme",
+   "when": "12e journée · 27 au 29 novembre",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Brest",
+     "away": "Paris FC",
+     "time": "ven. 20h45"
+    },
+    {
+     "home": "Angers",
+     "away": "Lens",
+     "time": "sam. 17h15"
+    },
+    {
+     "home": "Paris SG",
+     "away": "Lorient",
+     "time": "sam. 20h45"
+    },
+    {
+     "home": "Le Mans",
+     "away": "Lille",
+     "time": "sam. 20h45"
+    },
+    {
+     "home": "Le Havre",
+     "away": "Strasbourg",
+     "time": "sam. 20h45"
+    },
+    {
+     "home": "Nice",
+     "away": "Troyes",
+     "time": "sam. 20h45"
+    },
+    {
+     "home": "Auxerre",
+     "away": "Marseille",
+     "time": "dim. 15h00"
+    },
+    {
+     "home": "Toulouse",
+     "away": "Rennes",
+     "time": "dim. 17h15"
+    },
+    {
+     "home": "Lyon",
+     "away": "Monaco",
+     "time": "dim. 20h45"
     }
    ],
    "to": "2026-11-29"
@@ -476,86 +474,113 @@
   },
   {
    "type": "scores",
-   "id": "ldc-res",
-   "eyebrow": "Ligue des champions",
-   "title": "Les résultats",
-   "when": "Mercredi 25 novembre",
-   "bg": "#0b1640",
-   "accent": "#4fc3ff",
-   "accentInk": "#071027",
+   "id": "cdf-8e",
+   "eyebrow": "Coupe de France",
+   "title": "8e tour · nos clubs lorrains",
+   "when": "28 et 29 novembre",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
    "duration": 16,
    "matches": [
     {
-     "home": "Lille",
-     "away": "Bayern Munich",
-     "hs": 2,
-     "as": 1,
+     "home": "Épinal",
+     "away": "Amiens",
+     "time": "sam.",
      "hl": true
     },
     {
-     "home": "Paris SG",
-     "away": "AS Rome",
-     "hs": 2,
-     "as": 2,
+     "home": "Bourg-Péronnas",
+     "away": "Thionville",
+     "time": "sam.",
      "hl": true
     },
     {
-     "home": "Club Bruges",
-     "away": "Liverpool",
-     "hs": 0,
-     "as": 3
+     "home": "Furiani-Agliani",
+     "away": "Nancy",
+     "time": "sam.",
+     "hl": true
     },
     {
-     "home": "Inter Milan",
-     "away": "VfB Stuttgart",
-     "hs": 2,
-     "as": 0
+     "home": "Talange",
+     "away": "Oberlauterbach",
+     "time": "dim.",
+     "hl": true
     },
     {
-     "home": "Atlético Madrid",
-     "away": "Viking FK",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "home": "Sporting CP",
-     "away": "Manchester United",
-     "hs": 2,
-     "as": 2
-    },
-    {
-     "home": "Sabah",
-     "away": "FC Barcelone",
-     "hs": 1,
-     "as": 4
-    },
-    {
-     "home": "Slavia Prague",
-     "away": "Villarreal",
-     "hs": 0,
-     "as": 1
-    },
-    {
-     "home": "Shakhtar Donetsk",
-     "away": "Fenerbahçe",
-     "hs": 0,
-     "as": 1
+     "home": "Saint-Dié",
+     "away": "Sochaux",
+     "time": "dim.",
+     "hl": true
     }
    ],
-   "to": "2026-12-07"
+   "note": "Les clubs de Ligue 1 entrent en lice aux 32es de finale.",
+   "to": "2026-11-29"
   },
   {
-   "type": "fixture",
-   "id": "affiche-om",
-   "eyebrow": "Ligue 1 · ce week-end",
-   "home": "Auxerre",
-   "away": "Marseille",
-   "homeColor": "#1f4fa3",
-   "awayColor": "#2faee0",
-   "date": "Dimanche 29 novembre",
-   "bg": "#071a3d",
-   "accent": "#2faee0",
-   "duration": 10,
+   "type": "scores",
+   "id": "region",
+   "eyebrow": "Nos clubs de la région",
+   "title": "Résultats et prochains matchs",
+   "when": "Lorraine · Luxembourg · Belgique",
+   "bg": "#0b2f8a",
+   "accent": "#ffd400",
+   "accentInk": "#0b1a3d",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Metz",
+     "away": "Boulogne",
+     "hs": 2,
+     "as": 1,
+     "hl": true,
+     "comp": "Ligue 2 · ven. 20/11"
+    },
+    {
+     "home": "Clermont",
+     "away": "Metz",
+     "time": "ven. 4/12 20h00",
+     "hl": true,
+     "comp": "Ligue 2"
+    },
+    {
+     "home": "Differdange",
+     "away": "Niederkorn",
+     "hs": 4,
+     "as": 4,
+     "hl": true,
+     "comp": "BGL Ligue · dim. 22/11"
+    },
+    {
+     "home": "Atert Bissen",
+     "away": "Differdange",
+     "time": "dim. 29/11",
+     "hl": true,
+     "comp": "BGL Ligue"
+    },
+    {
+     "home": "Niederkorn",
+     "away": "Rosport",
+     "time": "dim. 29/11",
+     "hl": true,
+     "comp": "BGL Ligue"
+    },
+    {
+     "home": "Club NXT",
+     "away": "Virton",
+     "hs": 2,
+     "as": 2,
+     "hl": true,
+     "comp": "Challenger Pro League · ven. 20/11"
+    },
+    {
+     "home": "Virton",
+     "away": "Dender",
+     "time": "dim. 29/11",
+     "hl": true,
+     "comp": "Challenger Pro League"
+    }
+   ],
    "to": "2026-11-29"
   },
   {
@@ -569,131 +594,36 @@
    "codec": "avc1.640029"
   },
   {
-   "type": "scores",
-   "id": "l1-prog",
-   "eyebrow": "Ligue 1",
-   "title": "Le programme",
-   "when": "Du 27 au 29 novembre",
-   "bg": "#101a2c",
-   "accent": "#ffd400",
-   "accentInk": "#101a2c",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Brest",
-     "away": "Paris FC",
-     "time": "ven."
-    },
-    {
-     "home": "Angers",
-     "away": "Lens",
-     "time": "sam."
-    },
-    {
-     "home": "Le Havre",
-     "away": "Strasbourg",
-     "time": "sam."
-    },
-    {
-     "home": "Le Mans",
-     "away": "Lille",
-     "time": "sam."
-    },
-    {
-     "home": "Nice",
-     "away": "Troyes",
-     "time": "sam."
-    },
-    {
-     "home": "Paris SG",
-     "away": "Lorient",
-     "time": "sam."
-    },
-    {
-     "home": "Auxerre",
-     "away": "Marseille",
-     "time": "dim."
-    },
-    {
-     "home": "Toulouse",
-     "away": "Rennes",
-     "time": "dim."
-    },
-    {
-     "home": "Lyon",
-     "away": "Monaco",
-     "time": "dim."
-    }
-   ],
-   "to": "2026-11-29"
+   "type": "fixture",
+   "id": "affiche-om",
+   "eyebrow": "Ligue Europa · ce soir",
+   "home": "Marseille",
+   "away": "Levski Sofia",
+   "homeColor": "#2faee0",
+   "awayColor": "#1d4fa0",
+   "date": "Jeudi 26 novembre · 18h45",
+   "place": "Phase de ligue · 5e journée",
+   "bg": "#1a1030",
+   "accent": "#ff8a1f",
+   "accentInk": "#1a1030",
+   "duration": 10,
+   "to": "2026-11-26"
   },
   {
-   "type": "scores",
-   "id": "l1-res",
-   "eyebrow": "Ligue 1",
-   "title": "Les derniers résultats",
-   "when": "Du 20 au 22 novembre",
-   "bg": "#101a2c",
-   "accent": "#ffd400",
-   "accentInk": "#101a2c",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Nice",
-     "away": "Paris SG",
-     "hs": 2,
-     "as": 3
-    },
-    {
-     "home": "Marseille",
-     "away": "Le Mans",
-     "hs": 2,
-     "as": 3
-    },
-    {
-     "home": "Lille",
-     "away": "Lyon",
-     "hs": 0,
-     "as": 1
-    },
-    {
-     "home": "Lens",
-     "away": "Toulouse",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "home": "Monaco",
-     "away": "Auxerre",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "home": "Strasbourg",
-     "away": "Brest",
-     "hs": 0,
-     "as": 1
-    },
-    {
-     "home": "Paris FC",
-     "away": "Angers",
-     "hs": 4,
-     "as": 0
-    },
-    {
-     "home": "Lorient",
-     "away": "Rennes",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "home": "Troyes",
-     "away": "Le Havre",
-     "hs": 3,
-     "as": 1
-    }
-   ],
-   "to": "2026-11-29"
+   "type": "fixture",
+   "id": "affiche-ol",
+   "eyebrow": "Ligue Europa · ce soir",
+   "home": "Lyon",
+   "away": "Lillestrøm",
+   "homeColor": "#da291c",
+   "awayColor": "#ffd200",
+   "date": "Jeudi 26 novembre · 21h00",
+   "place": "Phase de ligue · 5e journée",
+   "bg": "#1a1030",
+   "accent": "#ff8a1f",
+   "accentInk": "#1a1030",
+   "duration": 10,
+   "to": "2026-11-26"
   },
   {
    "type": "video",
