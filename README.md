@@ -39,3 +39,18 @@ Champs de chaque élément de `items` :
 - `?debug=1` : bandeau d'état (version, vidéos en mémoire, erreurs).
 - `?item=N` : affiche seulement l'élément N (aperçu d'une slide).
 - Un élément en erreur (fichier absent, vidéo illisible) est sauté automatiquement.
+
+## Contenu (depuis le 26/11/2026)
+L'écran est au-dessus des maillots répliques, dans la boutique du supporter. Il alterne résultats de football et pubs des marques.
+
+- `content/sport.json` : slides de sport, réécrit chaque matin par la tâche planifiée « Écran magasin – résultats foot ».
+- `content/pubs.json` : films des marques (Nike, adidas, Puma), fournis pour la diffusion en magasin (Interactiv / Oodrive de la centrale, ou commerciaux des marques). Fichiers dans `media/`.
+- `content/magasin.json` : messages du magasin (désactivés pour l'instant).
+- `content/config.json` : réglages (`sportPerPub` = nombre de slides sport entre deux pubs).
+- `python3 build.py` reconstruit `playlist.json` (alternance sport / pub). Toujours lancer build.py avant de pousser.
+
+Types de slides sport :
+- `scores` : `eyebrow` (compétition), `title`, `when`, `matches` = liste de `{home, away, hs, as}` (résultat) ou `{home, away, time}` (à venir), `hl:true` pour un club suivi, `comp` pour la compétition d'un club local, `note`.
+- `fixture` : match à l'affiche, `eyebrow`, `home`, `away`, `homeColor`, `awayColor`, `date`, `place`.
+- Pas de logos ni d'écussons de clubs (droits des marques) : noms et couleurs seulement.
+- Une heure de match n'est affichée que si elle est vérifiée sur le site officiel (LFP, UEFA, FFF, FLF) ; sinon le jour seul.

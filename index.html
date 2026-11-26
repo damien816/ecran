@@ -87,6 +87,39 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden;cursor:none;-webk
 .clock{font:800 13vw/1 "BC",sans-serif;margin-top:2vw;color:#7fd6ff}
 .meta{font:500 1.7vw/1.5 "B",sans-serif;opacity:.75;margin-top:2vw}
 
+/* ---------- slide « scores » (résultats ou programme) ---------- */
+.scores{background:var(--bg);color:var(--ink)}
+.scores .head{position:absolute;left:5vw;right:5vw;top:6vh;display:flex;align-items:flex-end;justify-content:space-between}
+.scores .eyebrow{margin:0 0 .6vh}
+.scores .title{font-size:5.4vw}
+.scores .when{font:600 2.1vw/1.1 "BC",sans-serif;opacity:.8;text-align:right;max-width:36vw}
+.scores .rows{position:absolute;left:5vw;right:5vw;top:26vh;bottom:7vh;display:grid;grid-auto-rows:1fr;row-gap:1vh}
+.scores.two .rows{grid-template-columns:1fr 1fr;column-gap:3vw;grid-auto-flow:column}
+.row{display:flex;align-items:center;border-radius:.6vw;background:rgba(255,255,255,.06);padding:0 1.2vw;position:relative;min-height:0}
+.row.hl{background:rgba(255,255,255,.14)}
+.row.hl:before{content:"";position:absolute;left:0;top:12%;bottom:12%;width:.45vw;border-radius:.3vw;background:var(--accent)}
+.row .t{flex:1 1 0;font:700 var(--fs)/1 "BC",sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .t.h{text-align:right}
+.row .t.lose{opacity:.62;font-weight:600}
+.row .s{flex:0 0 auto;margin:0 1.6vw;min-width:calc(var(--fs)*3.1);padding:.35em .5em;border-radius:.35em;text-align:center;background:var(--accent);color:var(--accentInk);font:800 var(--fs)/1 "BC",sans-serif}
+.row .s.up{background:transparent;color:var(--ink);border:.18vw solid rgba(255,255,255,.45);font-weight:600;font-size:calc(var(--fs)*.72)}
+.row .c{position:absolute;left:50%;bottom:.3vh;transform:translateX(-50%);font:500 calc(var(--fs)*.42)/1 "B",sans-serif;opacity:.7;white-space:nowrap}
+.scores .note{position:absolute;left:5vw;right:5vw;bottom:2.2vh;font:500 1.1vw/1.2 "B",sans-serif;opacity:.55}
+.on .row{animation:slide .7s cubic-bezier(.2,.8,.2,1) both}
+
+/* ---------- slide « fixture » (match à l'affiche) ---------- */
+.fixture{background:var(--bg);color:var(--ink);text-align:center}
+.fixture .eyebrow{position:absolute;left:0;right:0;top:12vh;font-size:3vw}
+.fixture .vs{position:absolute;left:4vw;right:4vw;top:50%;transform:translateY(-55%);display:flex;align-items:center;justify-content:center}
+.fixture .team{flex:1 1 0;font:800 8.4vw/.95 "BC",sans-serif}
+.fixture .team .bar{display:block;margin:2.4vh auto 0;width:12vw;height:1.1vh;border-radius:1vh;background:var(--accent)}
+.fixture .mid{flex:0 0 auto;margin:0 3vw;font:800 4vw/1 "BC",sans-serif;opacity:.6}
+.fixture .date{position:absolute;left:0;right:0;bottom:15vh;font:700 3.4vw/1.1 "BC",sans-serif}
+.fixture .place{position:absolute;left:0;right:0;bottom:9vh;font:500 1.8vw/1.2 "B",sans-serif;opacity:.75}
+.on.fixture .team{animation:pop2 .9s cubic-bezier(.2,1.3,.4,1) both}
+.on.fixture .team+.mid+.team{animation-delay:.15s}
+@keyframes pop2{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
+
 #black{position:fixed;top:0;left:0;width:100%;height:100%;background:#000;display:none;z-index:5}
 #dbg{position:fixed;left:1vw;bottom:1vw;z-index:9;font:500 14px/1.4 monospace;color:#0f0;background:rgba(0,0,0,.7);padding:6px 10px;display:none;white-space:pre}
 </style>
@@ -98,7 +131,7 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden;cursor:none;-webk
 <script>
 (function(){
 "use strict";
-var PLAYER = "1.0";
+var PLAYER = "1.1";
 var DEFAULT_COLORS = {bg:"#0b2f8a", ink:"#ffffff", accent:"#ffd400", accentInk:"#0b1a3d", accent2:"#e4002b"};
 var qs = parseQuery(location.search);
 var FORCE_ITEM = qs.item !== undefined ? parseInt(qs.item, 10) : null;
@@ -295,6 +328,44 @@ function build(item){
     };
     tick(); L._tick = setInterval(tick, 1000);
     text(meta, "Contenu : " + ((st.pl && st.pl.version) || "?") + "  ·  lecteur " + PLAYER + "\n" + location.host + location.pathname);
+  } else if (type === "scores"){
+    var ms = item.matches || [];
+    L.className += " scores" + (ms.length > 9 ? " two" : "");
+    var hd = el("div", "head", L), hl = el("div", "", hd);
+    if (item.eyebrow) text(el("p", "eyebrow", hl), item.eyebrow);
+    text(el("h1", "title", hl), item.title || "");
+    if (item.when) text(el("div", "when", hd), item.when);
+    var rows = el("div", "rows", L);
+    var perCol = ms.length > 9 ? Math.ceil(ms.length / 2) : ms.length;
+    rows.style.gridTemplateRows = "repeat(" + Math.max(perCol, 4) + ",1fr)";
+    var fsVh = Math.min(5.2, 52 / Math.max(perCol, 4) * (ms.length > 9 ? 0.9 : 1));
+    L.style.setProperty("--fs", fsVh + "vh");
+    ms.forEach(function(m, i){
+      var r = el("div", "row" + (m.hl ? " hl" : ""), rows);
+      r.style.animationDelay = (0.1 + i * 0.05) + "s";
+      var played = m.hs !== undefined && m.hs !== null && m.as !== undefined && m.as !== null;
+      var th = el("div", "t h", r), sc = el("div", "s" + (played ? "" : " up"), r), ta = el("div", "t", r);
+      text(th, m.home); text(ta, m.away);
+      if (played){
+        text(sc, m.hs + " - " + m.as + (m.pen ? " (" + m.pen + ")" : ""));
+        if (m.hs > m.as) ta.className += " lose"; else if (m.as > m.hs) th.className += " lose";
+      } else {
+        text(sc, m.time || "–");
+      }
+      if (m.comp) text(el("div", "c", r), m.comp);
+    });
+    if (item.note) text(el("p", "note", L), item.note);
+  } else if (type === "fixture"){
+    L.className += " fixture";
+    if (item.eyebrow) text(el("p", "eyebrow", L), item.eyebrow);
+    var vs = el("div", "vs", L);
+    var t1 = el("div", "team", vs); text(t1, item.home || "");
+    var b1 = el("span", "bar", t1); if (item.homeColor) b1.style.background = item.homeColor;
+    text(el("div", "mid", vs), "–");
+    var t2 = el("div", "team", vs); text(t2, item.away || "");
+    var b2 = el("span", "bar", t2); if (item.awayColor) b2.style.background = item.awayColor;
+    if (item.date) text(el("div", "date", L), item.date);
+    if (item.place) text(el("div", "place", L), item.place);
   } else { // message
     L.className += " message";
     var band = el("div", "band", L); el("div", "stripes", band);

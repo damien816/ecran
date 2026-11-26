@@ -1,0 +1,7 @@
+{
+  "player": "1.1",
+  "updateEveryMinutes": 3,
+  "defaultDuration": 12,
+  "sportPerPub": 2,
+  "colors": { "bg": "#0b2f8a", "ink": "#ffffff", "accent": "#ffd400", "accentInk": "#0b1a3d", "accent2": "#e4002b" }
+}

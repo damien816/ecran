@@ -1,0 +1,4 @@
+{
+  "note": "Films publicitaires des marques (Nike, adidas, Puma...) fournis pour la diffusion en magasin. Un élément par film : type video, src media/xxx.mp4, brand, from/to (dates de diffusion).",
+  "items": []
+}

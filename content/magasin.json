@@ -1,0 +1,26 @@
+{
+ "note": "Messages du magasin, insérés de temps en temps entre les résultats et les pubs. enabled:false = désactivé.",
+ "items": [
+  {
+   "type": "message",
+   "enabled": false,
+   "eyebrow": "Atelier cycles",
+   "title": "Votre vélo\nentre de bonnes mains",
+   "text": "Réparation, entretien et révision des vélos et vélos électriques.",
+   "footer": "Renseignez-vous en caisse",
+   "duration": 12
+  },
+  {
+   "type": "message",
+   "enabled": false,
+   "eyebrow": "Click & collect",
+   "title": "Commandez en ligne,\nretirez au magasin",
+   "text": "Sur intersport.fr, choisissez le retrait dans votre magasin de Mont-Saint-Martin.",
+   "footer": "Retrait en magasin",
+   "bg": "#e4002b",
+   "accent": "#ffffff",
+   "accentInk": "#e4002b",
+   "duration": 12
+  }
+ ]
+}
