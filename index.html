@@ -131,7 +131,7 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden;cursor:none;-webk
 <script>
 (function(){
 "use strict";
-var PLAYER = "1.2";
+var PLAYER = "1.3";
 var DEFAULT_COLORS = {bg:"#0b2f8a", ink:"#ffffff", accent:"#ffd400", accentInk:"#0b1a3d", accent2:"#e4002b"};
 var qs = parseQuery(location.search);
 var FORCE_ITEM = qs.item !== undefined ? parseInt(qs.item, 10) : null;
@@ -143,7 +143,7 @@ if (qs.cut === "1") document.body.className = "cut";
 
 var st = {
   pl: null, plText: "", pos: -1, cur: null, timer: null, expectedEnd: 0,
-  blobs: {}, blobBytes: 0, preloading: false, preloadStart: 0, vstate: {}, vfail: {}, errors: [], boot: Date.now(),
+  blobs: {}, blobBytes: 0, preloading: false, preloadStart: 0, vstate: {}, vfail: {}, vmode: {}, vplay: {}, errors: [], boot: Date.now(),
   lastLoadOk: 0, lastLoadErr: "", clockTimers: []
 };
 
@@ -162,7 +162,7 @@ function showDbg(){
   if (!DEBUG) return;
   dbg.style.display = "block";
   var pl = st.pl || {};
-  var vs = Object.keys(st.vstate).map(function(k){ return k.replace(/^media\//, "").replace(/\.mp4$/, "") + " " + st.vstate[k]; }).join(" · ");
+  var vs = Object.keys(st.vstate).map(function(k){ return k.replace(/^media\//, "").replace(/\.mp4$/, "") + " " + st.vstate[k] + (st.vplay[k] ? " " + st.vplay[k] : ""); }).join(" · ");
   var ua = (navigator.userAgent.match(/(Tizen [\d.]+|Chrome\/[\d]+|SamsungBrowser\/[\d.]+)/g) || [navigator.userAgent.slice(0, 60)]).join(" ");
   dbg.textContent = "lecteur " + PLAYER + " | playlist " + (pl.version || "?") +
     " | élément " + st.pos + " | vidéos en mémoire " + Object.keys(st.blobs).length +
@@ -266,7 +266,7 @@ function preloadVideos(){
   st.pl.items.forEach(function(it){ if (it.type === "video" && it.src && it.enabled !== false) wanted[it.src] = 1; });
   Object.keys(st.blobs).forEach(function(src){
     if (!wanted[src] && !(st.cur && st.cur.src === src)){
-      URL.revokeObjectURL(st.blobs[src].url); st.blobBytes -= st.blobs[src].size; delete st.blobs[src];
+      st.blobBytes -= st.blobs[src].size; delete st.blobs[src];
     }
   });
   var todo = Object.keys(wanted).filter(function(s){ return !st.blobs[s]; });
@@ -276,9 +276,9 @@ function preloadVideos(){
     var src = todo.shift();
     if (!src || st.blobBytes > limit){ st.preloading = false; showDbg(); return; }
     var t0 = Date.now(); st.vstate[src] = "téléchargement"; showDbg();
-    fetch(src).then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.blob(); })
+    fetch(src, {cache: "no-cache"}).then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.blob(); })
       .then(function(b){
-        st.blobs[src] = {url: URL.createObjectURL(b), size: b.size}; st.blobBytes += b.size; delete st.vfail[src];
+        st.blobs[src] = {blob: b, size: b.size}; st.blobBytes += b.size; delete st.vfail[src];
         st.vstate[src] = "OK " + Math.round(b.size / 1048576) + " Mo/" + Math.round((Date.now() - t0) / 1000) + " s";
       })
       .catch(function(e){ st.vfail[src] = 1; st.vstate[src] = "ÉCHEC"; log("vidéo " + src + " : " + e); })
@@ -289,7 +289,44 @@ function waitingBlob(item){
   return item.type === "video" && item.src && !st.blobs[item.src] && !st.vfail[item.src] &&
     st.preloading && Date.now() - st.preloadStart < 10 * 60000;
 }
-function videoUrl(src){ return st.blobs[src] ? st.blobs[src].url : src; }
+/* Lecture des vidéos. Le navigateur de l'écran Samsung (Tizen) ne lit pas une vidéo
+   depuis une URL blob: : on lui passe le fichier gardé en mémoire par Media Source
+   (fichiers MP4 fragmentés, codec donné par la playlist). En cas d'échec, lecture
+   directe depuis le site. */
+function videoMode(item){
+  var s = item.src, b = st.blobs[s];
+  if (st.vmode[s] === "direct" || !b || !item.codec || !window.MediaSource) return "direct";
+  try { if (!MediaSource.isTypeSupported('video/mp4; codecs="' + item.codec + '"')) return "direct"; }
+  catch(e){ return "direct"; }
+  return "mse";
+}
+function attachVideo(L, v, item){
+  var mode = videoMode(item);
+  L._mode = mode;
+  if (mode === "direct"){ v.src = item.src; return; }
+  var ms = new MediaSource(), blob = st.blobs[item.src].blob;
+  function bad(why){ if (L._fail) L._fail(why); }
+  L._msUrl = URL.createObjectURL(ms);
+  ms.addEventListener("sourceopen", function(){
+    var sb;
+    try { sb = ms.addSourceBuffer('video/mp4; codecs="' + item.codec + '"'); }
+    catch(e){ bad("MSE " + e.name); return; }
+    (blob.arrayBuffer ? blob.arrayBuffer() : new Response(blob).arrayBuffer()).then(function(buf){
+      var off = 0, CH = 2 * 1048576;
+      function app(){
+        if (L._disposed) return;
+        if (off >= buf.byteLength){ try { ms.endOfStream(); } catch(e){} return; }
+        var n = Math.min(CH, buf.byteLength - off);
+        try { sb.appendBuffer(new Uint8Array(buf, off, n)); } catch(e){ bad("MSE " + e.name); return; }
+        off += n;
+      }
+      sb.addEventListener("updateend", app);
+      sb.addEventListener("error", function(){ bad("MSE erreur d'ajout"); });
+      app();
+    }, function(e){ bad("MSE " + e); });
+  });
+  v.src = L._msUrl;
+}
 
 /* ---------- construction des slides ---------- */
 function build(item){
@@ -299,7 +336,7 @@ function build(item){
   if (type === "video"){
     var v = el("video", "media" + (item.fit === "contain" ? " contain" : ""), L);
     v.muted = true; v.setAttribute("muted", ""); v.setAttribute("playsinline", "");
-    v.preload = "auto"; v.src = videoUrl(item.src);
+    v.preload = "auto";
     L._video = v; ready = false;
   } else if (type === "image"){
     var im = el("img", "media" + (item.fit === "contain" ? " contain" : ""), L);
@@ -422,11 +459,13 @@ function show(item){
   var prevCur = st.cur, L = build(item), old = prevCur ? prevCur.layer : null, done = false;
   var dur = (item.duration || (st.pl && st.pl.defaultDuration) || 10) * 1000;
   stage.appendChild(L);
+  if (L._video) attachVideo(L, L._video, item);
   function reveal(){
     if (done) return; done = true;
     requestAnimationFrame(function(){ L.className += " on"; });
     if (old) setTimeout(function(){ disposeLayer(old); }, 1100);
     if (L._video){
+      st.vplay[item.src] = L._mode + " lu";
       var v = L._video, loops = Math.max(1, item.loops || 1), played = 0;
       var p = v.play(); if (p && p.catch) p.catch(function(e){ log("lecture vidéo : " + e); });
       v.addEventListener("ended", function(){
@@ -445,17 +484,24 @@ function show(item){
   }
   function fail(why){
     if (done) return; done = true;
-    log((item.src || item.type) + " : " + why);
+    var er = L._video && L._video.error;
+    var code = er ? " (code " + er.code + (er.message ? " " + er.message : "") + ")" : "";
+    log((item.src || item.type).replace(/^media\//, "") + " [" + (L._mode || "") + "] : " + why + code);
     disposeLayer(L);
     st.cur = prevCur; // l'ancienne slide reste affichée
+    if (L._video){
+      st.vplay[item.src] = L._mode + " échec" + code;
+      if (L._mode === "mse"){ st.vmode[item.src] = "direct"; show(item); return; } // 2e essai en direct
+    }
     st.timer = setTimeout(next, 1000);
     st.expectedEnd = Date.now() + 30000;
   }
   st.cur = {layer: L, src: item.src};
+  L._fail = fail;
   if (L._video){
     L._video.addEventListener("canplay", reveal, {once: true});
     L._video.addEventListener("error", function(){ fail("vidéo illisible"); }, {once: true});
-    setTimeout(function(){ if (!done) fail("vidéo trop lente à charger"); }, st.blobs[item.src] ? 15000 : 30000);
+    setTimeout(function(){ if (!done) fail("vidéo trop lente à charger"); }, L._mode === "mse" ? 20000 : 30000);
   } else if (L._img){
     L._img.onload = reveal; L._img.onerror = function(){ fail("image introuvable"); };
     setTimeout(function(){ if (!done) fail("image trop lente à charger"); }, 15000);
@@ -467,8 +513,10 @@ function stopCurrentMedia(){
   if (st.cur && st.cur.layer){ disposeLayer(st.cur.layer); st.cur = null; }
 }
 function disposeLayer(L){
+  L._disposed = true;
   if (L._tick) clearInterval(L._tick);
   if (L._video){ try { L._video.pause(); L._video.removeAttribute("src"); L._video.load(); } catch(e){} }
+  if (L._msUrl){ try { URL.revokeObjectURL(L._msUrl); } catch(e){} L._msUrl = null; }
   if (L.parentNode) L.parentNode.removeChild(L);
 }
 

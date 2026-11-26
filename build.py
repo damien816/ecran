@@ -27,10 +27,24 @@ def live(items):
     today = NOW.strftime("%Y-%m-%d")
     return [i for i in items if i.get("enabled", True) and not (i.get("to") and i["to"] < today)]
 
+def avc_codec(src):
+    # chaîne de codec pour Media Source (lue dans la boîte avcC du MP4)
+    f = ROOT / src
+    if not f.exists():
+        return None
+    b = f.read_bytes()[:300000]
+    i = b.find(b"avcC")
+    return "avc1.%02x%02x%02x" % (b[i + 5], b[i + 6], b[i + 7]) if i > 0 else None
+
 cfg = load("config.json", {})
 S = live(load("sport.json", {"items": []})["items"])
 P = live(load("pubs.json", {"items": []})["items"])
 M = live(load("magasin.json", {"items": []})["items"])
+for it in S + P + M:
+    if it.get("type") == "video" and it.get("src") and not it.get("codec"):
+        c = avc_codec(it["src"])
+        if c:
+            it["codec"] = c
 k = max(1, int(cfg.get("sportPerPub", 2)))
 
 seq = []

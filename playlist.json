@@ -1,6 +1,6 @@
 {
- "version": "2026-11-26 17:53",
- "player": "1.2",
+ "version": "2026-11-26 18:08",
+ "player": "1.3",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
  "colors": {
@@ -102,7 +102,9 @@
    "brand": "Nike",
    "src": "media/nike-rip-the-script-trailer.mp4",
    "source": "Nike « Rip the Script », bande-annonce 16:9, about.nike.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26"
+   "from": "2026-11-26",
+   "duration": 63,
+   "codec": "avc1.640029"
   },
   {
    "type": "scores",
@@ -237,7 +239,9 @@
    "brand": "adidas",
    "src": "media/adidas-predator-vs-f50-30s.mp4",
    "source": "adidas « Predator vs F50 / Choose a Side », 30 s 16:9 sans sous-titres, news.adidas.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26"
+   "from": "2026-11-26",
+   "duration": 33,
+   "codec": "avc1.640029"
   },
   {
    "type": "scores",
@@ -329,7 +333,9 @@
    "brand": "Puma",
    "src": "media/puma-portugal-por-amor-60s.mp4",
    "source": "Puma « Por Amor à Camisola » (Portugal), 60 s 16:9, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26"
+   "from": "2026-11-26",
+   "duration": 63,
+   "codec": "avc1.640029"
   },
   {
    "type": "scores",
@@ -464,7 +470,9 @@
    "brand": "Intersport",
    "src": "media/intersport-engages-foot-15s.mp4",
    "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
-   "from": "2026-11-26"
+   "from": "2026-11-26",
+   "duration": 18,
+   "codec": "avc1.4d0029"
   },
   {
    "type": "scores",
@@ -556,7 +564,9 @@
    "brand": "Puma",
    "src": "media/puma-be-the-future.mp4",
    "source": "Puma « Be the Future », film vertical recadré 16:9 sur fond flou, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26"
+   "from": "2026-11-26",
+   "duration": 69,
+   "codec": "avc1.640029"
   },
   {
    "type": "scores",
@@ -691,7 +701,9 @@
    "brand": "Intersport",
    "src": "media/intersport-1er-prix-foot-15s.mp4",
    "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
-   "from": "2026-11-26"
+   "from": "2026-11-26",
+   "duration": 18,
+   "codec": "avc1.4d0029"
   }
  ]
 }
