@@ -1,0 +1,56 @@
+{
+  "version": "2026-11-26 a",
+  "player": "1.0",
+  "updateEveryMinutes": 3,
+  "defaultDuration": 12,
+  "colors": { "bg": "#0b2f8a", "ink": "#ffffff", "accent": "#ffd400", "accentInk": "#0b1a3d", "accent2": "#e4002b" },
+  "items": [
+    {
+      "type": "test",
+      "title": "Écran connecté",
+      "duration": 10,
+      "note": "Slide de contrôle pour l'installation : à retirer une fois l'écran validé."
+    },
+    {
+      "type": "ambiance",
+      "title": "Bienvenue",
+      "text": "Intersport Mont-Saint-Martin",
+      "duration": 20,
+      "bg": "#071a4a",
+      "accent": "#1e5bff",
+      "accent2": "#e4002b"
+    },
+    {
+      "type": "message",
+      "eyebrow": "Atelier cycles",
+      "title": "Votre vélo\nentre de bonnes mains",
+      "text": "Réparation, entretien et révision des vélos et vélos électriques.",
+      "footer": "Renseignez-vous en caisse",
+      "duration": 12
+    },
+    {
+      "type": "message",
+      "eyebrow": "Click & collect",
+      "title": "Commandez en ligne,\nretirez au magasin",
+      "text": "Sur intersport.fr, choisissez le retrait dans votre magasin de Mont-Saint-Martin.",
+      "footer": "Retrait en magasin",
+      "bg": "#e4002b",
+      "accent": "#ffffff",
+      "accentInk": "#e4002b",
+      "duration": 12
+    },
+    {
+      "type": "promo",
+      "enabled": false,
+      "note": "Modèle de promotion, désactivé : à remplir avec une vraie offre (dates, conditions, prix de référence).",
+      "eyebrow": "Exemple de promotion",
+      "title": "Maillots\nde football",
+      "text": "Sur une sélection de maillots de clubs.",
+      "badge": "-40%",
+      "badgeText": "sur une sélection",
+      "conditions": "Offre valable du JJ/MM au JJ/MM/AAAA dans la limite des stocks disponibles. Réduction calculée sur le prix de référence.",
+      "accent": "#f39200",
+      "duration": 12
+    }
+  ]
+}
