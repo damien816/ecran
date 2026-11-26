@@ -57,6 +57,7 @@ playlist = {
     "updateEveryMinutes": cfg.get("updateEveryMinutes", 3),
     "defaultDuration": cfg.get("defaultDuration", 12),
     "colors": cfg.get("colors", {}),
+    "debug": bool(cfg.get("debug", False)),
     "items": out,
 }
 (ROOT / "playlist.json").write_text(json.dumps(playlist, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

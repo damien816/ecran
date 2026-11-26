@@ -1,6 +1,6 @@
 {
- "version": "2026-11-26 17:37",
- "player": "1.1",
+ "version": "2026-11-26 17:53",
+ "player": "1.2",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
  "colors": {
@@ -10,6 +10,7 @@
   "accentInk": "#0b1a3d",
   "accent2": "#e4002b"
  },
+ "debug": true,
  "items": [
   {
    "type": "scores",

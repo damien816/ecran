@@ -121,7 +121,7 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden;cursor:none;-webk
 @keyframes pop2{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
 
 #black{position:fixed;top:0;left:0;width:100%;height:100%;background:#000;display:none;z-index:5}
-#dbg{position:fixed;left:1vw;bottom:1vw;z-index:9;font:500 14px/1.4 monospace;color:#0f0;background:rgba(0,0,0,.7);padding:6px 10px;display:none;white-space:pre}
+#dbg{position:fixed;left:1vw;right:1vw;bottom:1vw;z-index:9;font:600 2.6vh/1.35 monospace;color:#0f0;background:rgba(0,0,0,.88);padding:1vh 1.4vw;display:none;white-space:pre-wrap}
 </style>
 </head>
 <body>
@@ -131,7 +131,7 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden;cursor:none;-webk
 <script>
 (function(){
 "use strict";
-var PLAYER = "1.1";
+var PLAYER = "1.2";
 var DEFAULT_COLORS = {bg:"#0b2f8a", ink:"#ffffff", accent:"#ffd400", accentInk:"#0b1a3d", accent2:"#e4002b"};
 var qs = parseQuery(location.search);
 var FORCE_ITEM = qs.item !== undefined ? parseInt(qs.item, 10) : null;
@@ -143,7 +143,7 @@ if (qs.cut === "1") document.body.className = "cut";
 
 var st = {
   pl: null, plText: "", pos: -1, cur: null, timer: null, expectedEnd: 0,
-  blobs: {}, blobBytes: 0, preloading: false, errors: [], boot: Date.now(),
+  blobs: {}, blobBytes: 0, preloading: false, preloadStart: 0, vstate: {}, vfail: {}, errors: [], boot: Date.now(),
   lastLoadOk: 0, lastLoadErr: "", clockTimers: []
 };
 
@@ -162,9 +162,12 @@ function showDbg(){
   if (!DEBUG) return;
   dbg.style.display = "block";
   var pl = st.pl || {};
+  var vs = Object.keys(st.vstate).map(function(k){ return k.replace(/^media\//, "").replace(/\.mp4$/, "") + " " + st.vstate[k]; }).join(" · ");
+  var ua = (navigator.userAgent.match(/(Tizen [\d.]+|Chrome\/[\d]+|SamsungBrowser\/[\d.]+)/g) || [navigator.userAgent.slice(0, 60)]).join(" ");
   dbg.textContent = "lecteur " + PLAYER + " | playlist " + (pl.version || "?") +
     " | élément " + st.pos + " | vidéos en mémoire " + Object.keys(st.blobs).length +
-    " (" + Math.round(st.blobBytes / 1048576) + " Mo)\n" + st.errors.join("\n");
+    " (" + Math.round(st.blobBytes / 1048576) + " Mo) | " + ua + " | " + innerWidth + "x" + innerHeight +
+    "\n" + vs + "\n" + st.errors.join("\n");
 }
 function el(tag, cls, parent){
   var e = document.createElement(tag);
@@ -217,6 +220,8 @@ function loadPlaylist(){
       var pl = JSON.parse(t);
       if (!pl || !pl.items || !pl.items.length) throw new Error("playlist vide");
       st.plText = t; st.pl = pl;
+      if (pl.debug === true) DEBUG = true;
+      else if (qs.debug !== "1" && DEBUG){ DEBUG = false; dbg.style.display = "none"; }
       log("playlist " + (pl.version || "") + " chargée");
       if (pl.player && cmpVer(pl.player, PLAYER) > 0) reloadSoon("nouveau lecteur " + pl.player);
       preloadVideos();
@@ -265,15 +270,24 @@ function preloadVideos(){
     }
   });
   var todo = Object.keys(wanted).filter(function(s){ return !st.blobs[s]; });
-  st.preloading = true;
+  st.preloading = true; st.preloadStart = Date.now();
+  todo.forEach(function(s){ st.vstate[s] = "en attente"; });
   (function step(){
     var src = todo.shift();
     if (!src || st.blobBytes > limit){ st.preloading = false; showDbg(); return; }
+    var t0 = Date.now(); st.vstate[src] = "téléchargement"; showDbg();
     fetch(src).then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.blob(); })
-      .then(function(b){ st.blobs[src] = {url: URL.createObjectURL(b), size: b.size}; st.blobBytes += b.size; })
-      .catch(function(e){ log("vidéo " + src + " : " + e); })
+      .then(function(b){
+        st.blobs[src] = {url: URL.createObjectURL(b), size: b.size}; st.blobBytes += b.size; delete st.vfail[src];
+        st.vstate[src] = "OK " + Math.round(b.size / 1048576) + " Mo/" + Math.round((Date.now() - t0) / 1000) + " s";
+      })
+      .catch(function(e){ st.vfail[src] = 1; st.vstate[src] = "ÉCHEC"; log("vidéo " + src + " : " + e); })
       .then(step);
   })();
+}
+function waitingBlob(item){
+  return item.type === "video" && item.src && !st.blobs[item.src] && !st.vfail[item.src] &&
+    st.preloading && Date.now() - st.preloadStart < 10 * 60000;
 }
 function videoUrl(src){ return st.blobs[src] ? st.blobs[src].url : src; }
 
@@ -394,7 +408,13 @@ function next(){
   if (Date.now() - st.boot > 20 * 3600000 && FORCE_ITEM === null){ location.reload(); return; }
   var items = activeItems(), item;
   if (FORCE_ITEM !== null){ item = (st.pl.items || [])[FORCE_ITEM]; }
-  else if (items.length){ st.pos = (st.pos + 1) % items.length; item = items[st.pos]; }
+  else if (items.length){
+    // une vidéo encore en téléchargement est sautée pour ce tour (pas de lecture en concurrence)
+    for (var k = 0; k < items.length; k++){
+      st.pos = (st.pos + 1) % items.length; item = items[st.pos];
+      if (!waitingBlob(item)) break;
+    }
+  }
   if (!item){ item = {type: "ambiance", title: "", duration: 30}; }
   show(item);
 }
@@ -435,7 +455,7 @@ function show(item){
   if (L._video){
     L._video.addEventListener("canplay", reveal, {once: true});
     L._video.addEventListener("error", function(){ fail("vidéo illisible"); }, {once: true});
-    setTimeout(function(){ if (!done) fail("vidéo trop lente à charger"); }, 15000);
+    setTimeout(function(){ if (!done) fail("vidéo trop lente à charger"); }, st.blobs[item.src] ? 15000 : 30000);
   } else if (L._img){
     L._img.onload = reveal; L._img.onerror = function(){ fail("image introuvable"); };
     setTimeout(function(){ if (!done) fail("image trop lente à charger"); }, 15000);
