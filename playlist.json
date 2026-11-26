@@ -1,5 +1,5 @@
 {
- "version": "2026-11-26 17:06",
+ "version": "2026-11-26 17:14",
  "player": "1.1",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -94,6 +94,14 @@
    "accent": "#2faee0",
    "duration": 10,
    "to": "2026-11-29"
+  },
+  {
+   "type": "video",
+   "id": "its-engages-foot",
+   "brand": "Intersport",
+   "src": "media/intersport-engages-foot-15s.mp4",
+   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
+   "from": "2026-11-26"
   },
   {
    "type": "scores",
@@ -221,6 +229,14 @@
     }
    ],
    "to": "2026-11-29"
+  },
+  {
+   "type": "video",
+   "id": "its-1erprix-foot",
+   "brand": "Intersport",
+   "src": "media/intersport-1er-prix-foot-15s.mp4",
+   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
+   "from": "2026-11-26"
   }
  ]
 }

@@ -1,4 +1,21 @@
 {
-  "note": "Films publicitaires des marques (Nike, adidas, Puma...) fournis pour la diffusion en magasin. Un élément par film : type video, src media/xxx.mp4, brand, from/to (dates de diffusion).",
-  "items": []
+ "note": "Films publicitaires des marques (Nike, adidas, Puma...) fournis pour la diffusion en magasin. Un élément par film : type video, src media/xxx.mp4, brand, from/to (dates de diffusion).",
+ "items": [
+  {
+   "type": "video",
+   "id": "its-engages-foot",
+   "brand": "Intersport",
+   "src": "media/intersport-engages-foot-15s.mp4",
+   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
+   "from": "2026-11-26"
+  },
+  {
+   "type": "video",
+   "id": "its-1erprix-foot",
+   "brand": "Intersport",
+   "src": "media/intersport-1er-prix-foot-15s.mp4",
+   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
+   "from": "2026-11-26"
+  }
+ ]
 }
