@@ -216,14 +216,15 @@ function loadPlaylist(){
     .then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.text(); })
     .then(function(t){
       st.lastLoadOk = Date.now();
-      if (t === st.plText) return;
-      var pl = JSON.parse(t);
+      var same = t === st.plText, pl = same ? st.pl : JSON.parse(t);
+      // version du lecteur vérifiée à chaque chargement, pas seulement quand la playlist change
+      if (pl && pl.player && cmpVer(pl.player, PLAYER) > 0) reloadSoon("nouveau lecteur " + pl.player);
+      if (same) return;
       if (!pl || !pl.items || !pl.items.length) throw new Error("playlist vide");
       st.plText = t; st.pl = pl;
       if (pl.debug === true) DEBUG = true;
       else if (qs.debug !== "1" && DEBUG){ DEBUG = false; dbg.style.display = "none"; }
       log("playlist " + (pl.version || "") + " chargée");
-      if (pl.player && cmpVer(pl.player, PLAYER) > 0) reloadSoon("nouveau lecteur " + pl.player);
       preloadVideos();
     })
     .catch(function(e){ st.lastLoadErr = String(e); log("playlist : " + e); });
@@ -232,7 +233,7 @@ function reloadSoon(why){
   // évite une boucle de rechargements si le cache sert encore l'ancien lecteur
   var last = 0;
   try { last = parseInt(localStorage.getItem("ecran_reload") || "0", 10); } catch(e){}
-  if (Date.now() - last < 30 * 60000) return;
+  if (Date.now() - last < 10 * 60000) return;
   try { localStorage.setItem("ecran_reload", String(Date.now())); } catch(e){}
   log("rechargement : " + why);
   setTimeout(function(){ location.reload(); }, 3000);
