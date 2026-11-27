@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-27 08:30",
-  "source": "uefa.com, ligue1.com (LFP), lgef.fff.fr (FFF), maxifoot, footmercato, ESPN, lensois.com, footeo, morning-foot, beIN Sports, fotmob, lessentiel.lu, flashscore, 365scores, sporza.be, rtbf.be — scores croisés sur 2 sources",
+  "updated": "2026-11-27 18:22",
+  "source": "uefa.com, ligue1.com (LFP), fff.fr et lgef.fff.fr (FFF, programme du 8e tour vérifié le 27/11 au soir), rtbf.be (Virton), foot01, maxifoot, footmercato, ESPN, lensois.com, footeo, morning-foot, beIN Sports, fotmob, lessentiel.lu, flashscore, 365scores, sporza.be, rtbf.be — scores croisés sur 2 sources",
   "items": [
     {
       "type": "fixture", "id": "affiche-psg",
