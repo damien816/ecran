@@ -1,22 +1,56 @@
 {
-  "updated": "2026-11-26 18:30",
-  "source": "uefa.com, ligue1.com (LFP), sports.orange.fr, psg.fr, footmercato, ESPN, sportsmole, matchendirect, footeo (FFF), diretta, fotmob, 365scores, walfoot.be, rtbf.be — scores croisés sur 2 sources",
+  "updated": "2026-11-27 08:30",
+  "source": "uefa.com, ligue1.com (LFP), lgef.fff.fr (FFF), maxifoot, footmercato, ESPN, lensois.com, footeo, morning-foot, beIN Sports, fotmob, lessentiel.lu, flashscore, 365scores, sporza.be, rtbf.be — scores croisés sur 2 sources",
   "items": [
     {
-      "type": "fixture", "id": "affiche-om",
-      "eyebrow": "Ligue Europa · ce soir", "home": "Marseille", "away": "Levski Sofia",
-      "homeColor": "#2faee0", "awayColor": "#1d4fa0",
-      "date": "Jeudi 26 novembre · 18h45", "place": "Phase de ligue · 5e journée",
-      "bg": "#1a1030", "accent": "#ff8a1f", "accentInk": "#1a1030", "duration": 10,
-      "to": "2026-11-26"
+      "type": "fixture", "id": "affiche-psg",
+      "eyebrow": "Ligue 1 · samedi", "home": "Paris SG", "away": "Lorient",
+      "homeColor": "#004170", "awayColor": "#f47920",
+      "date": "Samedi 28 novembre · 20h45", "place": "12e journée · Parc des Princes",
+      "bg": "#101a2c", "accent": "#ffd400", "accentInk": "#101a2c", "duration": 10,
+      "to": "2026-11-28"
     },
     {
-      "type": "fixture", "id": "affiche-ol",
-      "eyebrow": "Ligue Europa · ce soir", "home": "Lyon", "away": "Lillestrøm",
-      "homeColor": "#da291c", "awayColor": "#ffd200",
-      "date": "Jeudi 26 novembre · 21h00", "place": "Phase de ligue · 5e journée",
-      "bg": "#1a1030", "accent": "#ff8a1f", "accentInk": "#1a1030", "duration": 10,
-      "to": "2026-11-26"
+      "type": "fixture", "id": "affiche-losc",
+      "eyebrow": "Ligue 1 · samedi", "home": "Le Mans", "away": "Lille",
+      "homeColor": "#f2c200", "awayColor": "#e01e13",
+      "date": "Samedi 28 novembre · 20h45", "place": "12e journée",
+      "bg": "#101a2c", "accent": "#ffd400", "accentInk": "#101a2c", "duration": 10,
+      "to": "2026-11-28"
+    },
+    {
+      "type": "scores", "id": "le-res-jeu",
+      "eyebrow": "Ligue Europa", "title": "Les résultats", "when": "Jeudi 26 novembre",
+      "bg": "#1a1030", "accent": "#ff8a1f", "accentInk": "#1a1030", "duration": 16,
+      "matches": [
+        {"home": "Marseille", "away": "Levski Sofia", "hs": 1, "as": 0, "hl": true},
+        {"home": "Lyon", "away": "Lillestrøm", "hs": 0, "as": 0, "hl": true},
+        {"home": "NEC Nimègue", "away": "Rennes", "hs": 3, "as": 1, "hl": true},
+        {"home": "Olympiakos", "away": "AC Milan", "hs": 2, "as": 4},
+        {"home": "Juventus", "away": "Omonia Nicosie", "hs": 4, "as": 1},
+        {"home": "Viktoria Plzeň", "away": "Benfica", "hs": 4, "as": 0},
+        {"home": "Union SG", "away": "Lech Poznań", "hs": 2, "as": 2},
+        {"home": "OFI Crète", "away": "Anderlecht", "hs": 1, "as": 3},
+        {"home": "Crystal Palace", "away": "Real Sociedad", "hs": 2, "as": 1}
+      ],
+      "to": "2026-12-03"
+    },
+    {
+      "type": "scores", "id": "lc-res-jeu",
+      "eyebrow": "Ligue Conférence", "title": "Les résultats", "when": "Jeudi 26 novembre",
+      "bg": "#06281f", "accent": "#3ee08f", "accentInk": "#06281f", "duration": 16,
+      "matches": [
+        {"home": "Hearts", "away": "Monaco", "hs": 2, "as": 3, "hl": true},
+        {"home": "Brighton", "away": "Craiova", "hs": 4, "as": 0},
+        {"home": "Ajax", "away": "Thoune", "hs": 4, "as": 0},
+        {"home": "Borac Banja Luka", "away": "Atalanta", "hs": 2, "as": 3},
+        {"home": "Iberia Tbilissi", "away": "Getafe", "hs": 1, "as": 0},
+        {"home": "La Gantoise", "away": "Étoile rouge", "hs": 1, "as": 1},
+        {"home": "Hajduk Split", "away": "Saint-Trond", "hs": 0, "as": 2},
+        {"home": "Braga", "away": "KuPS", "hs": 4, "as": 0},
+        {"home": "Fribourg", "away": "Twente", "hs": 2, "as": 1}
+      ],
+      "to": "2026-12-03"
     },
     {
       "type": "scores", "id": "ldc-res-mer",
@@ -51,40 +85,6 @@
         {"home": "Bodø/Glimt", "away": "LASK", "hs": 1, "as": 0}
       ],
       "to": "2026-12-01"
-    },
-    {
-      "type": "scores", "id": "le-prog",
-      "eyebrow": "Ligue Europa", "title": "Ce soir", "when": "Jeudi 26 novembre",
-      "bg": "#1a1030", "accent": "#ff8a1f", "accentInk": "#1a1030", "duration": 16,
-      "matches": [
-        {"home": "Marseille", "away": "Levski Sofia", "time": "18h45", "hl": true},
-        {"home": "Lyon", "away": "Lillestrøm", "time": "21h00", "hl": true},
-        {"home": "NEC Nimègue", "away": "Rennes", "time": "21h00", "hl": true},
-        {"home": "Olympiakos", "away": "AC Milan", "time": "18h45"},
-        {"home": "Viktoria Plzeň", "away": "Benfica", "time": "18h45"},
-        {"home": "Dinamo Zagreb", "away": "Leverkusen", "time": "18h45"},
-        {"home": "Union SG", "away": "Lech Poznań", "time": "18h45"},
-        {"home": "Juventus", "away": "Omonia Nicosie", "time": "21h00"},
-        {"home": "Crystal Palace", "away": "Real Sociedad", "time": "21h00"}
-      ],
-      "to": "2026-11-26"
-    },
-    {
-      "type": "scores", "id": "lc-prog",
-      "eyebrow": "Ligue Conférence", "title": "Ce soir", "when": "Jeudi 26 novembre",
-      "bg": "#06281f", "accent": "#3ee08f", "accentInk": "#06281f", "duration": 16,
-      "matches": [
-        {"home": "Hearts", "away": "Monaco", "time": "18h45", "hl": true},
-        {"home": "Brighton", "away": "Craiova", "time": "18h45"},
-        {"home": "Ajax", "away": "Thoune", "time": "18h45"},
-        {"home": "Iberia Tbilissi", "away": "Getafe", "time": "18h45"},
-        {"home": "Borac Banja Luka", "away": "Atalanta", "time": "21h00"},
-        {"home": "La Gantoise", "away": "Étoile rouge", "time": "21h00"},
-        {"home": "Hajduk Split", "away": "Saint-Trond", "time": "21h00"},
-        {"home": "Braga", "away": "KuPS", "time": "21h00"},
-        {"home": "Fribourg", "away": "Twente", "time": "21h00"}
-      ],
-      "to": "2026-11-26"
     },
     {
       "type": "scores", "id": "l1-res",
@@ -122,16 +122,16 @@
     },
     {
       "type": "scores", "id": "cdf-8e",
-      "eyebrow": "Coupe de France", "title": "8e tour · nos clubs lorrains", "when": "28 et 29 novembre",
+      "eyebrow": "Coupe de France", "title": "8e tour · nos clubs lorrains", "when": "Samedi 28 et dimanche 29 novembre",
       "bg": "#101a2c", "accent": "#ffd400", "accentInk": "#101a2c", "duration": 16,
       "matches": [
-        {"home": "Épinal", "away": "Amiens", "time": "sam.", "hl": true},
-        {"home": "Bourg-Péronnas", "away": "Thionville", "time": "sam.", "hl": true},
-        {"home": "Furiani-Agliani", "away": "Nancy", "time": "sam.", "hl": true},
-        {"home": "Talange", "away": "Oberlauterbach", "time": "dim.", "hl": true},
-        {"home": "Saint-Dié", "away": "Sochaux", "time": "dim.", "hl": true}
+        {"home": "Épinal", "away": "Amiens", "time": "sam. 15h00", "hl": true},
+        {"home": "Bourg-Péronnas", "away": "Thionville", "time": "sam. 18h00", "hl": true},
+        {"home": "Furiani-Agliani", "away": "Nancy", "time": "sam. 19h00", "hl": true},
+        {"home": "Talange", "away": "Oberlauterbach", "time": "dim. 13h30", "hl": true},
+        {"home": "Saint-Dié", "away": "Sochaux", "time": "dim. 14h00", "hl": true}
       ],
-      "note": "Les clubs de Ligue 1 entrent en lice aux 32es de finale.",
+      "note": "Saint-Dié a éliminé le FC Metz (1-0) au 7e tour. Les clubs de Ligue 1 entrent en lice aux 32es de finale.",
       "to": "2026-11-29"
     },
     {
