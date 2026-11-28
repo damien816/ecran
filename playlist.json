@@ -1,5 +1,5 @@
 {
- "version": "2026-11-27 18:22",
+ "version": "2026-11-28 08:20",
  "player": "1.3",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -435,7 +435,8 @@
     {
      "home": "Brest",
      "away": "Paris FC",
-     "time": "ven. 20h45"
+     "hs": 1,
+     "as": 0
     },
     {
      "home": "Angers",

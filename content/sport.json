@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-27 18:22",
-  "source": "uefa.com, ligue1.com (LFP), fff.fr et lgef.fff.fr (FFF, programme du 8e tour vérifié le 27/11 au soir), rtbf.be (Virton), foot01, maxifoot, footmercato, ESPN, lensois.com, footeo, morning-foot, beIN Sports, fotmob, lessentiel.lu, flashscore, 365scores, sporza.be, rtbf.be — scores croisés sur 2 sources",
+  "updated": "2026-11-28 08:20",
+  "source": "uefa.com, ligue1.com (LFP), fff.fr et lgef.fff.fr (FFF, programme du 8e tour vérifié le 27/11 au soir), rtbf.be (Virton), eurosport.fr et lyonfoot.com (Brest-Paris FC), foot01, maxifoot, footmercato, ESPN, lensois.com, footeo, morning-foot, beIN Sports, fotmob, lessentiel.lu, flashscore, 365scores, sporza.be, rtbf.be — scores croisés sur 2 sources",
   "items": [
     {
       "type": "fixture", "id": "affiche-psg",
@@ -108,7 +108,7 @@
       "eyebrow": "Ligue 1", "title": "Le programme", "when": "12e journée · 27 au 29 novembre",
       "bg": "#101a2c", "accent": "#ffd400", "accentInk": "#101a2c", "duration": 16,
       "matches": [
-        {"home": "Brest", "away": "Paris FC", "time": "ven. 20h45"},
+        {"home": "Brest", "away": "Paris FC", "hs": 1, "as": 0},
         {"home": "Angers", "away": "Lens", "time": "sam. 17h15"},
         {"home": "Paris SG", "away": "Lorient", "time": "sam. 20h45"},
         {"home": "Le Mans", "away": "Lille", "time": "sam. 20h45"},
