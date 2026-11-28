@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28 08:20",
-  "source": "uefa.com, ligue1.com (LFP), fff.fr et lgef.fff.fr (FFF, programme du 8e tour vérifié le 27/11 au soir), rtbf.be (Virton), eurosport.fr et lyonfoot.com (Brest-Paris FC), foot01, maxifoot, footmercato, ESPN, lensois.com, footeo, morning-foot, beIN Sports, fotmob, lessentiel.lu, flashscore, 365scores, sporza.be, rtbf.be — scores croisés sur 2 sources",
+  "updated": "2026-11-28 18:25",
+  "source": "uefa.com, ligue1.com (LFP, horaires de la 12e journée revérifiés le 28/11 au soir), fff.fr (8e tour de Coupe de France, Épinal-Amiens) et footeo, lgef.fff.fr, rtbf.be (Virton), eurosport.fr et lyonfoot.com (Brest-Paris FC), futbol24 et besoccer (Rodange), foot01, maxifoot, footmercato, ESPN, lensois.com, morning-foot, beIN Sports, fotmob, lessentiel.lu, flashscore, 365scores, sporza.be — scores croisés sur 2 sources",
   "items": [
     {
       "type": "fixture", "id": "affiche-psg",
@@ -11,12 +11,12 @@
       "to": "2026-11-28"
     },
     {
-      "type": "fixture", "id": "affiche-losc",
-      "eyebrow": "Ligue 1 · samedi", "home": "Le Mans", "away": "Lille",
-      "homeColor": "#f2c200", "awayColor": "#e01e13",
-      "date": "Samedi 28 novembre · 20h45", "place": "12e journée",
+      "type": "fixture", "id": "affiche-om",
+      "eyebrow": "Ligue 1 · dimanche", "home": "Auxerre", "away": "Marseille",
+      "homeColor": "#0b4ea2", "awayColor": "#2faee0",
+      "date": "Dimanche 29 novembre · 15h00", "place": "12e journée · Stade de l'Abbé-Deschamps",
       "bg": "#101a2c", "accent": "#ffd400", "accentInk": "#101a2c", "duration": 10,
-      "to": "2026-11-28"
+      "to": "2026-11-29"
     },
     {
       "type": "scores", "id": "le-res-jeu",
@@ -125,8 +125,9 @@
       "eyebrow": "Coupe de France", "title": "8e tour · nos clubs lorrains", "when": "Samedi 28 et dimanche 29 novembre",
       "bg": "#101a2c", "accent": "#ffd400", "accentInk": "#101a2c", "duration": 16,
       "matches": [
-        {"home": "Épinal", "away": "Amiens", "time": "sam. 15h00", "hl": true},
+        {"home": "Épinal", "away": "Amiens", "hs": 2, "as": 0, "hl": true},
         {"home": "Bourg-Péronnas", "away": "Thionville", "time": "sam. 18h00", "hl": true},
+        {"home": "Vermelles", "away": "Thaon", "time": "sam. 18h00", "hl": true},
         {"home": "Furiani-Agliani", "away": "Nancy", "time": "sam. 19h00", "hl": true},
         {"home": "Talange", "away": "Oberlauterbach", "time": "dim. 13h30", "hl": true},
         {"home": "Saint-Dié", "away": "Sochaux", "time": "dim. 14h00", "hl": true}
@@ -144,6 +145,8 @@
         {"home": "Differdange", "away": "Niederkorn", "hs": 4, "as": 4, "hl": true, "comp": "BGL Ligue · dim. 22/11"},
         {"home": "Atert Bissen", "away": "Differdange", "time": "dim. 29/11", "hl": true, "comp": "BGL Ligue"},
         {"home": "Niederkorn", "away": "Rosport", "time": "dim. 29/11", "hl": true, "comp": "BGL Ligue"},
+        {"home": "Rodange", "away": "Belval Belvaux", "hs": 3, "as": 2, "hl": true, "comp": "Promotion d'Honneur · dim. 22/11"},
+        {"home": "Avenir Beggen", "away": "Rodange", "time": "dim. 29/11", "hl": true, "comp": "Promotion d'Honneur"},
         {"home": "Club NXT", "away": "Virton", "hs": 2, "as": 2, "hl": true, "comp": "Challenger Pro League · ven. 20/11"},
         {"home": "Virton", "away": "Dender", "time": "dim. 29/11", "hl": true, "comp": "Challenger Pro League"}
       ],
