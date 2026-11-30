@@ -1,22 +1,40 @@
 {
-  "updated": "2026-11-28 18:25",
-  "source": "uefa.com, ligue1.com (LFP, horaires de la 12e journée revérifiés le 28/11 au soir), fff.fr (8e tour de Coupe de France, Épinal-Amiens) et footeo, lgef.fff.fr, rtbf.be (Virton), eurosport.fr et lyonfoot.com (Brest-Paris FC), futbol24 et besoccer (Rodange), foot01, maxifoot, footmercato, ESPN, lensois.com, morning-foot, beIN Sports, fotmob, lessentiel.lu, flashscore, 365scores, sporza.be — scores croisés sur 2 sources",
+  "updated": "2026-11-30 08:30",
+  "source": "uefa.com (coupes d'Europe, calendrier : 6e journée de Ligue des champions les 8 et 9 décembre), ligue1.com (LFP : programmation de la 13e journée de Ligue 1 et de la 14e journée de Ligue 2), sport-minute, foot01, kickfootball, footeo, parisfans (12e journée de Ligue 1), footeo, footmercato, foot01, peuple-vert, footamateur Ouest-France (8e tour de Coupe de France), lessentiel.lu, fotmob, 365scores, livesoccertv (BGL Ligue), besoccer, footballtransfers (Rodange), lavenir.net, dhnet.be, revirton.be (Virton), sportcorico (Longwy) — scores croisés sur 2 sources",
   "items": [
     {
-      "type": "fixture", "id": "affiche-psg",
-      "eyebrow": "Ligue 1 · samedi", "home": "Paris SG", "away": "Lorient",
-      "homeColor": "#004170", "awayColor": "#f47920",
-      "date": "Samedi 28 novembre · 20h45", "place": "12e journée · Parc des Princes",
-      "bg": "#101a2c", "accent": "#ffd400", "accentInk": "#101a2c", "duration": 10,
-      "to": "2026-11-28"
+      "type": "scores", "id": "ldc-res-mar",
+      "eyebrow": "Ligue des champions", "title": "Les résultats", "when": "Mardi 24 novembre",
+      "bg": "#0b1640", "accent": "#4fc3ff", "accentInk": "#071027", "duration": 16,
+      "matches": [
+        {"home": "Leipzig", "away": "Lens", "hs": 3, "as": 1, "hl": true},
+        {"home": "Real Madrid", "away": "PSV Eindhoven", "hs": 5, "as": 1},
+        {"home": "Arsenal", "away": "Dortmund", "hs": 1, "as": 1},
+        {"home": "Manchester City", "away": "Naples", "hs": 2, "as": 2},
+        {"home": "Feyenoord", "away": "FC Porto", "hs": 0, "as": 1},
+        {"home": "Galatasaray", "away": "Aston Villa", "hs": 1, "as": 0},
+        {"home": "Slovan Bratislava", "away": "Betis Séville", "hs": 0, "as": 2},
+        {"home": "Côme", "away": "AEK Athènes", "hs": 1, "as": 0},
+        {"home": "Bodø/Glimt", "away": "LASK", "hs": 1, "as": 0}
+      ],
+      "to": "2026-12-01"
     },
     {
-      "type": "fixture", "id": "affiche-om",
-      "eyebrow": "Ligue 1 · dimanche", "home": "Auxerre", "away": "Marseille",
-      "homeColor": "#0b4ea2", "awayColor": "#2faee0",
-      "date": "Dimanche 29 novembre · 15h00", "place": "12e journée · Stade de l'Abbé-Deschamps",
-      "bg": "#101a2c", "accent": "#ffd400", "accentInk": "#101a2c", "duration": 10,
-      "to": "2026-11-29"
+      "type": "scores", "id": "ldc-res-mer",
+      "eyebrow": "Ligue des champions", "title": "Les résultats", "when": "Mercredi 25 novembre",
+      "bg": "#0b1640", "accent": "#4fc3ff", "accentInk": "#071027", "duration": 16,
+      "matches": [
+        {"home": "Lille", "away": "Bayern Munich", "hs": 2, "as": 1, "hl": true},
+        {"home": "Paris SG", "away": "AS Rome", "hs": 2, "as": 2, "hl": true},
+        {"home": "Sabah", "away": "FC Barcelone", "hs": 1, "as": 4},
+        {"home": "Club Bruges", "away": "Liverpool", "hs": 0, "as": 3},
+        {"home": "Sporting CP", "away": "Manchester United", "hs": 2, "as": 2},
+        {"home": "Inter Milan", "away": "Stuttgart", "hs": 2, "as": 0},
+        {"home": "Atlético Madrid", "away": "Viking", "hs": 2, "as": 0},
+        {"home": "Slavia Prague", "away": "Villarreal", "hs": 0, "as": 1},
+        {"home": "Shakhtar Donetsk", "away": "Fenerbahçe", "hs": 0, "as": 1}
+      ],
+      "to": "2026-12-02"
     },
     {
       "type": "scores", "id": "le-res-jeu",
@@ -53,72 +71,38 @@
       "to": "2026-12-03"
     },
     {
-      "type": "scores", "id": "ldc-res-mer",
-      "eyebrow": "Ligue des champions", "title": "Les résultats", "when": "Mercredi 25 novembre",
-      "bg": "#0b1640", "accent": "#4fc3ff", "accentInk": "#071027", "duration": 16,
-      "matches": [
-        {"home": "Lille", "away": "Bayern Munich", "hs": 2, "as": 1, "hl": true},
-        {"home": "Paris SG", "away": "AS Rome", "hs": 2, "as": 2, "hl": true},
-        {"home": "Sabah", "away": "FC Barcelone", "hs": 1, "as": 4},
-        {"home": "Club Bruges", "away": "Liverpool", "hs": 0, "as": 3},
-        {"home": "Sporting CP", "away": "Manchester United", "hs": 2, "as": 2},
-        {"home": "Inter Milan", "away": "Stuttgart", "hs": 2, "as": 0},
-        {"home": "Atlético Madrid", "away": "Viking", "hs": 2, "as": 0},
-        {"home": "Slavia Prague", "away": "Villarreal", "hs": 0, "as": 1},
-        {"home": "Shakhtar Donetsk", "away": "Fenerbahçe", "hs": 0, "as": 1}
-      ],
-      "to": "2026-12-02"
-    },
-    {
-      "type": "scores", "id": "ldc-res-mar",
-      "eyebrow": "Ligue des champions", "title": "Les résultats", "when": "Mardi 24 novembre",
-      "bg": "#0b1640", "accent": "#4fc3ff", "accentInk": "#071027", "duration": 16,
-      "matches": [
-        {"home": "Leipzig", "away": "Lens", "hs": 3, "as": 1, "hl": true},
-        {"home": "Real Madrid", "away": "PSV Eindhoven", "hs": 5, "as": 1},
-        {"home": "Arsenal", "away": "Dortmund", "hs": 1, "as": 1},
-        {"home": "Manchester City", "away": "Naples", "hs": 2, "as": 2},
-        {"home": "Feyenoord", "away": "FC Porto", "hs": 0, "as": 1},
-        {"home": "Galatasaray", "away": "Aston Villa", "hs": 1, "as": 0},
-        {"home": "Slovan Bratislava", "away": "Betis Séville", "hs": 0, "as": 2},
-        {"home": "Côme", "away": "AEK Athènes", "hs": 1, "as": 0},
-        {"home": "Bodø/Glimt", "away": "LASK", "hs": 1, "as": 0}
-      ],
-      "to": "2026-12-01"
-    },
-    {
       "type": "scores", "id": "l1-res",
-      "eyebrow": "Ligue 1", "title": "Les derniers résultats", "when": "11e journée · 20 au 22 novembre",
-      "bg": "#101a2c", "accent": "#ffd400", "accentInk": "#101a2c", "duration": 16,
-      "matches": [
-        {"home": "Nice", "away": "Paris SG", "hs": 2, "as": 3},
-        {"home": "Marseille", "away": "Le Mans", "hs": 2, "as": 3},
-        {"home": "Lille", "away": "Lyon", "hs": 0, "as": 1},
-        {"home": "Lens", "away": "Toulouse", "hs": 1, "as": 1},
-        {"home": "Monaco", "away": "Auxerre", "hs": 1, "as": 1},
-        {"home": "Strasbourg", "away": "Brest", "hs": 0, "as": 1},
-        {"home": "Paris FC", "away": "Angers", "hs": 4, "as": 0},
-        {"home": "Lorient", "away": "Rennes", "hs": 1, "as": 1},
-        {"home": "Troyes", "away": "Le Havre", "hs": 3, "as": 1}
-      ],
-      "to": "2026-11-29"
-    },
-    {
-      "type": "scores", "id": "l1-prog",
-      "eyebrow": "Ligue 1", "title": "Le programme", "when": "12e journée · 27 au 29 novembre",
+      "eyebrow": "Ligue 1", "title": "Les derniers résultats", "when": "12e journée · 27 au 29 novembre",
       "bg": "#101a2c", "accent": "#ffd400", "accentInk": "#101a2c", "duration": 16,
       "matches": [
         {"home": "Brest", "away": "Paris FC", "hs": 1, "as": 0},
-        {"home": "Angers", "away": "Lens", "time": "sam. 17h15"},
-        {"home": "Paris SG", "away": "Lorient", "time": "sam. 20h45"},
-        {"home": "Le Mans", "away": "Lille", "time": "sam. 20h45"},
-        {"home": "Le Havre", "away": "Strasbourg", "time": "sam. 20h45"},
-        {"home": "Nice", "away": "Troyes", "time": "sam. 20h45"},
-        {"home": "Auxerre", "away": "Marseille", "time": "dim. 15h00"},
-        {"home": "Toulouse", "away": "Rennes", "time": "dim. 17h15"},
-        {"home": "Lyon", "away": "Monaco", "time": "dim. 20h45"}
+        {"home": "Angers", "away": "Lens", "hs": 2, "as": 5},
+        {"home": "Paris SG", "away": "Lorient", "hs": 2, "as": 0},
+        {"home": "Le Mans", "away": "Lille", "hs": 2, "as": 1},
+        {"home": "Le Havre", "away": "Strasbourg", "hs": 1, "as": 3},
+        {"home": "Nice", "away": "Troyes", "hs": 4, "as": 1},
+        {"home": "Auxerre", "away": "Marseille", "hs": 0, "as": 2},
+        {"home": "Toulouse", "away": "Rennes", "hs": 3, "as": 2},
+        {"home": "Lyon", "away": "Monaco", "hs": 1, "as": 3}
       ],
-      "to": "2026-11-29"
+      "to": "2026-12-06"
+    },
+    {
+      "type": "scores", "id": "l1-prog",
+      "eyebrow": "Ligue 1", "title": "Le programme", "when": "13e journée · 4 au 6 décembre",
+      "bg": "#101a2c", "accent": "#ffd400", "accentInk": "#101a2c", "duration": 16,
+      "matches": [
+        {"home": "Toulouse", "away": "Paris SG", "time": "ven. 20h45"},
+        {"home": "Lille", "away": "Auxerre", "time": "sam. 17h15"},
+        {"home": "Lens", "away": "Le Havre", "time": "sam. 20h45"},
+        {"home": "Monaco", "away": "Angers", "time": "sam. 20h45"},
+        {"home": "Strasbourg", "away": "Lorient", "time": "sam. 20h45"},
+        {"home": "Paris FC", "away": "Le Mans", "time": "sam. 20h45"},
+        {"home": "Troyes", "away": "Lyon", "time": "dim. 15h00"},
+        {"home": "Rennes", "away": "Brest", "time": "dim. 17h15"},
+        {"home": "Marseille", "away": "Nice", "time": "dim. 20h45"}
+      ],
+      "to": "2026-12-06"
     },
     {
       "type": "scores", "id": "cdf-8e",
@@ -126,31 +110,34 @@
       "bg": "#101a2c", "accent": "#ffd400", "accentInk": "#101a2c", "duration": 16,
       "matches": [
         {"home": "Épinal", "away": "Amiens", "hs": 2, "as": 0, "hl": true},
-        {"home": "Bourg-Péronnas", "away": "Thionville", "time": "sam. 18h00", "hl": true},
-        {"home": "Vermelles", "away": "Thaon", "time": "sam. 18h00", "hl": true},
-        {"home": "Furiani-Agliani", "away": "Nancy", "time": "sam. 19h00", "hl": true},
-        {"home": "Talange", "away": "Oberlauterbach", "time": "dim. 13h30", "hl": true},
-        {"home": "Saint-Dié", "away": "Sochaux", "time": "dim. 14h00", "hl": true}
+        {"home": "Bourg-Péronnas", "away": "Thionville", "hs": 3, "as": 0, "hl": true},
+        {"home": "Vermelles", "away": "Thaon", "hs": 0, "as": 2, "hl": true},
+        {"home": "Furiani-Agliani", "away": "Nancy", "hs": 0, "as": 2, "hl": true},
+        {"home": "Talange", "away": "Oberlauterbach", "hs": 0, "as": 4, "hl": true},
+        {"home": "Saint-Dié", "away": "Sochaux", "hs": 0, "as": 0, "pen": "tab 1-3", "hl": true}
       ],
-      "note": "Saint-Dié a éliminé le FC Metz (1-0) au 7e tour. Les clubs de Ligue 1 entrent en lice aux 32es de finale.",
-      "to": "2026-11-29"
+      "note": "Nancy, Épinal et Thaon qualifiés pour les 32es de finale, où entrent en lice les clubs de Ligue 1 (tirage au sort le lundi 30 novembre).",
+      "to": "2026-12-06"
     },
     {
       "type": "scores", "id": "region",
       "eyebrow": "Nos clubs de la région", "title": "Résultats et prochains matchs", "when": "Lorraine · Luxembourg · Belgique",
       "bg": "#0b2f8a", "accent": "#ffd400", "accentInk": "#0b1a3d", "duration": 16,
       "matches": [
-        {"home": "Metz", "away": "Boulogne", "hs": 2, "as": 1, "hl": true, "comp": "Ligue 2 · ven. 20/11"},
-        {"home": "Clermont", "away": "Metz", "time": "ven. 4/12 20h00", "hl": true, "comp": "Ligue 2"},
+        {"home": "Longwy", "away": "Les Ayvelles", "time": "dim. 6/12", "hl": true, "comp": "Régional 3"},
         {"home": "Differdange", "away": "Niederkorn", "hs": 4, "as": 4, "hl": true, "comp": "BGL Ligue · dim. 22/11"},
-        {"home": "Atert Bissen", "away": "Differdange", "time": "dim. 29/11", "hl": true, "comp": "BGL Ligue"},
-        {"home": "Niederkorn", "away": "Rosport", "time": "dim. 29/11", "hl": true, "comp": "BGL Ligue"},
-        {"home": "Rodange", "away": "Belval Belvaux", "hs": 3, "as": 2, "hl": true, "comp": "Promotion d'Honneur · dim. 22/11"},
-        {"home": "Avenir Beggen", "away": "Rodange", "time": "dim. 29/11", "hl": true, "comp": "Promotion d'Honneur"},
-        {"home": "Club NXT", "away": "Virton", "hs": 2, "as": 2, "hl": true, "comp": "Challenger Pro League · ven. 20/11"},
-        {"home": "Virton", "away": "Dender", "time": "dim. 29/11", "hl": true, "comp": "Challenger Pro League"}
+        {"home": "Differdange", "away": "Strassen", "time": "dim. 6/12", "hl": true, "comp": "BGL Ligue"},
+        {"home": "Niederkorn", "away": "Rosport", "hs": 6, "as": 0, "hl": true, "comp": "BGL Ligue · dim. 29/11"},
+        {"home": "Dudelange", "away": "Niederkorn", "time": "dim. 6/12", "hl": true, "comp": "BGL Ligue"},
+        {"home": "Beggen", "away": "Rodange", "hs": 2, "as": 3, "hl": true, "comp": "Promotion d'Honneur · dim. 29/11"},
+        {"home": "Lux. City", "away": "Rodange", "time": "dim. 6/12", "hl": true, "comp": "Promotion d'Honneur"},
+        {"home": "Virton", "away": "Dender", "hs": 0, "as": 2, "hl": true, "comp": "Challenger Pro League · dim. 29/11"},
+        {"home": "Gantoise B", "away": "Virton", "time": "ven. 4/12 20h00", "hl": true, "comp": "Challenger Pro League"},
+        {"home": "Metz", "away": "Boulogne", "hs": 2, "as": 1, "hl": true, "comp": "Ligue 2 · ven. 20/11"},
+        {"home": "Clermont", "away": "Metz", "time": "ven. 4/12 20h00", "hl": true, "comp": "Ligue 2"}
       ],
-      "to": "2026-11-29"
+      "note": "Atert Bissen – Differdange, prévu le 29/11, a été reporté (pelouse impraticable).",
+      "to": "2026-12-06"
     }
   ]
 }
