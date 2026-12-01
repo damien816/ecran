@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01 08:45",
-  "source": "Mise à jour du 01/12 au matin : uefa.com (programme de la 6e journée de Ligue des champions, mardi 8 décembre : 18h45 indiqué match par match, 21h00 selon la règle UEFA « kick-offs are 21:00 unless stated, all times CET »), fotmob (Clermont – Metz ven. 4/12 20h00 ; Atert Bissen – Differdange toujours reporté sans nouvelle date ; dernier match de Metz le 20/11, plus de 10 jours, résultat retiré), footmercato (tirage des 32es de Coupe de France du 30/11 : une seule source lue, affiches non publiées). Contrôle du 30/11 au soir : sportcorico (Longwy, dernier match 22/11 non confirmé par une 2e source, donc non affiché), lessentiel.lu. Base : uefa.com (coupes d'Europe, calendrier : 6e journée de Ligue des champions les 8 et 9 décembre), ligue1.com (LFP : programmation de la 13e journée de Ligue 1 et de la 14e journée de Ligue 2), sport-minute, foot01, kickfootball, footeo, parisfans (12e journée de Ligue 1), footeo, footmercato, foot01, peuple-vert, footamateur Ouest-France (8e tour de Coupe de France), lessentiel.lu, fotmob, 365scores, livesoccertv (BGL Ligue), besoccer, footballtransfers (Rodange), lavenir.net, dhnet.be, revirton.be (Virton), sportcorico (Longwy) — scores croisés sur 2 sources",
+  "updated": "2026-12-01 18:20",
+  "source": "Contrôle du 01/12 au soir : uefa.com (calendrier 2026-27 mis à jour le 30/11 : programme du mercredi 9 décembre, 18h45 indiqué match par match, sinon « coup d'envoi à 21 heures sauf mention »), sport-flash (mêmes matchs et mêmes heures), fotmob (Atert Bissen – Differdange toujours reporté, sans nouvelle date), sporza (Virton éliminé de la Coupe de Belgique le 18/10). Mise à jour du 01/12 au matin : uefa.com (programme de la 6e journée de Ligue des champions, mardi 8 décembre : 18h45 indiqué match par match, 21h00 selon la règle UEFA « kick-offs are 21:00 unless stated, all times CET »), fotmob (Clermont – Metz ven. 4/12 20h00 ; Atert Bissen – Differdange toujours reporté sans nouvelle date ; dernier match de Metz le 20/11, plus de 10 jours, résultat retiré), footmercato (tirage des 32es de Coupe de France du 30/11 : une seule source lue, affiches non publiées). Contrôle du 30/11 au soir : sportcorico (Longwy, dernier match 22/11 non confirmé par une 2e source, donc non affiché), lessentiel.lu. Base : uefa.com (coupes d'Europe, calendrier : 6e journée de Ligue des champions les 8 et 9 décembre), ligue1.com (LFP : programmation de la 13e journée de Ligue 1 et de la 14e journée de Ligue 2), sport-minute, foot01, kickfootball, footeo, parisfans (12e journée de Ligue 1), footeo, footmercato, foot01, peuple-vert, footamateur Ouest-France (8e tour de Coupe de France), lessentiel.lu, fotmob, 365scores, livesoccertv (BGL Ligue), besoccer, footballtransfers (Rodange), lavenir.net, dhnet.be, revirton.be (Virton), sportcorico (Longwy) — scores croisés sur 2 sources",
   "items": [
     {
       "type": "scores", "id": "ldc-res-mar",
@@ -86,6 +86,24 @@
         {"home": "Viking", "away": "Feyenoord", "time": "18h45"}
       ],
       "to": "2026-12-08"
+    },
+    {
+      "type": "scores", "id": "ldc-prog-mer",
+      "eyebrow": "Ligue des champions", "title": "Le programme", "when": "6e journée · mercredi 9 décembre",
+      "bg": "#0b1640", "accent": "#4fc3ff", "accentInk": "#071027", "duration": 16,
+      "matches": [
+        {"home": "Lens", "away": "Bodø/Glimt", "time": "21h00", "hl": true},
+        {"home": "Stuttgart", "away": "Lille", "time": "21h00", "hl": true},
+        {"home": "Arsenal", "away": "Real Madrid", "time": "21h00"},
+        {"home": "Liverpool", "away": "FC Porto", "time": "21h00"},
+        {"home": "Dortmund", "away": "Inter Milan", "time": "21h00"},
+        {"home": "PSV Eindhoven", "away": "Atlético Madrid", "time": "21h00"},
+        {"home": "LASK", "away": "Fenerbahçe", "time": "21h00"},
+        {"home": "Betis Séville", "away": "Côme", "time": "18h45"},
+        {"home": "Slovan Bratislava", "away": "Shakhtar Donetsk", "time": "18h45"}
+      ],
+      "from": "2026-12-02",
+      "to": "2026-12-09"
     },
     {
       "type": "scores", "id": "l1-res",
