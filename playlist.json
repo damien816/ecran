@@ -1,5 +1,5 @@
 {
- "version": "2026-11-30 18:20",
+ "version": "2026-12-01 08:27",
  "player": "1.3",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -313,6 +313,66 @@
   },
   {
    "type": "scores",
+   "id": "ldc-prog-mar",
+   "eyebrow": "Ligue des champions",
+   "title": "Le programme",
+   "when": "6e journée · mardi 8 décembre",
+   "bg": "#0b1640",
+   "accent": "#4fc3ff",
+   "accentInk": "#071027",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Aston Villa",
+     "away": "Paris SG",
+     "time": "21h00",
+     "hl": true
+    },
+    {
+     "home": "FC Barcelone",
+     "away": "Manchester City",
+     "time": "21h00"
+    },
+    {
+     "home": "Bayern Munich",
+     "away": "Slavia Prague",
+     "time": "21h00"
+    },
+    {
+     "home": "Manchester United",
+     "away": "Leipzig",
+     "time": "21h00"
+    },
+    {
+     "home": "Naples",
+     "away": "Club Bruges",
+     "time": "21h00"
+    },
+    {
+     "home": "AS Rome",
+     "away": "Sporting CP",
+     "time": "21h00"
+    },
+    {
+     "home": "AEK Athènes",
+     "away": "Galatasaray",
+     "time": "21h00"
+    },
+    {
+     "home": "Villarreal",
+     "away": "Sabah",
+     "time": "18h45"
+    },
+    {
+     "home": "Viking",
+     "away": "Feyenoord",
+     "time": "18h45"
+    }
+   ],
+   "to": "2026-12-08"
+  },
+  {
+   "type": "scores",
    "id": "l1-res",
    "eyebrow": "Ligue 1",
    "title": "Les derniers résultats",
@@ -380,6 +440,16 @@
    "to": "2026-12-06"
   },
   {
+   "type": "video",
+   "id": "puma-portugal",
+   "brand": "Puma",
+   "src": "media/puma-portugal-por-amor-60s.mp4",
+   "source": "Puma « Por Amor à Camisola » (Portugal), 60 s 16:9, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26",
+   "duration": 63,
+   "codec": "avc1.640029"
+  },
+  {
    "type": "scores",
    "id": "l1-prog",
    "eyebrow": "Ligue 1",
@@ -439,16 +509,6 @@
    "to": "2026-12-06"
   },
   {
-   "type": "video",
-   "id": "puma-portugal",
-   "brand": "Puma",
-   "src": "media/puma-portugal-por-amor-60s.mp4",
-   "source": "Puma « Por Amor à Camisola » (Portugal), 60 s 16:9, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26",
-   "duration": 63,
-   "codec": "avc1.640029"
-  },
-  {
    "type": "scores",
    "id": "cdf-8e",
    "eyebrow": "Coupe de France",
@@ -503,8 +563,18 @@
      "hl": true
     }
    ],
-   "note": "Nancy, Épinal et Thaon qualifiés pour les 32es de finale, où entrent en lice les clubs de Ligue 1 (tirage au sort le lundi 30 novembre).",
+   "note": "Nancy, Épinal et Thaon qualifiés pour les 32es de finale, où entrent en lice les clubs de Ligue 1.",
    "to": "2026-12-06"
+  },
+  {
+   "type": "video",
+   "id": "its-engages-foot",
+   "brand": "Intersport",
+   "src": "media/intersport-engages-foot-15s.mp4",
+   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
+   "from": "2026-11-26",
+   "duration": 18,
+   "codec": "avc1.4d0029"
   },
   {
    "type": "scores",
@@ -585,14 +655,6 @@
      "comp": "Challenger Pro League"
     },
     {
-     "home": "Metz",
-     "away": "Boulogne",
-     "hs": 2,
-     "as": 1,
-     "hl": true,
-     "comp": "Ligue 2 · ven. 20/11"
-    },
-    {
      "home": "Clermont",
      "away": "Metz",
      "time": "ven. 4/12 20h00",
@@ -602,16 +664,6 @@
    ],
    "note": "Atert Bissen – Differdange, prévu le 29/11, a été reporté (pelouse impraticable).",
    "to": "2026-12-06"
-  },
-  {
-   "type": "video",
-   "id": "its-engages-foot",
-   "brand": "Intersport",
-   "src": "media/intersport-engages-foot-15s.mp4",
-   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
-   "from": "2026-11-26",
-   "duration": 18,
-   "codec": "avc1.4d0029"
   },
   {
    "type": "scores",
@@ -681,6 +733,16 @@
     }
    ],
    "to": "2026-12-01"
+  },
+  {
+   "type": "video",
+   "id": "puma-be-the-future",
+   "brand": "Puma",
+   "src": "media/puma-be-the-future.mp4",
+   "source": "Puma « Be the Future », film vertical recadré 16:9 sur fond flou, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26",
+   "duration": 69,
+   "codec": "avc1.640029"
   },
   {
    "type": "scores",
@@ -753,16 +815,6 @@
    "to": "2026-12-02"
   },
   {
-   "type": "video",
-   "id": "puma-be-the-future",
-   "brand": "Puma",
-   "src": "media/puma-be-the-future.mp4",
-   "source": "Puma « Be the Future », film vertical recadré 16:9 sur fond flou, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26",
-   "duration": 69,
-   "codec": "avc1.640029"
-  },
-  {
    "type": "scores",
    "id": "le-res-jeu",
    "eyebrow": "Ligue Europa",
@@ -827,75 +879,6 @@
     {
      "home": "Crystal Palace",
      "away": "Real Sociedad",
-     "hs": 2,
-     "as": 1
-    }
-   ],
-   "to": "2026-12-03"
-  },
-  {
-   "type": "scores",
-   "id": "lc-res-jeu",
-   "eyebrow": "Ligue Conférence",
-   "title": "Les résultats",
-   "when": "Jeudi 26 novembre",
-   "bg": "#06281f",
-   "accent": "#3ee08f",
-   "accentInk": "#06281f",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Hearts",
-     "away": "Monaco",
-     "hs": 2,
-     "as": 3,
-     "hl": true
-    },
-    {
-     "home": "Brighton",
-     "away": "Craiova",
-     "hs": 4,
-     "as": 0
-    },
-    {
-     "home": "Ajax",
-     "away": "Thoune",
-     "hs": 4,
-     "as": 0
-    },
-    {
-     "home": "Borac Banja Luka",
-     "away": "Atalanta",
-     "hs": 2,
-     "as": 3
-    },
-    {
-     "home": "Iberia Tbilissi",
-     "away": "Getafe",
-     "hs": 1,
-     "as": 0
-    },
-    {
-     "home": "La Gantoise",
-     "away": "Étoile rouge",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "home": "Hajduk Split",
-     "away": "Saint-Trond",
-     "hs": 0,
-     "as": 2
-    },
-    {
-     "home": "Braga",
-     "away": "KuPS",
-     "hs": 4,
-     "as": 0
-    },
-    {
-     "home": "Fribourg",
-     "away": "Twente",
      "hs": 2,
      "as": 1
     }
