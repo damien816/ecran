@@ -1,24 +1,7 @@
 {
-  "updated": "2026-12-01 18:20",
-  "source": "Contrôle du 01/12 au soir : uefa.com (calendrier 2026-27 mis à jour le 30/11 : programme du mercredi 9 décembre, 18h45 indiqué match par match, sinon « coup d'envoi à 21 heures sauf mention »), sport-flash (mêmes matchs et mêmes heures), fotmob (Atert Bissen – Differdange toujours reporté, sans nouvelle date), sporza (Virton éliminé de la Coupe de Belgique le 18/10). Mise à jour du 01/12 au matin : uefa.com (programme de la 6e journée de Ligue des champions, mardi 8 décembre : 18h45 indiqué match par match, 21h00 selon la règle UEFA « kick-offs are 21:00 unless stated, all times CET »), fotmob (Clermont – Metz ven. 4/12 20h00 ; Atert Bissen – Differdange toujours reporté sans nouvelle date ; dernier match de Metz le 20/11, plus de 10 jours, résultat retiré), footmercato (tirage des 32es de Coupe de France du 30/11 : une seule source lue, affiches non publiées). Contrôle du 30/11 au soir : sportcorico (Longwy, dernier match 22/11 non confirmé par une 2e source, donc non affiché), lessentiel.lu. Base : uefa.com (coupes d'Europe, calendrier : 6e journée de Ligue des champions les 8 et 9 décembre), ligue1.com (LFP : programmation de la 13e journée de Ligue 1 et de la 14e journée de Ligue 2), sport-minute, foot01, kickfootball, footeo, parisfans (12e journée de Ligue 1), footeo, footmercato, foot01, peuple-vert, footamateur Ouest-France (8e tour de Coupe de France), lessentiel.lu, fotmob, 365scores, livesoccertv (BGL Ligue), besoccer, footballtransfers (Rodange), lavenir.net, dhnet.be, revirton.be (Virton), sportcorico (Longwy) — scores croisés sur 2 sources",
+  "updated": "2026-12-02 08:21",
+  "source": "Mise à jour du 02/12 au matin : retrait des résultats du mardi 24/11 (plus de 7 jours) ; tirage des 32es de Coupe de France (30/11, matchs les 19 et 20 décembre) croisé sur footeo et eurofootnews (actu-alt-plus concordant) ; fotmob (Atert Bissen – Differdange toujours reporté, sans nouvelle date) ; aucune nouvelle information fiable pour Longwy. Contrôle du 01/12 au soir : uefa.com (calendrier 2026-27 mis à jour le 30/11 : programme du mercredi 9 décembre, 18h45 indiqué match par match, sinon « coup d'envoi à 21 heures sauf mention »), sport-flash (mêmes matchs et mêmes heures), fotmob (Atert Bissen – Differdange toujours reporté, sans nouvelle date), sporza (Virton éliminé de la Coupe de Belgique le 18/10). Mise à jour du 01/12 au matin : uefa.com (programme de la 6e journée de Ligue des champions, mardi 8 décembre : 18h45 indiqué match par match, 21h00 selon la règle UEFA « kick-offs are 21:00 unless stated, all times CET »), fotmob (Clermont – Metz ven. 4/12 20h00 ; Atert Bissen – Differdange toujours reporté sans nouvelle date ; dernier match de Metz le 20/11, plus de 10 jours, résultat retiré), footmercato (tirage des 32es de Coupe de France du 30/11 : une seule source lue, affiches non publiées). Contrôle du 30/11 au soir : sportcorico (Longwy, dernier match 22/11 non confirmé par une 2e source, donc non affiché), lessentiel.lu. Base : uefa.com (coupes d'Europe, calendrier : 6e journée de Ligue des champions les 8 et 9 décembre), ligue1.com (LFP : programmation de la 13e journée de Ligue 1 et de la 14e journée de Ligue 2), sport-minute, foot01, kickfootball, footeo, parisfans (12e journée de Ligue 1), footeo, footmercato, foot01, peuple-vert, footamateur Ouest-France (8e tour de Coupe de France), lessentiel.lu, fotmob, 365scores, livesoccertv (BGL Ligue), besoccer, footballtransfers (Rodange), lavenir.net, dhnet.be, revirton.be (Virton), sportcorico (Longwy) — scores croisés sur 2 sources",
   "items": [
-    {
-      "type": "scores", "id": "ldc-res-mar",
-      "eyebrow": "Ligue des champions", "title": "Les résultats", "when": "Mardi 24 novembre",
-      "bg": "#0b1640", "accent": "#4fc3ff", "accentInk": "#071027", "duration": 16,
-      "matches": [
-        {"home": "Leipzig", "away": "Lens", "hs": 3, "as": 1, "hl": true},
-        {"home": "Real Madrid", "away": "PSV Eindhoven", "hs": 5, "as": 1},
-        {"home": "Arsenal", "away": "Dortmund", "hs": 1, "as": 1},
-        {"home": "Manchester City", "away": "Naples", "hs": 2, "as": 2},
-        {"home": "Feyenoord", "away": "FC Porto", "hs": 0, "as": 1},
-        {"home": "Galatasaray", "away": "Aston Villa", "hs": 1, "as": 0},
-        {"home": "Slovan Bratislava", "away": "Betis Séville", "hs": 0, "as": 2},
-        {"home": "Côme", "away": "AEK Athènes", "hs": 1, "as": 0},
-        {"home": "Bodø/Glimt", "away": "LASK", "hs": 1, "as": 0}
-      ],
-      "to": "2026-12-01"
-    },
     {
       "type": "scores", "id": "ldc-res-mer",
       "eyebrow": "Ligue des champions", "title": "Les résultats", "when": "Mercredi 25 novembre",
@@ -151,7 +134,7 @@
         {"home": "Talange", "away": "Oberlauterbach", "hs": 0, "as": 4, "hl": true},
         {"home": "Saint-Dié", "away": "Sochaux", "hs": 0, "as": 0, "pen": "tab 1-3", "hl": true}
       ],
-      "note": "Nancy, Épinal et Thaon qualifiés pour les 32es de finale, où entrent en lice les clubs de Ligue 1.",
+      "note": "32es de finale les 19 et 20 décembre : Thaon – Quevilly Rouen, Chambly – Épinal, Lyon – Nancy.",
       "to": "2026-12-06"
     },
     {
