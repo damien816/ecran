@@ -17,7 +17,7 @@ Champs généraux :
 - `player` : version du lecteur attendue. Si elle est plus récente que celle de `index.html` déjà chargé, l'écran recharge la page (au plus une fois par 30 min).
 - `updateEveryMinutes` (3 par défaut), `defaultDuration` en secondes (12 par défaut).
 - `colors` : couleurs par défaut (`bg`, `ink`, `accent`, `accentInk`, `accent2`).
-- `hours` (facultatif) : `{"start":"09:00","end":"19:30"}`, écran noir en dehors des horaires. Préférer la minuterie marche/arrêt de l'écran.
+- `hours` (réglé dans `content/config.json`) : `{"start":"08:45","end":"19:45"}`, écran noir en dehors de ces heures, heure de Paris calculée à partir de l'heure du serveur (l'horloge de l'écran n'intervient pas). Depuis le 03/12/2026, l'écran reste allumé en permanence et c'est la page qui se met en noir la nuit : **ne pas utiliser la minuterie marche/arrêt de l'écran**, dont la mise en marche ne sait pas relancer le Web Browser (l'écran redémarrait sur une autre source). La page se recharge une fois par nuit, seulement si le site répond.
 - `videoCacheMB` (300 par défaut) : les vidéos sont gardées en mémoire pour ne pas être retéléchargées à chaque boucle.
 
 Champs de chaque élément de `items` :

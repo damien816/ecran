@@ -131,7 +131,7 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden;cursor:none;-webk
 <script>
 (function(){
 "use strict";
-var PLAYER = "1.3";
+var PLAYER = "1.4";
 var DEFAULT_COLORS = {bg:"#0b2f8a", ink:"#ffffff", accent:"#ffd400", accentInk:"#0b1a3d", accent2:"#e4002b"};
 var qs = parseQuery(location.search);
 var FORCE_ITEM = qs.item !== undefined ? parseInt(qs.item, 10) : null;
@@ -144,7 +144,7 @@ if (qs.cut === "1") document.body.className = "cut";
 var st = {
   pl: null, plText: "", pos: -1, cur: null, timer: null, expectedEnd: 0,
   blobs: {}, blobBytes: 0, preloading: false, preloadStart: 0, vstate: {}, vfail: {}, vmode: {}, vplay: {}, errors: [], boot: Date.now(),
-  lastLoadOk: 0, lastLoadErr: "", clockTimers: []
+  lastLoadOk: 0, lastLoadErr: "", clockTimers: [], skew: 0, skewOk: false
 };
 
 function parseQuery(s){
@@ -166,7 +166,7 @@ function showDbg(){
   var ua = (navigator.userAgent.match(/(Tizen [\d.]+|Chrome\/[\d]+|SamsungBrowser\/[\d.]+)/g) || [navigator.userAgent.slice(0, 60)]).join(" ");
   dbg.textContent = "lecteur " + PLAYER + " | playlist " + (pl.version || "?") +
     " | élément " + st.pos + " | vidéos en mémoire " + Object.keys(st.blobs).length +
-    " (" + Math.round(st.blobBytes / 1048576) + " Mo) | " + ua + " | " + innerWidth + "x" + innerHeight +
+    " (" + Math.round(st.blobBytes / 1048576) + " Mo) | Paris " + hm(parisNow()) + (st.skewOk ? " (écart écran " + Math.round(st.skew / 60000) + " min)" : " (heure écran)") + " | " + ua + " | " + innerWidth + "x" + innerHeight +
     "\n" + vs + "\n" + st.errors.join("\n");
 }
 function el(tag, cls, parent){
@@ -185,6 +185,28 @@ function text(e, s){
 }
 function pad(n){ return (n < 10 ? "0" : "") + n; }
 function hm(d){ return pad(d.getHours()) + ":" + pad(d.getMinutes()); }
+/* Heure de Paris calculée à partir de l'heure du serveur (en-tête Date des réponses),
+   pour ne pas dépendre de l'horloge ni du fuseau réglés sur l'écran. */
+function noteServerTime(r){
+  try {
+    var d = r.headers.get("Date"); if (!d) return;
+    var ms = Date.parse(d); if (isNaN(ms)) return;
+    var age = parseInt(r.headers.get("Age") || "0", 10) || 0;
+    st.skew = ms + age * 1000 - Date.now(); st.skewOk = true;
+  } catch(e){}
+}
+function lastSundayUTC(y, m){ // dernier dimanche du mois m (0-11), 01:00 UTC
+  var d = new Date(Date.UTC(y, m + 1, 0, 1));
+  d.setUTCDate(d.getUTCDate() - d.getUTCDay());
+  return d.getTime();
+}
+function parisNow(){
+  if (!st.skewOk) return new Date(); // pas encore d'heure serveur : heure de l'écran
+  var u = Date.now() + st.skew, y = new Date(u).getUTCFullYear();
+  var off = (u >= lastSundayUTC(y, 2) && u < lastSundayUTC(y, 9)) ? 2 : 1;
+  // date « locale » dont les getHours()/getDay() donnent l'heure de Paris
+  return new Date(u + off * 3600000 + new Date(u).getTimezoneOffset() * 60000);
+}
 function ymd(d){ return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
 function cmpVer(a, b){
   a = String(a).split("."); b = String(b).split(".");
@@ -213,7 +235,7 @@ function applyColors(node, item){
 /* ---------- playlist ---------- */
 function loadPlaylist(){
   return fetch("playlist.json?t=" + Date.now(), {cache: "no-store"})
-    .then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.text(); })
+    .then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); noteServerTime(r); return r.text(); })
     .then(function(t){
       st.lastLoadOk = Date.now();
       var same = t === st.plText, pl = same ? st.pl : JSON.parse(t);
@@ -249,13 +271,13 @@ function isActive(item, now){
   return true;
 }
 function activeItems(){
-  var now = new Date(), items = (st.pl && st.pl.items) || [];
+  var now = parisNow(), items = (st.pl && st.pl.items) || [];
   return items.filter(function(it){ return isActive(it, now); });
 }
 function inBlackout(){
   var h = st.pl && st.pl.hours;
   if (!h || !h.start || !h.end) return false;
-  var t = hm(new Date());
+  var t = hm(parisNow());
   return t < h.start || t >= h.end;
 }
 
@@ -375,7 +397,7 @@ function build(item){
     var ck = el("div", "clock", tt);
     var meta = el("div", "meta", tt);
     var tick = function(){
-      var n = new Date();
+      var n = parisNow();
       ck.textContent = hm(n) + ":" + pad(n.getSeconds());
     };
     tick(); L._tick = setInterval(tick, 1000);
@@ -440,10 +462,16 @@ function next(){
     st.timer = setTimeout(function(){ loadPlaylist().then(next, next); }, 20000);
     return;
   }
-  if (inBlackout()){ black.style.display = "block"; stopCurrentMedia(); st.timer = setTimeout(next, 60000); st.expectedEnd = Date.now() + 90000; return; }
+  // rechargement complet une fois par jour pour libérer la mémoire : la nuit (écran noir) s'il y a des horaires,
+  // et seulement si le site a répondu il y a peu (sinon le navigateur resterait sur une page d'erreur)
+  var up = Date.now() - st.boot, netOk = Date.now() - st.lastLoadOk < 10 * 60000;
+  if (inBlackout()){
+    black.style.display = "block"; stopCurrentMedia();
+    if (up > 6 * 3600000 && netOk && FORCE_ITEM === null){ location.reload(); return; }
+    st.timer = setTimeout(next, 60000); st.expectedEnd = Date.now() + 90000; return;
+  }
   black.style.display = "none";
-  // rechargement complet une fois par jour pour libérer la mémoire
-  if (Date.now() - st.boot > 20 * 3600000 && FORCE_ITEM === null){ location.reload(); return; }
+  if (up > ((st.pl.hours) ? 30 : 20) * 3600000 && netOk && FORCE_ITEM === null){ location.reload(); return; }
   var items = activeItems(), item;
   if (FORCE_ITEM !== null){ item = (st.pl.items || [])[FORCE_ITEM]; }
   else if (items.length){

@@ -1,6 +1,6 @@
 {
- "version": "2026-12-03 08:22",
- "player": "1.3",
+ "version": "2026-12-03 16:16",
+ "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
  "colors": {
@@ -756,5 +756,9 @@
    "duration": 18,
    "codec": "avc1.4d0029"
   }
- ]
+ ],
+ "hours": {
+  "start": "08:45",
+  "end": "19:45"
+ }
 }

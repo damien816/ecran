@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Construit playlist.json à partir de content/ : alterne les slides sport et les pubs des marques.
 
-  content/config.json   réglages généraux (player, couleurs, sportPerPub)
+  content/config.json   réglages généraux (player, couleurs, sportPerPub, hours)
   content/sport.json    slides de résultats et de programme (réécrit chaque matin par la tâche planifiée)
   content/pubs.json     films des marques (Nike, adidas, Puma...)
   content/magasin.json  messages du magasin (enabled:false pour les couper)
@@ -74,5 +74,7 @@ playlist = {
     "debug": bool(cfg.get("debug", False)),
     "items": out,
 }
+if cfg.get("hours"):
+    playlist["hours"] = cfg["hours"]  # écran noir en dehors de ces heures (heure de Paris)
 (ROOT / "playlist.json").write_text(json.dumps(playlist, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print(f"playlist.json : {len(out)} éléments ({len(S)} sport, {len(P)} pubs, {len(M)} messages)")
