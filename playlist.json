@@ -1,5 +1,5 @@
 {
- "version": "2026-12-03 18:20",
+ "version": "2026-12-04 08:19",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -52,156 +52,6 @@
    "source": "Nike « Rip the Script », bande-annonce 16:9, about.nike.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
    "from": "2026-11-26",
    "duration": 63,
-   "codec": "avc1.640029"
-  },
-  {
-   "type": "scores",
-   "id": "le-res-jeu",
-   "eyebrow": "Ligue Europa",
-   "title": "Les résultats",
-   "when": "Jeudi 26 novembre",
-   "bg": "#1a1030",
-   "accent": "#ff8a1f",
-   "accentInk": "#1a1030",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Marseille",
-     "away": "Levski Sofia",
-     "hs": 1,
-     "as": 0,
-     "hl": true
-    },
-    {
-     "home": "Lyon",
-     "away": "Lillestrøm",
-     "hs": 0,
-     "as": 0,
-     "hl": true
-    },
-    {
-     "home": "NEC Nimègue",
-     "away": "Rennes",
-     "hs": 3,
-     "as": 1,
-     "hl": true
-    },
-    {
-     "home": "Olympiakos",
-     "away": "AC Milan",
-     "hs": 2,
-     "as": 4
-    },
-    {
-     "home": "Juventus",
-     "away": "Omonia Nicosie",
-     "hs": 4,
-     "as": 1
-    },
-    {
-     "home": "Viktoria Plzeň",
-     "away": "Benfica",
-     "hs": 4,
-     "as": 0
-    },
-    {
-     "home": "Union SG",
-     "away": "Lech Poznań",
-     "hs": 2,
-     "as": 2
-    },
-    {
-     "home": "OFI Crète",
-     "away": "Anderlecht",
-     "hs": 1,
-     "as": 3
-    },
-    {
-     "home": "Crystal Palace",
-     "away": "Real Sociedad",
-     "hs": 2,
-     "as": 1
-    }
-   ],
-   "to": "2026-12-03"
-  },
-  {
-   "type": "scores",
-   "id": "lc-res-jeu",
-   "eyebrow": "Ligue Conférence",
-   "title": "Les résultats",
-   "when": "Jeudi 26 novembre",
-   "bg": "#06281f",
-   "accent": "#3ee08f",
-   "accentInk": "#06281f",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Hearts",
-     "away": "Monaco",
-     "hs": 2,
-     "as": 3,
-     "hl": true
-    },
-    {
-     "home": "Brighton",
-     "away": "Craiova",
-     "hs": 4,
-     "as": 0
-    },
-    {
-     "home": "Ajax",
-     "away": "Thoune",
-     "hs": 4,
-     "as": 0
-    },
-    {
-     "home": "Borac Banja Luka",
-     "away": "Atalanta",
-     "hs": 2,
-     "as": 3
-    },
-    {
-     "home": "Iberia Tbilissi",
-     "away": "Getafe",
-     "hs": 1,
-     "as": 0
-    },
-    {
-     "home": "La Gantoise",
-     "away": "Étoile rouge",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "home": "Hajduk Split",
-     "away": "Saint-Trond",
-     "hs": 0,
-     "as": 2
-    },
-    {
-     "home": "Braga",
-     "away": "KuPS",
-     "hs": 4,
-     "as": 0
-    },
-    {
-     "home": "Fribourg",
-     "away": "Twente",
-     "hs": 2,
-     "as": 1
-    }
-   ],
-   "to": "2026-12-03"
-  },
-  {
-   "type": "video",
-   "id": "adidas-predator-f50",
-   "brand": "adidas",
-   "src": "media/adidas-predator-vs-f50-30s.mp4",
-   "source": "adidas « Predator vs F50 / Choose a Side », 30 s 16:9 sans sous-titres, news.adidas.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26",
-   "duration": 33,
    "codec": "avc1.640029"
   },
   {
@@ -328,12 +178,12 @@
   },
   {
    "type": "video",
-   "id": "puma-portugal",
-   "brand": "Puma",
-   "src": "media/puma-portugal-por-amor-60s.mp4",
-   "source": "Puma « Por Amor à Camisola » (Portugal), 60 s 16:9, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "id": "adidas-predator-f50",
+   "brand": "adidas",
+   "src": "media/adidas-predator-vs-f50-30s.mp4",
+   "source": "adidas « Predator vs F50 / Choose a Side », 30 s 16:9 sans sous-titres, news.adidas.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
    "from": "2026-11-26",
-   "duration": 63,
+   "duration": 33,
    "codec": "avc1.640029"
   },
   {
@@ -462,13 +312,13 @@
   },
   {
    "type": "video",
-   "id": "its-engages-foot",
-   "brand": "Intersport",
-   "src": "media/intersport-engages-foot-15s.mp4",
-   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
+   "id": "puma-portugal",
+   "brand": "Puma",
+   "src": "media/puma-portugal-por-amor-60s.mp4",
+   "source": "Puma « Por Amor à Camisola » (Portugal), 60 s 16:9, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
    "from": "2026-11-26",
-   "duration": 18,
-   "codec": "avc1.4d0029"
+   "duration": 63,
+   "codec": "avc1.640029"
   },
   {
    "type": "scores",
@@ -599,13 +449,13 @@
   },
   {
    "type": "video",
-   "id": "puma-be-the-future",
-   "brand": "Puma",
-   "src": "media/puma-be-the-future.mp4",
-   "source": "Puma « Be the Future », film vertical recadré 16:9 sur fond flou, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "id": "its-engages-foot",
+   "brand": "Intersport",
+   "src": "media/intersport-engages-foot-15s.mp4",
+   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
    "from": "2026-11-26",
-   "duration": 69,
-   "codec": "avc1.640029"
+   "duration": 18,
+   "codec": "avc1.4d0029"
   },
   {
    "type": "scores",
@@ -745,6 +595,48 @@
    ],
    "note": "Atert Bissen – Differdange, prévu le 29/11, a été reporté (pelouse impraticable).",
    "to": "2026-12-06"
+  },
+  {
+   "type": "video",
+   "id": "puma-be-the-future",
+   "brand": "Puma",
+   "src": "media/puma-be-the-future.mp4",
+   "source": "Puma « Be the Future », film vertical recadré 16:9 sur fond flou, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26",
+   "duration": 69,
+   "codec": "avc1.640029"
+  },
+  {
+   "type": "fixture",
+   "id": "affiche-psg",
+   "eyebrow": "Ligue 1 · vendredi",
+   "home": "Toulouse",
+   "away": "Paris SG",
+   "homeColor": "#5b2d8e",
+   "awayColor": "#004170",
+   "date": "Vendredi 4 décembre · 20h45",
+   "place": "13e journée · Stadium de Toulouse",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 10,
+   "to": "2026-12-04"
+  },
+  {
+   "type": "fixture",
+   "id": "affiche-metz",
+   "eyebrow": "Ligue 2 · vendredi",
+   "home": "Clermont",
+   "away": "Metz",
+   "homeColor": "#c8102e",
+   "awayColor": "#8b1538",
+   "date": "Vendredi 4 décembre · 20h00",
+   "place": "14e journée · Stade Gabriel-Montpied",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 10,
+   "to": "2026-12-04"
   },
   {
    "type": "video",
