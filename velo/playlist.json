@@ -1,5 +1,5 @@
 {
- "version": "2026-12-05 19:01",
+ "version": "2026-12-05 21:43",
  "player": "1.5",
  "updateEveryMinutes": 3,
  "defaultDuration": 14,
@@ -293,9 +293,5 @@
    "source": "Film Nakamura déposé par Damien le 05/12/2026 dans Drive « Rayon cycle – films Nakamura » (Nakamura - VTT en foret - 41 s.mp4, Drive 1sgWGBEvFDxLaUQCyk01TL2bkiqoegaOt)",
    "codec": "avc1.640029"
   }
- ],
- "hours": {
-  "start": "08:45",
-  "end": "19:45"
- }
+ ]
 }
