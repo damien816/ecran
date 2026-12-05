@@ -21,13 +21,14 @@ Champs généraux :
 - `videoCacheMB` (300 par défaut) : les vidéos sont gardées en mémoire pour ne pas être retéléchargées à chaque boucle.
 
 Champs de chaque élément de `items` :
-- `type` : `video`, `image`, `promo`, `message`, `ambiance`, `test`.
+- `type` : `video`, `image`, `promo`, `message`, `ambiance`, `test`, `list` (lecteur 1.5).
 - `duration` (s) ; pour une vidéo, elle passe en entier, `loops` fois (1 par défaut), sauf si `duration` est fixé.
 - Programmation : `enabled` (false = désactivé), `from` / `to` (dates AAAA-MM-JJ, incluses), `days` (0 = dimanche … 6 = samedi), `start` / `end` (HH:MM).
 - `video` / `image` : `src` (chemin relatif, ex. `media/ski.mp4`), `fit` = `cover` (défaut, plein écran) ou `contain`.
 - `promo` : `eyebrow`, `title`, `text`, `price`, `oldPrice`, `badge` (ex. « -40% »), `badgeText`, `image` (photo détourée de préférence), `conditions`.
 - `message` : `eyebrow`, `title`, `text`, `footer`.
 - `ambiance` : `title`, `text` (fond animé, sans vidéo).
+- `list` (agenda, tarifs) : `eyebrow`, `title`, `when` (texte à droite), `note` (bas de page), `rows` = liste de `{tag, label, detail, value, hl, from, to}` (`tag` = pastille à gauche, ex. la date ; `value` = à droite, ex. le prix). Une ligne dont `to` est passé disparaît seule ; la slide disparaît quand il ne reste aucune ligne.
 - Couleurs propres à l'élément : `bg`, `ink`, `accent`, `accentInk`, `accent2`.
 - `\n` dans un texte = retour à la ligne. Tout est affiché comme du texte, jamais comme du HTML.
 
@@ -55,3 +56,15 @@ Types de slides sport :
 - `fixture` : match à l'affiche, `eyebrow`, `home`, `away`, `homeColor`, `awayColor`, `date`, `place`.
 - Pas de logos ni d'écussons de clubs (droits des marques) : noms et couleurs seulement.
 - Une heure de match n'est affichée que si elle est vérifiée sur le site officiel (LFP, UEFA, FFF, FLF) ; sinon le jour seul.
+
+## Écran du rayon cycle (depuis le 05/12/2026)
+Deuxième écran Samsung, au-dessus des pneus du rayon cycle. Adresse à mettre en page d'accueil du Web Browser : **https://damien816.github.io/ecran/velo/**
+
+- `velo/index.html` = copie du lecteur `index.html` faite par `build.py` (polices en `../fonts/`) : ne jamais la modifier à la main.
+- `velo/playlist.json` est construit par `build.py` à partir de `content/velo/` :
+  - `config.json` : réglages (couleurs, horaires, `infoPerVideo` = nombre de slides d'info entre deux films) ;
+  - `rando.json` : agenda des randos VTT (Longwy, Metz, Luxembourg, Arlon), mis à jour chaque semaine ; dates vérifiées chez l'organisateur, sinon « à confirmer » ;
+  - `atelier.json` : atelier cycles et tarifs (tarifs transmis par Eugenia ; slide désactivée tant qu'ils ne sont pas reçus) ;
+  - `nakamura.json` : marque Nakamura et promotions (validées par Damien, avec `from` / `to`) ;
+  - `videos.json` : films Nakamura (fichiers dans `media/`, chemin `"../media/nom.mp4"`).
+- Ordre de passage : une slide de chaque fichier à tour de rôle (rando, Nakamura, atelier), un film toutes les `infoPerVideo` slides.

@@ -1,0 +1,70 @@
+{
+ "note": "Nakamura (marque vélo d'Intersport). Les promotions restent enabled:false tant que Damien ne les a pas validées ; toujours from/to et conditions ; prix barré = prix de référence (le plus bas des 30 jours avant l'offre, art. L112-1-1 C. conso.). Pas de logo de la marque (texte seulement).",
+ "items": [
+  {
+   "type": "message",
+   "id": "nakamura-marque",
+   "eyebrow": "Nakamura · la marque vélo d'Intersport",
+   "title": "Vélos électriques\nassemblés en France",
+   "text": "VTT, VTC, vélo de ville ou pliant : essayez-les au rayon cycle, nos vendeurs vous conseillent.",
+   "footer": "Cadre garanti à vie : conditions en magasin",
+   "source": "Assemblage en France et garantie à vie (cadre, fourche, guidon, potence, hors pièces d'usure) : cleanrider.com, article du 05/11/2026",
+   "bg": "#111418",
+   "accent": "#ffd400",
+   "accentInk": "#111418",
+   "duration": 12
+  },
+  {
+   "type": "message",
+   "id": "nakamura-enfants",
+   "eyebrow": "Idée cadeau · vélos enfants Nakamura",
+   "title": "De la draisienne\nau VTT junior",
+   "text": "Kameleon 2 en 1, vélos enfants et VTT junior : à découvrir au rayon cycle pour Noël.",
+   "footer": "Montage et réglage par notre atelier",
+   "to": "2026-12-24",
+   "source": "Stock Ginkoia du 04/12/2026 : Kameleon 20, Rocket LTD 16, Summit Evo Junior 16, Summit 700 48",
+   "bg": "#0b2f8a",
+   "duration": 12
+  },
+  {
+   "type": "promo",
+   "id": "promo-e-summit-930",
+   "enabled": false,
+   "eyebrow": "Nakamura · VTT électrique",
+   "title": "E-Summit 930",
+   "text": "Semi-rigide 29 pouces, moteur central 70 Nm, batterie 520 Wh, fourche 130 mm bloquable.",
+   "price": "1 399,99 €",
+   "oldPrice": "1 599,99 €",
+   "badge": "-200 €",
+   "badgeText": "jusqu'au 24 décembre",
+   "conditions": "Offre valable jusqu'au 24/12/2026 inclus, dans la limite des stocks disponibles. Prix barré : prix de vente pratiqué avant le 02/11/2026.",
+   "from": "2026-12-05",
+   "to": "2026-12-24",
+   "source": "Offre nationale Intersport du 02/11 au 24/12/2026 (cleanrider.com, 05/11/2026) ; vendu 1 399,99 € au magasin le 02/11/2026 (journal des ventes Ginkoia) ; 5 en stock au 04/12/2026. À VALIDER PAR DAMIEN.",
+   "bg": "#111418",
+   "accent": "#ffd400",
+   "accentInk": "#111418",
+   "duration": 14
+  },
+  {
+   "type": "promo",
+   "id": "promo-crossover-gt",
+   "enabled": false,
+   "eyebrow": "Nakamura · VTC électrique",
+   "title": "Crossover GT",
+   "text": "Le VTC électrique Nakamura pour les trajets du quotidien.",
+   "price": "1 799,99 €",
+   "oldPrice": "2 099,99 €",
+   "badge": "-300 €",
+   "badgeText": "jusqu'au 24 décembre",
+   "conditions": "Offre valable jusqu'au 24/12/2026 inclus, dans la limite des stocks disponibles. Prix barré : prix de vente pratiqué avant le 02/11/2026.",
+   "from": "2026-12-05",
+   "to": "2026-12-24",
+   "source": "Offre nationale Intersport du 02/11 au 24/12/2026 (cleanrider.com, 05/11/2026) ; 1 en stock au 04/12/2026 ; prix en caisse du magasin NON VÉRIFIÉ (aucune vente en novembre). À VALIDER PAR DAMIEN.",
+   "bg": "#111418",
+   "accent": "#ffd400",
+   "accentInk": "#111418",
+   "duration": 14
+  }
+ ]
+}

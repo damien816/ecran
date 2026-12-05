@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Écran rayon cycle</title>
+<style>
+/* Lecteur d'affichage dynamique — écran Samsung du magasin.
+   Tout le contenu vient de playlist.json, relu toutes les quelques minutes.
+   Compatible navigateur Tizen 6.5 / 7 (Chromium 85+) : pas de ?. ni ??. */
+@font-face{font-family:"BC";src:url(../fonts/barlow-condensed-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:block}
+@font-face{font-family:"BC";src:url(../fonts/barlow-condensed-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:block}
+@font-face{font-family:"B";src:url(../fonts/barlow-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:block}
+@font-face{font-family:"B";src:url(../fonts/barlow-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:block}
+
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#000;overflow:hidden;cursor:none;-webkit-font-smoothing:antialiased}
+#stage{position:fixed;top:0;left:0;width:100vw;height:100vh;overflow:hidden;background:#000}
+.layer{position:absolute;top:0;left:0;width:100%;height:100%;overflow:hidden;opacity:0;transition:opacity .9s ease}
+.layer.on{opacity:1}
+.cut .layer{transition:none}
+.media{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;display:block;background:#000}
+.media.contain{object-fit:contain}
+
+/* ---------- slide « promo » ---------- */
+.promo{background:var(--bg);color:var(--ink)}
+.stripes{position:absolute;top:-50%;left:-50%;width:200%;height:200%;
+  background:repeating-linear-gradient(-55deg,rgba(255,255,255,.055) 0 2.2vw,rgba(255,255,255,0) 2.2vw 6.6vw);
+  animation:drift 40s linear infinite}
+@keyframes drift{from{transform:translate3d(0,0,0)}to{transform:translate3d(-8.05vw,0,0)}}
+.promo .txt{position:absolute;left:6vw;top:50%;width:52vw;transform:translateY(-50%)}
+.eyebrow{font:600 2.3vw/1.1 "BC",sans-serif;color:var(--accent);margin:0 0 1.4vw}
+.title{font:800 7.6vw/.9 "BC",sans-serif;margin:0}
+.sub{font:500 2.35vw/1.28 "B",sans-serif;margin:2.2vw 0 0;max-width:46vw;opacity:.92}
+.price{margin-top:2.6vw;display:flex;align-items:baseline;flex-wrap:wrap}
+.price .now{font:800 6.4vw/1 "BC",sans-serif;color:var(--accent);margin-right:2vw}
+.price .old{font:600 3vw/1 "BC",sans-serif;text-decoration:line-through;opacity:.7}
+.cond{position:absolute;left:6vw;right:6vw;bottom:4.5vh;font:500 1.25vw/1.35 "B",sans-serif;opacity:.78}
+.disc{position:absolute;right:7vw;top:50%;width:30vw;height:30vw;margin-top:-15vw;border-radius:50%;
+  background:var(--accent);color:var(--accentInk);display:flex;flex-direction:column;align-items:center;justify-content:center;
+  box-shadow:0 1.6vw 4vw rgba(0,0,0,.35);text-align:center}
+.on .disc{animation:pop .9s cubic-bezier(.2,1.5,.4,1) .35s both}
+@keyframes pop{from{transform:scale(.2) rotate(-14deg);opacity:0}to{transform:scale(1) rotate(-6deg);opacity:1}}
+.disc .big{font:800 10.5vw/.82 "BC",sans-serif;letter-spacing:-.02em}
+.disc .small{font:700 2.3vw/1.1 "BC",sans-serif;margin-top:.6vw;max-width:22vw}
+.promo.hasimg .disc{width:17vw;height:17vw;margin-top:0;top:7vh;right:4vw}
+.promo.hasimg .disc .big{font-size:6vw}
+.promo.hasimg .disc .small{font-size:1.5vw;max-width:13vw}
+.pimg{position:absolute;right:5vw;top:9vh;width:40vw;height:82vh;object-fit:contain;filter:drop-shadow(0 2vw 2.4vw rgba(0,0,0,.4))}
+.on .pimg{animation:rise 1.1s cubic-bezier(.2,.8,.2,1) .1s both}
+@keyframes rise{from{transform:translateY(6vh);opacity:0}to{transform:none;opacity:1}}
+.on .txt>*{animation:slide .8s cubic-bezier(.2,.8,.2,1) both}
+.on .txt>*:nth-child(2){animation-delay:.08s}.on .txt>*:nth-child(3){animation-delay:.16s}.on .txt>*:nth-child(4){animation-delay:.24s}
+@keyframes slide{from{transform:translateX(-4vw);opacity:0}to{transform:none;opacity:1}}
+
+/* ---------- slide « message » ---------- */
+.message{background:var(--bg);color:var(--ink)}
+.message .band{position:absolute;left:0;right:0;bottom:0;height:22vh;background:var(--accent);opacity:.95}
+.message .band .stripes{opacity:.9}
+.message .txt{position:absolute;left:7vw;right:7vw;top:12vh}
+.message .title{font-size:8.4vw}
+.message .sub{max-width:70vw;font-size:2.7vw}
+.message .foot{position:absolute;left:7vw;right:7vw;bottom:0;height:22vh;display:flex;align-items:center;font:800 4.2vw/1 "BC",sans-serif;color:var(--accentInk)}
+
+/* ---------- slide « ambiance » (sans vidéo) ---------- */
+.ambiance{background:var(--bg);color:var(--ink)}
+.blob{position:absolute;width:70vw;height:70vw;border-radius:50%;filter:blur(6vw);opacity:.75}
+.b1{background:var(--accent);left:-18vw;top:-30vw;animation:f1 22s ease-in-out infinite alternate}
+.b2{background:var(--accent2);right:-22vw;bottom:-36vw;animation:f2 26s ease-in-out infinite alternate}
+.b3{background:var(--ink);opacity:.14;left:30vw;top:20vh;width:40vw;height:40vw;animation:f3 30s ease-in-out infinite alternate}
+@keyframes f1{to{transform:translate3d(22vw,18vh,0) scale(1.15)}}
+@keyframes f2{to{transform:translate3d(-20vw,-16vh,0) scale(1.2)}}
+@keyframes f3{to{transform:translate3d(-14vw,10vh,0) scale(.8)}}
+.ambiance .txt{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;padding:0 8vw}
+.ambiance .title{font-size:10vw}
+.ambiance .sub{margin:2vw auto 0;max-width:64vw;font-size:2.6vw}
+.on.ambiance .txt{animation:breathe 14s ease-in-out infinite alternate}
+@keyframes breathe{from{transform:translateY(-50%) scale(1)}to{transform:translateY(-50%) scale(1.04)}}
+
+/* ---------- slide « test » ---------- */
+.test{background:#0d1420;color:#fff}
+.test .txt{position:absolute;left:7vw;top:14vh;right:7vw}
+.check{width:7vw;height:7vw;border-radius:50%;background:#1fb36b;position:relative;margin-bottom:3vw}
+.check:after{content:"";position:absolute;left:2.45vw;top:1.35vw;width:1.6vw;height:3.4vw;border:solid #fff;border-width:0 .75vw .75vw 0;transform:rotate(45deg)}
+.test .title{font-size:7vw}
+.clock{font:800 13vw/1 "BC",sans-serif;margin-top:2vw;color:#7fd6ff}
+.meta{font:500 1.7vw/1.5 "B",sans-serif;opacity:.75;margin-top:2vw}
+
+/* ---------- slide « scores » (résultats ou programme) ---------- */
+.scores{background:var(--bg);color:var(--ink)}
+.scores .head{position:absolute;left:5vw;right:5vw;top:6vh;display:flex;align-items:flex-end;justify-content:space-between}
+.scores .eyebrow{margin:0 0 .6vh}
+.scores .title{font-size:5.4vw}
+.scores .when{font:600 2.1vw/1.1 "BC",sans-serif;opacity:.8;text-align:right;max-width:36vw}
+.scores .rows{position:absolute;left:5vw;right:5vw;top:26vh;bottom:7vh;display:grid;grid-auto-rows:1fr;row-gap:1vh}
+.scores.two .rows{grid-template-columns:1fr 1fr;column-gap:3vw;grid-auto-flow:column}
+.row{display:flex;align-items:center;border-radius:.6vw;background:rgba(255,255,255,.06);padding:0 1.2vw;position:relative;min-height:0}
+.row.hl{background:rgba(255,255,255,.14)}
+.row.hl:before{content:"";position:absolute;left:0;top:12%;bottom:12%;width:.45vw;border-radius:.3vw;background:var(--accent)}
+.row .t{flex:1 1 0;font:700 var(--fs)/1 "BC",sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .t.h{text-align:right}
+.row .t.lose{opacity:.62;font-weight:600}
+.row .s{flex:0 0 auto;margin:0 1.6vw;min-width:calc(var(--fs)*3.1);padding:.35em .5em;border-radius:.35em;text-align:center;background:var(--accent);color:var(--accentInk);font:800 var(--fs)/1 "BC",sans-serif}
+.row .s.up{background:transparent;color:var(--ink);border:.18vw solid rgba(255,255,255,.45);font-weight:600;font-size:calc(var(--fs)*.72)}
+.row .c{position:absolute;left:50%;bottom:.3vh;transform:translateX(-50%);font:500 calc(var(--fs)*.42)/1 "B",sans-serif;opacity:.7;white-space:nowrap}
+.scores .note{position:absolute;left:5vw;right:5vw;bottom:2.2vh;font:500 1.1vw/1.2 "B",sans-serif;opacity:.55}
+.on .row{animation:slide .7s cubic-bezier(.2,.8,.2,1) both}
+
+/* ---------- slide « fixture » (match à l'affiche) ---------- */
+.fixture{background:var(--bg);color:var(--ink);text-align:center}
+.fixture .eyebrow{position:absolute;left:0;right:0;top:12vh;font-size:3vw}
+.fixture .vs{position:absolute;left:4vw;right:4vw;top:50%;transform:translateY(-55%);display:flex;align-items:center;justify-content:center}
+.fixture .team{flex:1 1 0;font:800 8.4vw/.95 "BC",sans-serif}
+.fixture .team .bar{display:block;margin:2.4vh auto 0;width:12vw;height:1.1vh;border-radius:1vh;background:var(--accent)}
+.fixture .mid{flex:0 0 auto;margin:0 3vw;font:800 4vw/1 "BC",sans-serif;opacity:.6}
+.fixture .date{position:absolute;left:0;right:0;bottom:15vh;font:700 3.4vw/1.1 "BC",sans-serif}
+.fixture .place{position:absolute;left:0;right:0;bottom:9vh;font:500 1.8vw/1.2 "B",sans-serif;opacity:.75}
+.on.fixture .team{animation:pop2 .9s cubic-bezier(.2,1.3,.4,1) both}
+.on.fixture .team+.mid+.team{animation-delay:.15s}
+@keyframes pop2{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
+
+/* ---------- slide « list » (agenda, tarifs : une ligne par élément) ---------- */
+.list{background:var(--bg);color:var(--ink)}
+.list .head{position:absolute;left:5vw;right:5vw;top:6vh;display:flex;align-items:flex-end;justify-content:space-between}
+.list .eyebrow{margin:0 0 .8vh}
+.list .title{font-size:5.6vw}
+.list .when{font:600 2.1vw/1.15 "BC",sans-serif;opacity:.8;text-align:right;max-width:34vw}
+.list .rows{position:absolute;left:5vw;right:5vw;top:25vh;bottom:10vh;display:grid;row-gap:1.8vh}
+.li{display:flex;align-items:center;border-radius:.8vw;background:rgba(255,255,255,.08);padding:0 1.8vw;position:relative;min-height:0;overflow:hidden}
+.li.hl{background:rgba(255,255,255,.16)}
+.li.hl:before{content:"";position:absolute;left:0;top:14%;bottom:14%;width:.45vw;border-radius:.3vw;background:var(--accent)}
+.li .tag{flex:0 0 auto;width:calc(var(--fs)*3.6);margin-right:2vw;padding:.45em .3em;border-radius:.35em;background:var(--accent);color:var(--accentInk);font:800 calc(var(--fs)*.62)/1.05 "BC",sans-serif;text-align:center}
+.li .mid{flex:1 1 0;min-width:0}
+.li .lab{font:700 var(--fs)/1.04 "BC",sans-serif;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.li .det{font:500 calc(var(--fs)*.46)/1.3 "B",sans-serif;opacity:.88;margin-top:.45em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.li .val{flex:0 0 auto;margin-left:2vw;font:800 calc(var(--fs)*.92)/1 "BC",sans-serif;color:var(--accent);text-align:right;white-space:nowrap}
+.list .note{position:absolute;left:5vw;right:5vw;bottom:3vh;font:500 1.55vw/1.3 "B",sans-serif;opacity:.78}
+.on .li{animation:slide .7s cubic-bezier(.2,.8,.2,1) both}
+
+#black{position:fixed;top:0;left:0;width:100%;height:100%;background:#000;display:none;z-index:5}
+#dbg{position:fixed;left:1vw;right:1vw;bottom:1vw;z-index:9;font:600 2.6vh/1.35 monospace;color:#0f0;background:rgba(0,0,0,.88);padding:1vh 1.4vw;display:none;white-space:pre-wrap}
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<div id="black"></div>
+<div id="dbg"></div>
+<script>
+(function(){
+"use strict";
+var PLAYER = "1.5";
+var DEFAULT_COLORS = {bg:"#0b2f8a", ink:"#ffffff", accent:"#ffd400", accentInk:"#0b1a3d", accent2:"#e4002b"};
+var qs = parseQuery(location.search);
+var FORCE_ITEM = qs.item !== undefined ? parseInt(qs.item, 10) : null;
+var DEBUG = qs.debug === "1";
+var stage = document.getElementById("stage");
+var black = document.getElementById("black");
+var dbg = document.getElementById("dbg");
+if (qs.cut === "1") document.body.className = "cut";
+
+var st = {
+  pl: null, plText: "", pos: -1, cur: null, timer: null, expectedEnd: 0,
+  blobs: {}, blobBytes: 0, preloading: false, preloadStart: 0, vstate: {}, vfail: {}, vmode: {}, vplay: {}, errors: [], boot: Date.now(),
+  lastLoadOk: 0, lastLoadErr: "", clockTimers: [], skew: 0, skewOk: false
+};
+
+function parseQuery(s){
+  var o = {}; s = (s || "").replace(/^\?/, "");
+  if (!s) return o;
+  s.split("&").forEach(function(p){ var kv = p.split("="); o[decodeURIComponent(kv[0])] = decodeURIComponent(kv[1] || ""); });
+  return o;
+}
+function log(msg){
+  st.errors.push(new Date().toLocaleTimeString("fr-FR") + " " + msg);
+  if (st.errors.length > 8) st.errors.shift();
+  showDbg();
+}
+function showDbg(){
+  if (!DEBUG) return;
+  dbg.style.display = "block";
+  var pl = st.pl || {};
+  var vs = Object.keys(st.vstate).map(function(k){ return k.replace(/^media\//, "").replace(/\.mp4$/, "") + " " + st.vstate[k] + (st.vplay[k] ? " " + st.vplay[k] : ""); }).join(" · ");
+  var ua = (navigator.userAgent.match(/(Tizen [\d.]+|Chrome\/[\d]+|SamsungBrowser\/[\d.]+)/g) || [navigator.userAgent.slice(0, 60)]).join(" ");
+  dbg.textContent = "lecteur " + PLAYER + " | playlist " + (pl.version || "?") +
+    " | élément " + st.pos + " | vidéos en mémoire " + Object.keys(st.blobs).length +
+    " (" + Math.round(st.blobBytes / 1048576) + " Mo) | Paris " + hm(parisNow()) + (st.skewOk ? " (écart écran " + Math.round(st.skew / 60000) + " min)" : " (heure écran)") + " | " + ua + " | " + innerWidth + "x" + innerHeight +
+    "\n" + vs + "\n" + st.errors.join("\n");
+}
+function el(tag, cls, parent){
+  var e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function text(e, s){
+  // textContent ligne par ligne : jamais de HTML venant de la playlist
+  String(s == null ? "" : s).split("\n").forEach(function(line, i){
+    if (i) e.appendChild(document.createElement("br"));
+    e.appendChild(document.createTextNode(line));
+  });
+  return e;
+}
+function pad(n){ return (n < 10 ? "0" : "") + n; }
+function hm(d){ return pad(d.getHours()) + ":" + pad(d.getMinutes()); }
+/* Heure de Paris calculée à partir de l'heure du serveur (en-tête Date des réponses),
+   pour ne pas dépendre de l'horloge ni du fuseau réglés sur l'écran. */
+function noteServerTime(r){
+  try {
+    var d = r.headers.get("Date"); if (!d) return;
+    var ms = Date.parse(d); if (isNaN(ms)) return;
+    var age = parseInt(r.headers.get("Age") || "0", 10) || 0;
+    st.skew = ms + age * 1000 - Date.now(); st.skewOk = true;
+  } catch(e){}
+}
+function lastSundayUTC(y, m){ // dernier dimanche du mois m (0-11), 01:00 UTC
+  var d = new Date(Date.UTC(y, m + 1, 0, 1));
+  d.setUTCDate(d.getUTCDate() - d.getUTCDay());
+  return d.getTime();
+}
+function parisNow(){
+  if (!st.skewOk) return new Date(); // pas encore d'heure serveur : heure de l'écran
+  var u = Date.now() + st.skew, y = new Date(u).getUTCFullYear();
+  var off = (u >= lastSundayUTC(y, 2) && u < lastSundayUTC(y, 9)) ? 2 : 1;
+  // date « locale » dont les getHours()/getDay() donnent l'heure de Paris
+  return new Date(u + off * 3600000 + new Date(u).getTimezoneOffset() * 60000);
+}
+function ymd(d){ return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
+function cmpVer(a, b){
+  a = String(a).split("."); b = String(b).split(".");
+  for (var i = 0; i < Math.max(a.length, b.length); i++){
+    var x = parseInt(a[i] || "0", 10), y = parseInt(b[i] || "0", 10);
+    if (x !== y) return x > y ? 1 : -1;
+  }
+  return 0;
+}
+function colorsOf(item){
+  var c = {}, d = (st.pl && st.pl.colors) || {};
+  ["bg","ink","accent","accentInk","accent2"].forEach(function(k){
+    c[k] = item[k] || d[k] || DEFAULT_COLORS[k];
+  });
+  return c;
+}
+function applyColors(node, item){
+  var c = colorsOf(item);
+  node.style.setProperty("--bg", c.bg);
+  node.style.setProperty("--ink", c.ink);
+  node.style.setProperty("--accent", c.accent);
+  node.style.setProperty("--accentInk", c.accentInk);
+  node.style.setProperty("--accent2", c.accent2);
+}
+
+/* ---------- playlist ---------- */
+function loadPlaylist(){
+  return fetch("playlist.json?t=" + Date.now(), {cache: "no-store"})
+    .then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); noteServerTime(r); return r.text(); })
+    .then(function(t){
+      st.lastLoadOk = Date.now();
+      var same = t === st.plText, pl = same ? st.pl : JSON.parse(t);
+      // version du lecteur vérifiée à chaque chargement, pas seulement quand la playlist change
+      if (pl && pl.player && cmpVer(pl.player, PLAYER) > 0) reloadSoon("nouveau lecteur " + pl.player);
+      if (same) return;
+      if (!pl || !pl.items || !pl.items.length) throw new Error("playlist vide");
+      st.plText = t; st.pl = pl;
+      if (pl.debug === true) DEBUG = true;
+      else if (qs.debug !== "1" && DEBUG){ DEBUG = false; dbg.style.display = "none"; }
+      log("playlist " + (pl.version || "") + " chargée");
+      preloadVideos();
+    })
+    .catch(function(e){ st.lastLoadErr = String(e); log("playlist : " + e); });
+}
+function reloadSoon(why){
+  // évite une boucle de rechargements si le cache sert encore l'ancien lecteur
+  var last = 0;
+  try { last = parseInt(localStorage.getItem("ecran_reload") || "0", 10); } catch(e){}
+  if (Date.now() - last < 10 * 60000) return;
+  try { localStorage.setItem("ecran_reload", String(Date.now())); } catch(e){}
+  log("rechargement : " + why);
+  setTimeout(function(){ location.reload(); }, 3000);
+}
+function rowActive(r, day){
+  if (!r || r.enabled === false) return false;
+  if (r.from && day < r.from) return false;
+  if (r.to && day > r.to) return false;
+  return true;
+}
+function liveRows(item){
+  var day = ymd(parisNow());
+  return (item.rows || []).filter(function(r){ return rowActive(r, day); });
+}
+function isActive(item, now){
+  if (item.enabled === false) return false;
+  var day = ymd(now), t = hm(now), wd = now.getDay(); // 0 = dimanche
+  if (item.type === "list" && !(item.rows || []).some(function(r){ return rowActive(r, day); })) return false;
+  if (item.from && day < item.from) return false;
+  if (item.to && day > item.to) return false;
+  if (item.days && item.days.length && item.days.indexOf(wd) < 0) return false;
+  if (item.start && t < item.start) return false;
+  if (item.end && t >= item.end) return false;
+  return true;
+}
+function activeItems(){
+  var now = parisNow(), items = (st.pl && st.pl.items) || [];
+  return items.filter(function(it){ return isActive(it, now); });
+}
+function inBlackout(){
+  var h = st.pl && st.pl.hours;
+  if (!h || !h.start || !h.end) return false;
+  var t = hm(parisNow());
+  return t < h.start || t >= h.end;
+}
+
+/* ---------- vidéos mises en mémoire (évite de les retélécharger à chaque boucle) ---------- */
+function preloadVideos(){
+  if (st.preloading || !st.pl) return;
+  var limit = (st.pl.videoCacheMB || 300) * 1048576;
+  var wanted = {};
+  st.pl.items.forEach(function(it){ if (it.type === "video" && it.src && it.enabled !== false) wanted[it.src] = 1; });
+  Object.keys(st.blobs).forEach(function(src){
+    if (!wanted[src] && !(st.cur && st.cur.src === src)){
+      st.blobBytes -= st.blobs[src].size; delete st.blobs[src];
+    }
+  });
+  var todo = Object.keys(wanted).filter(function(s){ return !st.blobs[s]; });
+  st.preloading = true; st.preloadStart = Date.now();
+  todo.forEach(function(s){ st.vstate[s] = "en attente"; });
+  (function step(){
+    var src = todo.shift();
+    if (!src || st.blobBytes > limit){ st.preloading = false; showDbg(); return; }
+    var t0 = Date.now(); st.vstate[src] = "téléchargement"; showDbg();
+    fetch(src, {cache: "no-cache"}).then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.blob(); })
+      .then(function(b){
+        st.blobs[src] = {blob: b, size: b.size}; st.blobBytes += b.size; delete st.vfail[src];
+        st.vstate[src] = "OK " + Math.round(b.size / 1048576) + " Mo/" + Math.round((Date.now() - t0) / 1000) + " s";
+      })
+      .catch(function(e){ st.vfail[src] = 1; st.vstate[src] = "ÉCHEC"; log("vidéo " + src + " : " + e); })
+      .then(step);
+  })();
+}
+function waitingBlob(item){
+  return item.type === "video" && item.src && !st.blobs[item.src] && !st.vfail[item.src] &&
+    st.preloading && Date.now() - st.preloadStart < 10 * 60000;
+}
+/* Lecture des vidéos. Le navigateur de l'écran Samsung (Tizen) ne lit pas une vidéo
+   depuis une URL blob: : on lui passe le fichier gardé en mémoire par Media Source
+   (fichiers MP4 fragmentés, codec donné par la playlist). En cas d'échec, lecture
+   directe depuis le site. */
+function videoMode(item){
+  var s = item.src, b = st.blobs[s];
+  if (st.vmode[s] === "direct" || !b || !item.codec || !window.MediaSource) return "direct";
+  try { if (!MediaSource.isTypeSupported('video/mp4; codecs="' + item.codec + '"')) return "direct"; }
+  catch(e){ return "direct"; }
+  return "mse";
+}
+function attachVideo(L, v, item){
+  var mode = videoMode(item);
+  L._mode = mode;
+  if (mode === "direct"){ v.src = item.src; return; }
+  var ms = new MediaSource(), blob = st.blobs[item.src].blob;
+  function bad(why){ if (L._fail) L._fail(why); }
+  L._msUrl = URL.createObjectURL(ms);
+  ms.addEventListener("sourceopen", function(){
+    var sb;
+    try { sb = ms.addSourceBuffer('video/mp4; codecs="' + item.codec + '"'); }
+    catch(e){ bad("MSE " + e.name); return; }
+    (blob.arrayBuffer ? blob.arrayBuffer() : new Response(blob).arrayBuffer()).then(function(buf){
+      var off = 0, CH = 2 * 1048576;
+      function app(){
+        if (L._disposed) return;
+        if (off >= buf.byteLength){ try { ms.endOfStream(); } catch(e){} return; }
+        var n = Math.min(CH, buf.byteLength - off);
+        try { sb.appendBuffer(new Uint8Array(buf, off, n)); } catch(e){ bad("MSE " + e.name); return; }
+        off += n;
+      }
+      sb.addEventListener("updateend", app);
+      sb.addEventListener("error", function(){ bad("MSE erreur d'ajout"); });
+      app();
+    }, function(e){ bad("MSE " + e); });
+  });
+  v.src = L._msUrl;
+}
+
+/* ---------- construction des slides ---------- */
+function build(item){
+  var L = el("div", "layer"), ready = true;
+  var type = item.type || "message";
+  applyColors(L, item);
+  if (type === "video"){
+    var v = el("video", "media" + (item.fit === "contain" ? " contain" : ""), L);
+    v.muted = true; v.setAttribute("muted", ""); v.setAttribute("playsinline", "");
+    v.preload = "auto";
+    L._video = v; ready = false;
+  } else if (type === "image"){
+    var im = el("img", "media" + (item.fit === "contain" ? " contain" : ""), L);
+    im.alt = ""; im.src = item.src; L._img = im; ready = false;
+  } else if (type === "promo"){
+    L.className += " promo" + (item.image ? " hasimg" : "");
+    el("div", "stripes", L);
+    if (item.image){ var pi = el("img", "pimg", L); pi.alt = ""; pi.src = item.image; }
+    var t = el("div", "txt", L);
+    if (item.eyebrow) text(el("p", "eyebrow", t), item.eyebrow);
+    text(el("h1", "title", t), item.title || "");
+    if (item.text) text(el("p", "sub", t), item.text);
+    if (item.price){
+      var pr = el("div", "price", t);
+      text(el("span", "now", pr), item.price);
+      if (item.oldPrice) text(el("span", "old", pr), item.oldPrice);
+    }
+    if (item.badge){
+      var d = el("div", "disc", L);
+      text(el("div", "big", d), item.badge);
+      if (item.badgeText) text(el("div", "small", d), item.badgeText);
+    }
+    if (item.conditions) text(el("p", "cond", L), item.conditions);
+  } else if (type === "ambiance"){
+    L.className += " ambiance";
+    el("div", "blob b1", L); el("div", "blob b2", L); el("div", "blob b3", L);
+    var ta = el("div", "txt", L);
+    if (item.title) text(el("h1", "title", ta), item.title);
+    if (item.text) text(el("p", "sub", ta), item.text);
+  } else if (type === "test"){
+    L.className += " test";
+    var tt = el("div", "txt", L);
+    el("div", "check", tt);
+    text(el("h1", "title", tt), item.title || "Écran connecté");
+    var ck = el("div", "clock", tt);
+    var meta = el("div", "meta", tt);
+    var tick = function(){
+      var n = parisNow();
+      ck.textContent = hm(n) + ":" + pad(n.getSeconds());
+    };
+    tick(); L._tick = setInterval(tick, 1000);
+    text(meta, "Contenu : " + ((st.pl && st.pl.version) || "?") + "  ·  lecteur " + PLAYER + "\n" + location.host + location.pathname);
+  } else if (type === "scores"){
+    var ms = item.matches || [];
+    L.className += " scores" + (ms.length > 9 ? " two" : "");
+    var hd = el("div", "head", L), hl = el("div", "", hd);
+    if (item.eyebrow) text(el("p", "eyebrow", hl), item.eyebrow);
+    text(el("h1", "title", hl), item.title || "");
+    if (item.when) text(el("div", "when", hd), item.when);
+    var rows = el("div", "rows", L);
+    var perCol = ms.length > 9 ? Math.ceil(ms.length / 2) : ms.length;
+    rows.style.gridTemplateRows = "repeat(" + Math.max(perCol, 4) + ",1fr)";
+    var fsVh = Math.min(5.2, 52 / Math.max(perCol, 4) * (ms.length > 9 ? 0.9 : 1));
+    L.style.setProperty("--fs", fsVh + "vh");
+    ms.forEach(function(m, i){
+      var r = el("div", "row" + (m.hl ? " hl" : ""), rows);
+      r.style.animationDelay = (0.1 + i * 0.05) + "s";
+      var played = m.hs !== undefined && m.hs !== null && m.as !== undefined && m.as !== null;
+      var th = el("div", "t h", r), sc = el("div", "s" + (played ? "" : " up"), r), ta = el("div", "t", r);
+      text(th, m.home); text(ta, m.away);
+      if (played){
+        text(sc, m.hs + " - " + m.as + (m.pen ? " (" + m.pen + ")" : ""));
+        if (m.hs > m.as) ta.className += " lose"; else if (m.as > m.hs) th.className += " lose";
+      } else {
+        text(sc, m.time || "–");
+      }
+      if (m.comp) text(el("div", "c", r), m.comp);
+    });
+    if (item.note) text(el("p", "note", L), item.note);
+  } else if (type === "fixture"){
+    L.className += " fixture";
+    if (item.eyebrow) text(el("p", "eyebrow", L), item.eyebrow);
+    var vs = el("div", "vs", L);
+    var t1 = el("div", "team", vs); text(t1, item.home || "");
+    var b1 = el("span", "bar", t1); if (item.homeColor) b1.style.background = item.homeColor;
+    text(el("div", "mid", vs), "–");
+    var t2 = el("div", "team", vs); text(t2, item.away || "");
+    var b2 = el("span", "bar", t2); if (item.awayColor) b2.style.background = item.awayColor;
+    if (item.date) text(el("div", "date", L), item.date);
+    if (item.place) text(el("div", "place", L), item.place);
+  } else if (type === "list"){
+    var rs = liveRows(item);
+    L.className += " list";
+    var lh = el("div", "head", L), lt = el("div", "", lh);
+    if (item.eyebrow) text(el("p", "eyebrow", lt), item.eyebrow);
+    text(el("h1", "title", lt), item.title || "");
+    if (item.when) text(el("div", "when", lh), item.when);
+    var lr = el("div", "rows", L), n = Math.max(rs.length, 2);
+    var anyDet = rs.some(function(r){ return !!r.detail; });
+    lr.style.gridTemplateRows = "repeat(" + n + ",1fr)";
+    L.style.setProperty("--fs", Math.min(anyDet ? 7 : 7.5, (anyDet ? 29 : 38) / n) + "vh");
+    rs.forEach(function(r, i){
+      var li = el("div", "li" + (r.hl ? " hl" : ""), lr);
+      li.style.animationDelay = (0.1 + i * 0.07) + "s";
+      if (r.tag) text(el("div", "tag", li), r.tag);
+      var md = el("div", "mid", li);
+      text(el("div", "lab", md), r.label || "");
+      if (r.detail) text(el("div", "det", md), r.detail);
+      if (r.value) text(el("div", "val", li), r.value);
+    });
+    if (item.note) text(el("p", "note", L), item.note);
+  } else { // message
+    L.className += " message";
+    var band = el("div", "band", L); el("div", "stripes", band);
+    var tm = el("div", "txt", L);
+    if (item.eyebrow) text(el("p", "eyebrow", tm), item.eyebrow);
+    text(el("h1", "title", tm), item.title || "");
+    if (item.text) text(el("p", "sub", tm), item.text);
+    if (item.footer) text(el("div", "foot", L), item.footer);
+  }
+  L._ready = ready;
+  return L;
+}
+
+/* ---------- enchaînement ---------- */
+function clearTimer(){ if (st.timer){ clearTimeout(st.timer); st.timer = null; } }
+function next(){
+  clearTimer();
+  if (!st.pl){ // pas encore de playlist (réseau absent au démarrage) : on réessaie
+    st.expectedEnd = Date.now() + 60000;
+    st.timer = setTimeout(function(){ loadPlaylist().then(next, next); }, 20000);
+    return;
+  }
+  // rechargement complet une fois par jour pour libérer la mémoire : la nuit (écran noir) s'il y a des horaires,
+  // et seulement si le site a répondu il y a peu (sinon le navigateur resterait sur une page d'erreur)
+  var up = Date.now() - st.boot, netOk = Date.now() - st.lastLoadOk < 10 * 60000;
+  if (inBlackout()){
+    black.style.display = "block"; stopCurrentMedia();
+    if (up > 6 * 3600000 && netOk && FORCE_ITEM === null){ location.reload(); return; }
+    st.timer = setTimeout(next, 60000); st.expectedEnd = Date.now() + 90000; return;
+  }
+  black.style.display = "none";
+  if (up > ((st.pl.hours) ? 30 : 20) * 3600000 && netOk && FORCE_ITEM === null){ location.reload(); return; }
+  var items = activeItems(), item;
+  if (FORCE_ITEM !== null){ item = (st.pl.items || [])[FORCE_ITEM]; }
+  else if (items.length){
+    // une vidéo encore en téléchargement est sautée pour ce tour (pas de lecture en concurrence)
+    for (var k = 0; k < items.length; k++){
+      st.pos = (st.pos + 1) % items.length; item = items[st.pos];
+      if (!waitingBlob(item)) break;
+    }
+  }
+  if (!item){ item = {type: "ambiance", title: "", duration: 30}; }
+  show(item);
+}
+function show(item){
+  var prevCur = st.cur, L = build(item), old = prevCur ? prevCur.layer : null, done = false;
+  var dur = (item.duration || (st.pl && st.pl.defaultDuration) || 10) * 1000;
+  stage.appendChild(L);
+  if (L._video) attachVideo(L, L._video, item);
+  function reveal(){
+    if (done) return; done = true;
+    requestAnimationFrame(function(){ L.className += " on"; });
+    if (old) setTimeout(function(){ disposeLayer(old); }, 1100);
+    if (L._video){
+      st.vplay[item.src] = L._mode + " lu";
+      var v = L._video, loops = Math.max(1, item.loops || 1), played = 0;
+      var p = v.play(); if (p && p.catch) p.catch(function(e){ log("lecture vidéo : " + e); });
+      v.addEventListener("ended", function(){
+        if (!st.cur || st.cur.layer !== L) return; // ancienne vidéo encore en fondu
+        played++;
+        if (played < loops){ v.currentTime = 0; v.play(); } else next();
+      });
+      var cap = item.duration ? dur : 15 * 60000;
+      st.timer = setTimeout(next, cap);
+      st.expectedEnd = Date.now() + (isFinite(v.duration) ? v.duration * 1000 * loops : cap) + 20000;
+    } else {
+      st.timer = setTimeout(next, dur);
+      st.expectedEnd = Date.now() + dur + 20000;
+    }
+    showDbg();
+  }
+  function fail(why){
+    if (done) return; done = true;
+    var er = L._video && L._video.error;
+    var code = er ? " (code " + er.code + (er.message ? " " + er.message : "") + ")" : "";
+    log((item.src || item.type).replace(/^media\//, "") + " [" + (L._mode || "") + "] : " + why + code);
+    disposeLayer(L);
+    st.cur = prevCur; // l'ancienne slide reste affichée
+    if (L._video){
+      st.vplay[item.src] = L._mode + " échec" + code;
+      if (L._mode === "mse"){ st.vmode[item.src] = "direct"; show(item); return; } // 2e essai en direct
+    }
+    st.timer = setTimeout(next, 1000);
+    st.expectedEnd = Date.now() + 30000;
+  }
+  st.cur = {layer: L, src: item.src};
+  L._fail = fail;
+  if (L._video){
+    L._video.addEventListener("canplay", reveal, {once: true});
+    L._video.addEventListener("error", function(){ fail("vidéo illisible"); }, {once: true});
+    setTimeout(function(){ if (!done) fail("vidéo trop lente à charger"); }, L._mode === "mse" ? 20000 : 30000);
+  } else if (L._img){
+    L._img.onload = reveal; L._img.onerror = function(){ fail("image introuvable"); };
+    setTimeout(function(){ if (!done) fail("image trop lente à charger"); }, 15000);
+  } else {
+    reveal();
+  }
+}
+function stopCurrentMedia(){
+  if (st.cur && st.cur.layer){ disposeLayer(st.cur.layer); st.cur = null; }
+}
+function disposeLayer(L){
+  L._disposed = true;
+  if (L._tick) clearInterval(L._tick);
+  if (L._video){ try { L._video.pause(); L._video.removeAttribute("src"); L._video.load(); } catch(e){} }
+  if (L._msUrl){ try { URL.revokeObjectURL(L._msUrl); } catch(e){} L._msUrl = null; }
+  if (L.parentNode) L.parentNode.removeChild(L);
+}
+
+/* ---------- surveillance ---------- */
+setInterval(function(){
+  if (st.expectedEnd && Date.now() > st.expectedEnd){ log("relance après blocage"); next(); }
+}, 5000);
+var errCount = 0;
+window.addEventListener("error", function(e){
+  log("erreur : " + (e.message || e));
+  if (++errCount > 25) reloadSoon("trop d'erreurs");
+});
+
+function schedule(){
+  var m = (st.pl && st.pl.updateEveryMinutes) || 3;
+  setTimeout(function(){ loadPlaylist().then(schedule, schedule); }, m * 60000);
+}
+loadPlaylist().then(function(){ next(); schedule(); });
+})();
+</script>
+</body>
+</html>

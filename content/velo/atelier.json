@@ -1,0 +1,32 @@
+{
+ "note": "Atelier cycles. Les tarifs viennent du mail d'Eugenia (à recopier tels quels, prix TTC). La slide des tarifs reste désactivée (enabled:false) tant qu'ils ne sont pas reçus.",
+ "items": [
+  {
+   "type": "message",
+   "id": "atelier",
+   "eyebrow": "Atelier cycles",
+   "title": "Votre vélo révisé\npar notre atelier",
+   "text": "Entretien, réglages et réparations : VTT, VTC, vélos de route, vélos électriques et vélos enfants.",
+   "footer": "Devis et prise de rendez-vous en caisse",
+   "bg": "#1b2028",
+   "accent": "#ff7a1a",
+   "accentInk": "#1b2028",
+   "duration": 12
+  },
+  {
+   "type": "list",
+   "id": "atelier-tarifs",
+   "enabled": false,
+   "eyebrow": "Atelier cycles",
+   "title": "Nos tarifs",
+   "when": "Prix TTC\nmain-d'œuvre",
+   "rows": [],
+   "note": "Pièces en sus. Devis en caisse.",
+   "bg": "#1b2028",
+   "accent": "#ff7a1a",
+   "accentInk": "#1b2028",
+   "duration": 16,
+   "source": "En attente du mail d'Eugenia avec les tarifs de l'atelier"
+  }
+ ]
+}

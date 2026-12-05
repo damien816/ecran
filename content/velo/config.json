@@ -1,0 +1,19 @@
+{
+ "note": "Écran du rayon cycle (2e écran Samsung, au-dessus des pneus). Adresse : https://damien816.github.io/ecran/velo/",
+ "player": "1.5",
+ "updateEveryMinutes": 3,
+ "defaultDuration": 14,
+ "infoPerVideo": 3,
+ "colors": {
+  "bg": "#0b2f8a",
+  "ink": "#ffffff",
+  "accent": "#ffd400",
+  "accentInk": "#0b1a3d",
+  "accent2": "#e4002b"
+ },
+ "debug": false,
+ "hours": {
+  "start": "08:45",
+  "end": "19:45"
+ }
+}

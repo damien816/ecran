@@ -1,0 +1,154 @@
+{
+ "version": "2026-12-05 18:43",
+ "player": "1.5",
+ "updateEveryMinutes": 3,
+ "defaultDuration": 14,
+ "colors": {
+  "bg": "#0b2f8a",
+  "ink": "#ffffff",
+  "accent": "#ffd400",
+  "accentInk": "#0b1a3d",
+  "accent2": "#e4002b"
+ },
+ "debug": false,
+ "items": [
+  {
+   "type": "list",
+   "id": "rando-agenda",
+   "eyebrow": "Randos VTT · Longwy, Metz, Luxembourg, Arlon",
+   "title": "Les prochaines sorties",
+   "when": "Agenda mis à jour\nchaque semaine",
+   "rows": [
+    {
+     "tag": "SAM.\n12 DÉC.",
+     "label": "HemoNIGHT · Strassen (L)",
+     "detail": "Rando VTT de nuit 26 km, gravel 30 km, marche 7 km · Inscription sur place 16 h 30 – 18 h 30, Centre Barblé",
+     "value": "10 €",
+     "to": "2026-12-12",
+     "source": "https://www.hemoride.lu (8e HemoNIGHT, biker.lu) – vu le 05/12/2026"
+    },
+    {
+     "tag": "SAM.\n19 DÉC.",
+     "label": "À travers la forêt d'Anlier · Léglise (B)",
+     "detail": "4 parcours VTT fléchés : 14, 21, 34 et 42 km · Départs de 7 h 30 à 10 h 30, centre sportif",
+     "value": "5 à 10 €",
+     "to": "2026-12-19",
+     "source": "https://www.bikers.be/evenement/2-a-travers-la-foret-danlier/ – vu le 05/12/2026"
+    }
+   ],
+   "note": "Infos et inscriptions auprès des organisateurs. Éclairage, gants et vêtements chauds : tout est au rayon cycle.",
+   "bg": "#123d2b",
+   "accent": "#c8f04b",
+   "accentInk": "#0f2a1d",
+   "duration": 16
+  },
+  {
+   "type": "message",
+   "id": "nakamura-marque",
+   "eyebrow": "Nakamura · la marque vélo d'Intersport",
+   "title": "Vélos électriques\nassemblés en France",
+   "text": "VTT, VTC, vélo de ville ou pliant : essayez-les au rayon cycle, nos vendeurs vous conseillent.",
+   "footer": "Cadre garanti à vie : conditions en magasin",
+   "source": "Assemblage en France et garantie à vie (cadre, fourche, guidon, potence, hors pièces d'usure) : cleanrider.com, article du 05/11/2026",
+   "bg": "#111418",
+   "accent": "#ffd400",
+   "accentInk": "#111418",
+   "duration": 12
+  },
+  {
+   "type": "message",
+   "id": "atelier",
+   "eyebrow": "Atelier cycles",
+   "title": "Votre vélo révisé\npar notre atelier",
+   "text": "Entretien, réglages et réparations : VTT, VTC, vélos de route, vélos électriques et vélos enfants.",
+   "footer": "Devis et prise de rendez-vous en caisse",
+   "bg": "#1b2028",
+   "accent": "#ff7a1a",
+   "accentInk": "#1b2028",
+   "duration": 12
+  },
+  {
+   "type": "message",
+   "id": "rando-hemonight",
+   "eyebrow": "Rando VTT de nuit · samedi 12 décembre",
+   "title": "HemoNIGHT\nà Strassen (L)",
+   "text": "VTT 26 km (500 m de dénivelé), gravel 30 km, marche 7 km. Inscription sur place de 16 h 30 à 18 h 30 au Centre Barblé : 10 €.",
+   "footer": "Éclairage avant et arrière : rayon cycle",
+   "to": "2026-12-12",
+   "source": "https://www.hemoride.lu – vu le 05/12/2026",
+   "bg": "#0e1a33",
+   "accent": "#c8f04b",
+   "accentInk": "#0f2a1d",
+   "duration": 14
+  },
+  {
+   "type": "message",
+   "id": "nakamura-enfants",
+   "eyebrow": "Idée cadeau · vélos enfants Nakamura",
+   "title": "De la draisienne\nau VTT junior",
+   "text": "Kameleon 2 en 1, vélos enfants et VTT junior : à découvrir au rayon cycle pour Noël.",
+   "footer": "Montage et réglage par notre atelier",
+   "to": "2026-12-24",
+   "source": "Stock Ginkoia du 04/12/2026 : Kameleon 20, Rocket LTD 16, Summit Evo Junior 16, Summit 700 48",
+   "bg": "#0b2f8a",
+   "duration": 12
+  },
+  {
+   "type": "message",
+   "id": "rando-anlier",
+   "eyebrow": "Rando VTT · samedi 19 décembre",
+   "title": "À travers la forêt\nd'Anlier · Léglise (B)",
+   "text": "4 parcours fléchés : 14, 21, 34 et 42 km. Départs de 7 h 30 à 10 h 30 au centre sportif, rue Haut des Bruyères. De 5 à 10 €.",
+   "footer": "Pneus, garde-boue, lunettes : rayon cycle",
+   "to": "2026-12-19",
+   "source": "https://www.bikers.be/evenement/2-a-travers-la-foret-danlier/ – vu le 05/12/2026",
+   "bg": "#123d2b",
+   "accent": "#c8f04b",
+   "accentInk": "#0f2a1d",
+   "duration": 14
+  },
+  {
+   "type": "list",
+   "id": "rando-saison",
+   "eyebrow": "Randos VTT · à noter pour 2027",
+   "title": "Plus tard dans la saison",
+   "when": "Dates à confirmer\npar les organisateurs",
+   "rows": [
+    {
+     "tag": "FIN\nJANV.",
+     "label": "La Rando · Lexy (54)",
+     "detail": "À deux pas du magasin · édition 2026 le 30 janvier",
+     "to": "2027-02-07",
+     "source": "https://www.sport-nature.net/calendrier/rando-vtt-la-rando/ (date 2027 estimée)"
+    },
+    {
+     "tag": "MARS",
+     "label": "La Lionel · Roussy-le-Village (57)",
+     "to": "2027-03-31",
+     "source": "https://www.sport-nature.net/calendrier/rando-vtt-la-lionel/ (date 2027 estimée : 21/03)"
+    },
+    {
+     "tag": "AVRIL",
+     "label": "Nocturne du Saint-Quentin · Montigny-lès-Metz",
+     "to": "2027-04-30",
+     "source": "https://www.sport-nature.net/calendrier/rando-vtt-la-montignienne-a-velo-la-nocturne-du-saint-quentin/ (date 2027 estimée : 09/04)"
+    },
+    {
+     "tag": "AVRIL",
+     "label": "La Tristan · Koenigsmacker (57)",
+     "to": "2027-04-30",
+     "source": "https://www.sport-nature.net/calendrier/rando-vtt-la-tristan/ (date 2027 estimée : 18/04)"
+    }
+   ],
+   "note": "Les dates exactes s'afficheront ici dès leur annonce.",
+   "bg": "#123d2b",
+   "accent": "#c8f04b",
+   "accentInk": "#0f2a1d",
+   "duration": 14
+  }
+ ],
+ "hours": {
+  "start": "08:45",
+  "end": "19:45"
+ }
+}

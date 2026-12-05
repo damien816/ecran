@@ -1,0 +1,102 @@
+{
+ "note": "Agenda des randos VTT autour du magasin (Longwy, Metz, Luxembourg, Arlon). Mis à jour chaque semaine. Chaque ligne et chaque slide d'événement porte une date de fin (to) : elle disparaît seule le lendemain. Sources dans 'source'. 'Dates à confirmer' = date estimée d'après l'édition précédente, à remplacer dès que l'organisateur l'annonce.",
+ "items": [
+  {
+   "type": "list",
+   "id": "rando-agenda",
+   "eyebrow": "Randos VTT · Longwy, Metz, Luxembourg, Arlon",
+   "title": "Les prochaines sorties",
+   "when": "Agenda mis à jour\nchaque semaine",
+   "rows": [
+    {
+     "tag": "SAM.\n12 DÉC.",
+     "label": "HemoNIGHT · Strassen (L)",
+     "detail": "Rando VTT de nuit 26 km, gravel 30 km, marche 7 km · Inscription sur place 16 h 30 – 18 h 30, Centre Barblé",
+     "value": "10 €",
+     "to": "2026-12-12",
+     "source": "https://www.hemoride.lu (8e HemoNIGHT, biker.lu) – vu le 05/12/2026"
+    },
+    {
+     "tag": "SAM.\n19 DÉC.",
+     "label": "À travers la forêt d'Anlier · Léglise (B)",
+     "detail": "4 parcours VTT fléchés : 14, 21, 34 et 42 km · Départs de 7 h 30 à 10 h 30, centre sportif",
+     "value": "5 à 10 €",
+     "to": "2026-12-19",
+     "source": "https://www.bikers.be/evenement/2-a-travers-la-foret-danlier/ – vu le 05/12/2026"
+    }
+   ],
+   "note": "Infos et inscriptions auprès des organisateurs. Éclairage, gants et vêtements chauds : tout est au rayon cycle.",
+   "bg": "#123d2b",
+   "accent": "#c8f04b",
+   "accentInk": "#0f2a1d",
+   "duration": 16
+  },
+  {
+   "type": "message",
+   "id": "rando-hemonight",
+   "eyebrow": "Rando VTT de nuit · samedi 12 décembre",
+   "title": "HemoNIGHT\nà Strassen (L)",
+   "text": "VTT 26 km (500 m de dénivelé), gravel 30 km, marche 7 km. Inscription sur place de 16 h 30 à 18 h 30 au Centre Barblé : 10 €.",
+   "footer": "Éclairage avant et arrière : rayon cycle",
+   "to": "2026-12-12",
+   "source": "https://www.hemoride.lu – vu le 05/12/2026",
+   "bg": "#0e1a33",
+   "accent": "#c8f04b",
+   "accentInk": "#0f2a1d",
+   "duration": 14
+  },
+  {
+   "type": "message",
+   "id": "rando-anlier",
+   "eyebrow": "Rando VTT · samedi 19 décembre",
+   "title": "À travers la forêt\nd'Anlier · Léglise (B)",
+   "text": "4 parcours fléchés : 14, 21, 34 et 42 km. Départs de 7 h 30 à 10 h 30 au centre sportif, rue Haut des Bruyères. De 5 à 10 €.",
+   "footer": "Pneus, garde-boue, lunettes : rayon cycle",
+   "to": "2026-12-19",
+   "source": "https://www.bikers.be/evenement/2-a-travers-la-foret-danlier/ – vu le 05/12/2026",
+   "bg": "#123d2b",
+   "accent": "#c8f04b",
+   "accentInk": "#0f2a1d",
+   "duration": 14
+  },
+  {
+   "type": "list",
+   "id": "rando-saison",
+   "eyebrow": "Randos VTT · à noter pour 2027",
+   "title": "Plus tard dans la saison",
+   "when": "Dates à confirmer\npar les organisateurs",
+   "rows": [
+    {
+     "tag": "FIN\nJANV.",
+     "label": "La Rando · Lexy (54)",
+     "detail": "À deux pas du magasin · édition 2026 le 30 janvier",
+     "to": "2027-02-07",
+     "source": "https://www.sport-nature.net/calendrier/rando-vtt-la-rando/ (date 2027 estimée)"
+    },
+    {
+     "tag": "MARS",
+     "label": "La Lionel · Roussy-le-Village (57)",
+     "to": "2027-03-31",
+     "source": "https://www.sport-nature.net/calendrier/rando-vtt-la-lionel/ (date 2027 estimée : 21/03)"
+    },
+    {
+     "tag": "AVRIL",
+     "label": "Nocturne du Saint-Quentin · Montigny-lès-Metz",
+     "to": "2027-04-30",
+     "source": "https://www.sport-nature.net/calendrier/rando-vtt-la-montignienne-a-velo-la-nocturne-du-saint-quentin/ (date 2027 estimée : 09/04)"
+    },
+    {
+     "tag": "AVRIL",
+     "label": "La Tristan · Koenigsmacker (57)",
+     "to": "2027-04-30",
+     "source": "https://www.sport-nature.net/calendrier/rando-vtt-la-tristan/ (date 2027 estimée : 18/04)"
+    }
+   ],
+   "note": "Les dates exactes s'afficheront ici dès leur annonce.",
+   "bg": "#123d2b",
+   "accent": "#c8f04b",
+   "accentInk": "#0f2a1d",
+   "duration": 14
+  }
+ ]
+}
