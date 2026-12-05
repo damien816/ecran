@@ -1,27 +1,11 @@
 {
-  "updated": "2026-12-05 08:22",
-  "source": "Mise à jour du 05/12 au matin : Toulouse 0-2 Paris SG (eurosport, hommedumatch, france24 concordants) ; Clermont 0-3 Metz (clermontfoot.com, ici.fr, befoot concordants) ; Gantoise B 2-3 Virton (rtbf, lavenir, dhnet/Belga concordants) ; ligue1.com (programmation TV J14 et J15 de Ligue 2 : Metz – Reims sam. 12/12 20h00) ; rtbf (Virton – RFC Liège ven. 11/12, heure non publiée, donc jour seul ; adversaire confirmé par dhnet) ; fclcity.lu (site du club recevant : Lux. City – Rodange dim. 6/12 16h00) ; psg.fr (Aston Villa – Paris le 8/12) ; sportcorico (Longwy – Les Ayvelles dim. 6/12, heure sans source officielle donc jour seul ; dernier résultat de Longwy du 22/11, plus de 10 jours, non affiché) ; affiches du jour : Lille – Auxerre et Lens – Le Havre (programmation TV J13 à J18 de ligue1.com). Contrôles précédents : uefa.com (programmes des 8, 9 et 10 décembre, heures match par match), ligue1.com (LFP), proleague.be, dhnet, lavenir, TV Lux, fotmob (Atert Bissen – Differdange toujours reporté), flashscore, footeo et eurofootnews (Coupe de France), lessentiel.lu, 365scores, livesoccertv, besoccer, footballtransfers, revirton.be, sportcorico — scores croisés sur 2 sources",
+  "updated": "2026-12-05 18:20",
+  "source": "Mise à jour du 05/12 au soir : affiches Lens – Le Havre (ce soir 20h45) et Marseille – Nice (dim. 6/12 20h45, confirmé par ligue1.com « Où et quand regarder OM-Nice ? ») ; Lille – Auxerre en cours à l'heure de la mise à jour, score non affiché ; heures des matchs luxembourgeois du 6/12 non trouvées sur flf.lu (jour seul) ; aucune heure officielle trouvée pour Longwy – Les Ayvelles (jour seul). Mise à jour du 05/12 au matin :Toulouse 0-2 Paris SG (eurosport, hommedumatch, france24 concordants) ; Clermont 0-3 Metz (clermontfoot.com, ici.fr, befoot concordants) ; Gantoise B 2-3 Virton (rtbf, lavenir, dhnet/Belga concordants) ; ligue1.com (programmation TV J14 et J15 de Ligue 2 : Metz – Reims sam. 12/12 20h00) ; rtbf (Virton – RFC Liège ven. 11/12, heure non publiée, donc jour seul ; adversaire confirmé par dhnet) ; fclcity.lu (site du club recevant : Lux. City – Rodange dim. 6/12 16h00) ; psg.fr (Aston Villa – Paris le 8/12) ; sportcorico (Longwy – Les Ayvelles dim. 6/12, heure sans source officielle donc jour seul ; dernier résultat de Longwy du 22/11, plus de 10 jours, non affiché) ; affiches du jour : Lille – Auxerre et Lens – Le Havre (programmation TV J13 à J18 de ligue1.com). Contrôles précédents : uefa.com (programmes des 8, 9 et 10 décembre, heures match par match), ligue1.com (LFP), proleague.be, dhnet, lavenir, TV Lux, fotmob (Atert Bissen – Differdange toujours reporté), flashscore, footeo et eurofootnews (Coupe de France), lessentiel.lu, 365scores, livesoccertv, besoccer, footballtransfers, revirton.be, sportcorico — scores croisés sur 2 sources",
   "items": [
     {
       "type": "fixture",
-      "id": "affiche-losc",
-      "eyebrow": "Ligue 1 · samedi",
-      "home": "Lille",
-      "away": "Auxerre",
-      "homeColor": "#e01e13",
-      "awayColor": "#0b4ea2",
-      "date": "Samedi 5 décembre · 17h15",
-      "place": "13e journée · Stade Pierre-Mauroy",
-      "bg": "#101a2c",
-      "accent": "#ffd400",
-      "accentInk": "#101a2c",
-      "duration": 10,
-      "to": "2026-12-05"
-    },
-    {
-      "type": "fixture",
       "id": "affiche-rcl",
-      "eyebrow": "Ligue 1 · samedi",
+      "eyebrow": "Ligue 1 · ce soir",
       "home": "Lens",
       "away": "Le Havre",
       "homeColor": "#ffc20e",
@@ -33,6 +17,22 @@
       "accentInk": "#101a2c",
       "duration": 10,
       "to": "2026-12-05"
+    },
+    {
+      "type": "fixture",
+      "id": "affiche-om",
+      "eyebrow": "Ligue 1 · dimanche",
+      "home": "Marseille",
+      "away": "Nice",
+      "homeColor": "#2faee0",
+      "awayColor": "#c8102e",
+      "date": "Dimanche 6 décembre · 20h45",
+      "place": "13e journée · Stade Vélodrome",
+      "bg": "#101a2c",
+      "accent": "#ffd400",
+      "accentInk": "#101a2c",
+      "duration": 10,
+      "to": "2026-12-06"
     },
     {
       "type": "scores",

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-05 08:23",
+ "version": "2026-12-05 18:20",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -14,24 +14,8 @@
  "items": [
   {
    "type": "fixture",
-   "id": "affiche-losc",
-   "eyebrow": "Ligue 1 · samedi",
-   "home": "Lille",
-   "away": "Auxerre",
-   "homeColor": "#e01e13",
-   "awayColor": "#0b4ea2",
-   "date": "Samedi 5 décembre · 17h15",
-   "place": "13e journée · Stade Pierre-Mauroy",
-   "bg": "#101a2c",
-   "accent": "#ffd400",
-   "accentInk": "#101a2c",
-   "duration": 10,
-   "to": "2026-12-05"
-  },
-  {
-   "type": "fixture",
    "id": "affiche-rcl",
-   "eyebrow": "Ligue 1 · samedi",
+   "eyebrow": "Ligue 1 · ce soir",
    "home": "Lens",
    "away": "Le Havre",
    "homeColor": "#ffc20e",
@@ -43,6 +27,22 @@
    "accentInk": "#101a2c",
    "duration": 10,
    "to": "2026-12-05"
+  },
+  {
+   "type": "fixture",
+   "id": "affiche-om",
+   "eyebrow": "Ligue 1 · dimanche",
+   "home": "Marseille",
+   "away": "Nice",
+   "homeColor": "#2faee0",
+   "awayColor": "#c8102e",
+   "date": "Dimanche 6 décembre · 20h45",
+   "place": "13e journée · Stade Vélodrome",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 10,
+   "to": "2026-12-06"
   },
   {
    "type": "video",
@@ -617,24 +617,8 @@
   },
   {
    "type": "fixture",
-   "id": "affiche-losc",
-   "eyebrow": "Ligue 1 · samedi",
-   "home": "Lille",
-   "away": "Auxerre",
-   "homeColor": "#e01e13",
-   "awayColor": "#0b4ea2",
-   "date": "Samedi 5 décembre · 17h15",
-   "place": "13e journée · Stade Pierre-Mauroy",
-   "bg": "#101a2c",
-   "accent": "#ffd400",
-   "accentInk": "#101a2c",
-   "duration": 10,
-   "to": "2026-12-05"
-  },
-  {
-   "type": "fixture",
    "id": "affiche-rcl",
-   "eyebrow": "Ligue 1 · samedi",
+   "eyebrow": "Ligue 1 · ce soir",
    "home": "Lens",
    "away": "Le Havre",
    "homeColor": "#ffc20e",
@@ -646,6 +630,22 @@
    "accentInk": "#101a2c",
    "duration": 10,
    "to": "2026-12-05"
+  },
+  {
+   "type": "fixture",
+   "id": "affiche-om",
+   "eyebrow": "Ligue 1 · dimanche",
+   "home": "Marseille",
+   "away": "Nice",
+   "homeColor": "#2faee0",
+   "awayColor": "#c8102e",
+   "date": "Dimanche 6 décembre · 20h45",
+   "place": "13e journée · Stade Vélodrome",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 10,
+   "to": "2026-12-06"
   },
   {
    "type": "video",
