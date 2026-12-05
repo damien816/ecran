@@ -1,5 +1,5 @@
 {
- "version": "2026-12-05 18:51",
+ "version": "2026-12-05 19:01",
  "player": "1.5",
  "updateEveryMinutes": 3,
  "defaultDuration": 14,
@@ -68,6 +68,15 @@
    "duration": 12
   },
   {
+   "type": "video",
+   "id": "nakamura-vtt-foret",
+   "brand": "Nakamura",
+   "src": "../media/nakamura-vtt-foret.mp4",
+   "from": "2026-12-05",
+   "source": "Film Nakamura déposé par Damien le 05/12/2026 dans Drive « Rayon cycle – films Nakamura » (Nakamura - VTT en foret - 41 s.mp4, Drive 1sgWGBEvFDxLaUQCyk01TL2bkiqoegaOt)",
+   "codec": "avc1.640029"
+  },
+  {
    "type": "message",
    "id": "rando-hemonight",
    "eyebrow": "Rando VTT de nuit · samedi 12 décembre",
@@ -125,6 +134,15 @@
    "accentInk": "#1b2028"
   },
   {
+   "type": "video",
+   "id": "nakamura-crossover-gt",
+   "brand": "Nakamura",
+   "src": "../media/nakamura-crossover-gt.mp4",
+   "from": "2026-12-05",
+   "source": "Film Nakamura déposé par Damien le 05/12/2026 dans Drive « Rayon cycle – films Nakamura » (Nakamura - Crossover GT - 19 s.mp4, Drive 1puyWac6Z3JQIUSMR7gKsuIRFwfIIAHdk)",
+   "codec": "avc1.640029"
+  },
+  {
    "type": "message",
    "id": "rando-anlier",
    "eyebrow": "Rando VTT · samedi 19 décembre",
@@ -137,6 +155,26 @@
    "accent": "#c8f04b",
    "accentInk": "#0f2a1d",
    "duration": 14
+  },
+  {
+   "type": "promo",
+   "id": "promo-e-summit-930",
+   "eyebrow": "Nakamura · VTT électrique",
+   "title": "E-Summit 930",
+   "text": "Semi-rigide 29 pouces, moteur central 70 Nm, batterie 520 Wh, fourche 130 mm bloquable.",
+   "price": "1 399,99 €",
+   "oldPrice": "1 599,99 €",
+   "badge": "-200 €",
+   "badgeText": "jusqu'au 24 décembre",
+   "conditions": "Offre valable jusqu'au 24/12/2026 inclus, dans la limite des stocks disponibles. Prix barré : prix de vente pratiqué avant le 02/11/2026.",
+   "from": "2026-12-05",
+   "to": "2026-12-24",
+   "source": "Offre nationale Intersport du 02/11 au 24/12/2026 (cleanrider.com, 05/11/2026) ; vendu 1 399,99 € au magasin le 02/11/2026 (journal des ventes Ginkoia) ; 5 en stock au 04/12/2026. Validée par Damien le 05/12/2026.",
+   "bg": "#111418",
+   "accent": "#ffd400",
+   "accentInk": "#111418",
+   "duration": 14,
+   "validated": "Damien, 05/12/2026 (« ok promo »)"
   },
   {
    "type": "list",
@@ -179,6 +217,15 @@
    "accentInk": "#1b2028"
   },
   {
+   "type": "video",
+   "id": "nakamura-trois-velos-ville",
+   "brand": "Nakamura",
+   "src": "../media/nakamura-trois-velos-ville.mp4",
+   "from": "2026-12-05",
+   "source": "Film Nakamura déposé par Damien le 05/12/2026 dans Drive « Rayon cycle – films Nakamura » (Nakamura - Trois velos en ville - 24 s.mp4, Drive 1p-edKSXBlCM20Nofn80m26Ko1FZDxqZx)",
+   "codec": "avc1.640029"
+  },
+  {
    "type": "list",
    "id": "rando-saison",
    "eyebrow": "Randos VTT · à noter pour 2027",
@@ -216,6 +263,35 @@
    "accent": "#c8f04b",
    "accentInk": "#0f2a1d",
    "duration": 14
+  },
+  {
+   "type": "promo",
+   "id": "promo-crossover-gt",
+   "eyebrow": "Nakamura · VTC électrique",
+   "title": "Crossover GT",
+   "text": "Le VTC électrique Nakamura pour les trajets du quotidien.",
+   "price": "1 799,99 €",
+   "oldPrice": "2 099,99 €",
+   "badge": "-300 €",
+   "badgeText": "jusqu'au 24 décembre",
+   "conditions": "Offre valable jusqu'au 24/12/2026 inclus, dans la limite des stocks disponibles. Prix barré : prix de vente pratiqué avant le 02/11/2026.",
+   "from": "2026-12-05",
+   "to": "2026-12-24",
+   "source": "Offre nationale Intersport du 02/11 au 24/12/2026 (cleanrider.com, 05/11/2026) ; 1 en stock au 04/12/2026 ; prix en caisse du magasin NON VÉRIFIÉ (aucune vente en novembre). Validée par Damien le 05/12/2026.",
+   "bg": "#111418",
+   "accent": "#ffd400",
+   "accentInk": "#111418",
+   "duration": 14,
+   "validated": "Damien, 05/12/2026 (« ok promo »)"
+  },
+  {
+   "type": "video",
+   "id": "nakamura-vtt-foret",
+   "brand": "Nakamura",
+   "src": "../media/nakamura-vtt-foret.mp4",
+   "from": "2026-12-05",
+   "source": "Film Nakamura déposé par Damien le 05/12/2026 dans Drive « Rayon cycle – films Nakamura » (Nakamura - VTT en foret - 41 s.mp4, Drive 1sgWGBEvFDxLaUQCyk01TL2bkiqoegaOt)",
+   "codec": "avc1.640029"
   }
  ],
  "hours": {

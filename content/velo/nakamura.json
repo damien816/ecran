@@ -29,7 +29,6 @@
   {
    "type": "promo",
    "id": "promo-e-summit-930",
-   "enabled": false,
    "eyebrow": "Nakamura · VTT électrique",
    "title": "E-Summit 930",
    "text": "Semi-rigide 29 pouces, moteur central 70 Nm, batterie 520 Wh, fourche 130 mm bloquable.",
@@ -40,16 +39,16 @@
    "conditions": "Offre valable jusqu'au 24/12/2026 inclus, dans la limite des stocks disponibles. Prix barré : prix de vente pratiqué avant le 02/11/2026.",
    "from": "2026-12-05",
    "to": "2026-12-24",
-   "source": "Offre nationale Intersport du 02/11 au 24/12/2026 (cleanrider.com, 05/11/2026) ; vendu 1 399,99 € au magasin le 02/11/2026 (journal des ventes Ginkoia) ; 5 en stock au 04/12/2026. À VALIDER PAR DAMIEN.",
+   "source": "Offre nationale Intersport du 02/11 au 24/12/2026 (cleanrider.com, 05/11/2026) ; vendu 1 399,99 € au magasin le 02/11/2026 (journal des ventes Ginkoia) ; 5 en stock au 04/12/2026. Validée par Damien le 05/12/2026.",
    "bg": "#111418",
    "accent": "#ffd400",
    "accentInk": "#111418",
-   "duration": 14
+   "duration": 14,
+   "validated": "Damien, 05/12/2026 (« ok promo »)"
   },
   {
    "type": "promo",
    "id": "promo-crossover-gt",
-   "enabled": false,
    "eyebrow": "Nakamura · VTC électrique",
    "title": "Crossover GT",
    "text": "Le VTC électrique Nakamura pour les trajets du quotidien.",
@@ -60,11 +59,12 @@
    "conditions": "Offre valable jusqu'au 24/12/2026 inclus, dans la limite des stocks disponibles. Prix barré : prix de vente pratiqué avant le 02/11/2026.",
    "from": "2026-12-05",
    "to": "2026-12-24",
-   "source": "Offre nationale Intersport du 02/11 au 24/12/2026 (cleanrider.com, 05/11/2026) ; 1 en stock au 04/12/2026 ; prix en caisse du magasin NON VÉRIFIÉ (aucune vente en novembre). À VALIDER PAR DAMIEN.",
+   "source": "Offre nationale Intersport du 02/11 au 24/12/2026 (cleanrider.com, 05/11/2026) ; 1 en stock au 04/12/2026 ; prix en caisse du magasin NON VÉRIFIÉ (aucune vente en novembre). Validée par Damien le 05/12/2026.",
    "bg": "#111418",
    "accent": "#ffd400",
    "accentInk": "#111418",
-   "duration": 14
+   "duration": 14,
+   "validated": "Damien, 05/12/2026 (« ok promo »)"
   }
  ]
 }
