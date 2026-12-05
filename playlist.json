@@ -1,5 +1,5 @@
 {
- "version": "2026-12-04 18:19",
+ "version": "2026-12-05 08:23",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -14,35 +14,35 @@
  "items": [
   {
    "type": "fixture",
-   "id": "affiche-psg",
-   "eyebrow": "Ligue 1 · vendredi",
-   "home": "Toulouse",
-   "away": "Paris SG",
-   "homeColor": "#5b2d8e",
-   "awayColor": "#004170",
-   "date": "Vendredi 4 décembre · 20h45",
-   "place": "13e journée · Stadium de Toulouse",
+   "id": "affiche-losc",
+   "eyebrow": "Ligue 1 · samedi",
+   "home": "Lille",
+   "away": "Auxerre",
+   "homeColor": "#e01e13",
+   "awayColor": "#0b4ea2",
+   "date": "Samedi 5 décembre · 17h15",
+   "place": "13e journée · Stade Pierre-Mauroy",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
    "duration": 10,
-   "to": "2026-12-04"
+   "to": "2026-12-05"
   },
   {
    "type": "fixture",
-   "id": "affiche-metz",
-   "eyebrow": "Ligue 2 · vendredi",
-   "home": "Clermont",
-   "away": "Metz",
-   "homeColor": "#c8102e",
-   "awayColor": "#8b1538",
-   "date": "Vendredi 4 décembre · 20h00",
-   "place": "14e journée · Stade Gabriel-Montpied",
+   "id": "affiche-rcl",
+   "eyebrow": "Ligue 1 · samedi",
+   "home": "Lens",
+   "away": "Le Havre",
+   "homeColor": "#ffc20e",
+   "awayColor": "#75aadb",
+   "date": "Samedi 5 décembre · 20h45",
+   "place": "13e journée · Stade Bollaert-Delelis",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
    "duration": 10,
-   "to": "2026-12-04"
+   "to": "2026-12-05"
   },
   {
    "type": "video",
@@ -402,7 +402,8 @@
     {
      "home": "Toulouse",
      "away": "Paris SG",
-     "time": "ven. 20h45"
+     "hs": 0,
+     "as": 2
     },
     {
      "home": "Lille",
@@ -566,29 +567,37 @@
     {
      "home": "Lux. City",
      "away": "Rodange",
-     "time": "dim. 6/12",
+     "time": "dim. 6/12 16h00",
      "hl": true,
      "comp": "Promotion d'Honneur"
     },
     {
-     "home": "Virton",
-     "away": "Dender",
-     "hs": 0,
-     "as": 2,
-     "hl": true,
-     "comp": "Challenger Pro League · dim. 29/11"
-    },
-    {
      "home": "Gantoise B",
      "away": "Virton",
-     "time": "ven. 4/12",
+     "hs": 2,
+     "as": 3,
+     "hl": true,
+     "comp": "Challenger Pro League · ven. 4/12"
+    },
+    {
+     "home": "Virton",
+     "away": "RFC Liège",
+     "time": "ven. 11/12",
      "hl": true,
      "comp": "Challenger Pro League"
     },
     {
      "home": "Clermont",
      "away": "Metz",
-     "time": "ven. 4/12 20h00",
+     "hs": 0,
+     "as": 3,
+     "hl": true,
+     "comp": "Ligue 2 · ven. 4/12"
+    },
+    {
+     "home": "Metz",
+     "away": "Reims",
+     "time": "sam. 12/12 20h00",
      "hl": true,
      "comp": "Ligue 2"
     }
@@ -608,35 +617,35 @@
   },
   {
    "type": "fixture",
-   "id": "affiche-psg",
-   "eyebrow": "Ligue 1 · vendredi",
-   "home": "Toulouse",
-   "away": "Paris SG",
-   "homeColor": "#5b2d8e",
-   "awayColor": "#004170",
-   "date": "Vendredi 4 décembre · 20h45",
-   "place": "13e journée · Stadium de Toulouse",
+   "id": "affiche-losc",
+   "eyebrow": "Ligue 1 · samedi",
+   "home": "Lille",
+   "away": "Auxerre",
+   "homeColor": "#e01e13",
+   "awayColor": "#0b4ea2",
+   "date": "Samedi 5 décembre · 17h15",
+   "place": "13e journée · Stade Pierre-Mauroy",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
    "duration": 10,
-   "to": "2026-12-04"
+   "to": "2026-12-05"
   },
   {
    "type": "fixture",
-   "id": "affiche-metz",
-   "eyebrow": "Ligue 2 · vendredi",
-   "home": "Clermont",
-   "away": "Metz",
-   "homeColor": "#c8102e",
-   "awayColor": "#8b1538",
-   "date": "Vendredi 4 décembre · 20h00",
-   "place": "14e journée · Stade Gabriel-Montpied",
+   "id": "affiche-rcl",
+   "eyebrow": "Ligue 1 · samedi",
+   "home": "Lens",
+   "away": "Le Havre",
+   "homeColor": "#ffc20e",
+   "awayColor": "#75aadb",
+   "date": "Samedi 5 décembre · 20h45",
+   "place": "13e journée · Stade Bollaert-Delelis",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
    "duration": 10,
-   "to": "2026-12-04"
+   "to": "2026-12-05"
   },
   {
    "type": "video",

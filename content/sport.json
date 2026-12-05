@@ -1,38 +1,38 @@
 {
-  "updated": "2026-12-04 18:19",
-  "source": "Contrôle du 04/12 au soir : ligue1.com (programmation TV J13 à J18 relue : 13e journée inchangée, Toulouse – Paris SG ven. 4/12 20h45 ; sportsmole concordant), aucun match suivi terminé depuis le matin (Clermont – Metz 20h00, Toulouse – Paris SG 20h45 et Gantoise B – Virton ce soir : résultats au prochain passage) ; heure de Gantoise B – Virton toujours sans source officielle (sporx seul, donc jour seul) ; fotmob (Atert Bissen – Differdange toujours reporté, sans nouvelle date) ; aucune nouvelle information fiable pour Longwy ; aucun report annoncé pour le week-end. Mise à jour du 04/12 au matin : ligue1.com (programmation TV J13 à J18 de Ligue 1 relue : 13e journée inchangée, Toulouse – Paris SG ven. 4/12 20h45 ; programmation J14 de Ligue 2 : Clermont – Metz ven. 4/12 20h00) d'où deux affiches pour ce soir ; fotmob (Atert Bissen – Differdange toujours reporté, sans nouvelle date) ; heure de Gantoise B – Virton non publiée par une source officielle (fr12 seul, donc jour seul) ; aucune nouvelle information fiable pour Longwy ; retrait des résultats de Ligue Europa et de Ligue Conférence du 26/11 (plus de 7 jours) ; programmes européens des 8, 9 et 10 décembre vérifiés sur uefa.com les 1er et 3/12 (sport-flash concordant). Contrôles précédents : uefa.com (calendriers 2026-27 de Ligue des champions, Ligue Europa et Ligue Conférence : heures 18h45 indiquées match par match, sinon « coup d'envoi à 21 heures sauf mention, heure CET »), ligue1.com (LFP), proleague.be, dhnet, lavenir, TV Lux, footnews (Virton – Dender du 29/11), fotmob, flashscore (Metz éliminé de la Coupe de France), footeo et eurofootnews (tirage des 32es de Coupe de France du 30/11, matchs les 19 et 20 décembre), sport-minute, foot01, kickfootball, parisfans (12e journée de Ligue 1), footmercato, peuple-vert, footamateur Ouest-France (8e tour de Coupe de France), lessentiel.lu, 365scores, livesoccertv (BGL Ligue), besoccer, footballtransfers (Rodange), revirton.be (Virton), sportcorico (Longwy) — scores croisés sur 2 sources",
+  "updated": "2026-12-05 08:22",
+  "source": "Mise à jour du 05/12 au matin : Toulouse 0-2 Paris SG (eurosport, hommedumatch, france24 concordants) ; Clermont 0-3 Metz (clermontfoot.com, ici.fr, befoot concordants) ; Gantoise B 2-3 Virton (rtbf, lavenir, dhnet/Belga concordants) ; ligue1.com (programmation TV J14 et J15 de Ligue 2 : Metz – Reims sam. 12/12 20h00) ; rtbf (Virton – RFC Liège ven. 11/12, heure non publiée, donc jour seul ; adversaire confirmé par dhnet) ; fclcity.lu (site du club recevant : Lux. City – Rodange dim. 6/12 16h00) ; psg.fr (Aston Villa – Paris le 8/12) ; sportcorico (Longwy – Les Ayvelles dim. 6/12, heure sans source officielle donc jour seul ; dernier résultat de Longwy du 22/11, plus de 10 jours, non affiché) ; affiches du jour : Lille – Auxerre et Lens – Le Havre (programmation TV J13 à J18 de ligue1.com). Contrôles précédents : uefa.com (programmes des 8, 9 et 10 décembre, heures match par match), ligue1.com (LFP), proleague.be, dhnet, lavenir, TV Lux, fotmob (Atert Bissen – Differdange toujours reporté), flashscore, footeo et eurofootnews (Coupe de France), lessentiel.lu, 365scores, livesoccertv, besoccer, footballtransfers, revirton.be, sportcorico — scores croisés sur 2 sources",
   "items": [
     {
       "type": "fixture",
-      "id": "affiche-psg",
-      "eyebrow": "Ligue 1 · vendredi",
-      "home": "Toulouse",
-      "away": "Paris SG",
-      "homeColor": "#5b2d8e",
-      "awayColor": "#004170",
-      "date": "Vendredi 4 décembre · 20h45",
-      "place": "13e journée · Stadium de Toulouse",
+      "id": "affiche-losc",
+      "eyebrow": "Ligue 1 · samedi",
+      "home": "Lille",
+      "away": "Auxerre",
+      "homeColor": "#e01e13",
+      "awayColor": "#0b4ea2",
+      "date": "Samedi 5 décembre · 17h15",
+      "place": "13e journée · Stade Pierre-Mauroy",
       "bg": "#101a2c",
       "accent": "#ffd400",
       "accentInk": "#101a2c",
       "duration": 10,
-      "to": "2026-12-04"
+      "to": "2026-12-05"
     },
     {
       "type": "fixture",
-      "id": "affiche-metz",
-      "eyebrow": "Ligue 2 · vendredi",
-      "home": "Clermont",
-      "away": "Metz",
-      "homeColor": "#c8102e",
-      "awayColor": "#8b1538",
-      "date": "Vendredi 4 décembre · 20h00",
-      "place": "14e journée · Stade Gabriel-Montpied",
+      "id": "affiche-rcl",
+      "eyebrow": "Ligue 1 · samedi",
+      "home": "Lens",
+      "away": "Le Havre",
+      "homeColor": "#ffc20e",
+      "awayColor": "#75aadb",
+      "date": "Samedi 5 décembre · 20h45",
+      "place": "13e journée · Stade Bollaert-Delelis",
       "bg": "#101a2c",
       "accent": "#ffd400",
       "accentInk": "#101a2c",
       "duration": 10,
-      "to": "2026-12-04"
+      "to": "2026-12-05"
     },
     {
       "type": "scores",
@@ -163,7 +163,7 @@
       "accentInk": "#101a2c",
       "duration": 16,
       "matches": [
-        {"home": "Toulouse", "away": "Paris SG", "time": "ven. 20h45"},
+        {"home": "Toulouse", "away": "Paris SG", "hs": 0, "as": 2},
         {"home": "Lille", "away": "Auxerre", "time": "sam. 17h15"},
         {"home": "Lens", "away": "Le Havre", "time": "sam. 20h45"},
         {"home": "Monaco", "away": "Angers", "time": "sam. 20h45"},
@@ -212,10 +212,11 @@
         {"home": "Niederkorn", "away": "Rosport", "hs": 6, "as": 0, "hl": true, "comp": "BGL Ligue · dim. 29/11"},
         {"home": "Dudelange", "away": "Niederkorn", "time": "dim. 6/12", "hl": true, "comp": "BGL Ligue"},
         {"home": "Beggen", "away": "Rodange", "hs": 2, "as": 3, "hl": true, "comp": "Promotion d'Honneur · dim. 29/11"},
-        {"home": "Lux. City", "away": "Rodange", "time": "dim. 6/12", "hl": true, "comp": "Promotion d'Honneur"},
-        {"home": "Virton", "away": "Dender", "hs": 0, "as": 2, "hl": true, "comp": "Challenger Pro League · dim. 29/11"},
-        {"home": "Gantoise B", "away": "Virton", "time": "ven. 4/12", "hl": true, "comp": "Challenger Pro League"},
-        {"home": "Clermont", "away": "Metz", "time": "ven. 4/12 20h00", "hl": true, "comp": "Ligue 2"}
+        {"home": "Lux. City", "away": "Rodange", "time": "dim. 6/12 16h00", "hl": true, "comp": "Promotion d'Honneur"},
+        {"home": "Gantoise B", "away": "Virton", "hs": 2, "as": 3, "hl": true, "comp": "Challenger Pro League · ven. 4/12"},
+        {"home": "Virton", "away": "RFC Liège", "time": "ven. 11/12", "hl": true, "comp": "Challenger Pro League"},
+        {"home": "Clermont", "away": "Metz", "hs": 0, "as": 3, "hl": true, "comp": "Ligue 2 · ven. 4/12"},
+        {"home": "Metz", "away": "Reims", "time": "sam. 12/12 20h00", "hl": true, "comp": "Ligue 2"}
       ],
       "note": "Atert Bissen – Differdange, prévu le 29/11, a été reporté (pelouse impraticable).",
       "to": "2026-12-06"
