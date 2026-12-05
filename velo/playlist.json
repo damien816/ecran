@@ -1,5 +1,5 @@
 {
- "version": "2026-12-05 18:43",
+ "version": "2026-12-05 18:51",
  "player": "1.5",
  "updateEveryMinutes": 3,
  "defaultDuration": 14,
@@ -94,6 +94,37 @@
    "duration": 12
   },
   {
+   "type": "list",
+   "id": "atelier-forfaits",
+   "eyebrow": "Atelier cycles · forfaits révision",
+   "title": "Faites réviser votre vélo",
+   "when": "Main-d'œuvre\nhors pièces",
+   "rows": [
+    {
+     "label": "Forfait Standard",
+     "detail": "Contrôles, réglages et serrages (direction, freins, transmission, pédalier, selle), pression des pneus, lubrification de la transmission",
+     "value": "29,99 €"
+    },
+    {
+     "label": "Forfait Premium",
+     "detail": "Standard + câbles et gaines, purge des freins hydrauliques, plaquettes ou patins, dévoilage, chaîne et cassette",
+     "value": "49,99 €",
+     "hl": true
+    },
+    {
+     "label": "Forfait Électrique",
+     "detail": "Standard et Premium + connexions électriques, diagnostic des moteurs Nakamura (mise à jour, batterie, afficheur), codes erreur",
+     "value": "69,99 €"
+    }
+   ],
+   "note": "Tarifs main-d'œuvre, pièces en sus. Dépôt et devis en caisse.",
+   "duration": 16,
+   "source": "Mail d'Eugenia du 05/12/2026 « Tarifs atelier cycle » (affiches « Tarifs des services atelier cycles » et « Forfaits révision vélo », planche à codes atelier). Sélection des prestations principales demandée par Damien le 05/12/2026, sur le modèle des ateliers concurrents (forfaits + réparations courantes).",
+   "bg": "#1b2028",
+   "accent": "#ff7a1a",
+   "accentInk": "#1b2028"
+  },
+  {
    "type": "message",
    "id": "rando-anlier",
    "eyebrow": "Rando VTT · samedi 19 décembre",
@@ -106,6 +137,46 @@
    "accent": "#c8f04b",
    "accentInk": "#0f2a1d",
    "duration": 14
+  },
+  {
+   "type": "list",
+   "id": "atelier-reparations",
+   "eyebrow": "Atelier cycles · réparations courantes",
+   "title": "Les petites réparations",
+   "when": "Main-d'œuvre\nhors pièces",
+   "rows": [
+    {
+     "label": "Changement pneu ou chambre à air",
+     "detail": "Roue avec moyeu : 25,00 €",
+     "value": "10,00 €"
+    },
+    {
+     "label": "Réglage dérailleur",
+     "detail": "Avec lubrification de la transmission",
+     "value": "10,00 €"
+    },
+    {
+     "label": "Dévoilage de roue",
+     "detail": "Avant ou arrière · roue de vélo électrique : 30,00 €",
+     "value": "15,00 €"
+    },
+    {
+     "label": "Purge de frein hydraulique",
+     "detail": "Avant ou arrière",
+     "value": "15,00 €"
+    },
+    {
+     "label": "Diagnostic vélo électrique",
+     "detail": "Passage à la valise : vélos compatibles, voir avec le technicien",
+     "value": "15,00 €"
+    }
+   ],
+   "note": "Tarifs main-d'œuvre, pièces en sus. Dépôt et devis en caisse.",
+   "duration": 16,
+   "source": "Mail d'Eugenia du 05/12/2026 « Tarifs atelier cycle » (affiches « Tarifs des services atelier cycles » et « Forfaits révision vélo », planche à codes atelier). Sélection des prestations principales demandée par Damien le 05/12/2026, sur le modèle des ateliers concurrents (forfaits + réparations courantes).",
+   "bg": "#1b2028",
+   "accent": "#ff7a1a",
+   "accentInk": "#1b2028"
   },
   {
    "type": "list",
