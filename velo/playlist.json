@@ -1,5 +1,5 @@
 {
- "version": "2026-12-05 19:01",
+ "version": "2026-12-07 07:22",
  "player": "1.5",
  "updateEveryMinutes": 3,
  "defaultDuration": 14,
@@ -98,7 +98,7 @@
    "text": "Kameleon 2 en 1, vélos enfants et VTT junior : à découvrir au rayon cycle pour Noël.",
    "footer": "Montage et réglage par notre atelier",
    "to": "2026-12-24",
-   "source": "Stock Ginkoia du 04/12/2026 : Kameleon 20, Rocket LTD 16, Summit Evo Junior 16, Summit 700 48",
+   "source": "Modèles enfants présents au stock du magasin le 04/12/2026 (Kameleon, Rocket LTD, Summit Evo Junior, Summit 700)",
    "bg": "#0b2f8a",
    "duration": 12
   },
@@ -169,7 +169,7 @@
    "conditions": "Offre valable jusqu'au 24/12/2026 inclus, dans la limite des stocks disponibles. Prix barré : prix de vente pratiqué avant le 02/11/2026.",
    "from": "2026-12-05",
    "to": "2026-12-24",
-   "source": "Offre nationale Intersport du 02/11 au 24/12/2026 (cleanrider.com, 05/11/2026) ; vendu 1 399,99 € au magasin le 02/11/2026 (journal des ventes Ginkoia) ; 5 en stock au 04/12/2026. Validée par Damien le 05/12/2026.",
+   "source": "Offre nationale Intersport du 02/11 au 24/12/2026 (cleanrider.com, 05/11/2026) ; vendu 1 399,99 € au magasin le 02/11/2026 (journal des ventes Ginkoia) ; en stock au 04/12/2026. Validée par Damien le 05/12/2026.",
    "bg": "#111418",
    "accent": "#ffd400",
    "accentInk": "#111418",
@@ -277,7 +277,7 @@
    "conditions": "Offre valable jusqu'au 24/12/2026 inclus, dans la limite des stocks disponibles. Prix barré : prix de vente pratiqué avant le 02/11/2026.",
    "from": "2026-12-05",
    "to": "2026-12-24",
-   "source": "Offre nationale Intersport du 02/11 au 24/12/2026 (cleanrider.com, 05/11/2026) ; 1 en stock au 04/12/2026 ; prix en caisse du magasin NON VÉRIFIÉ (aucune vente en novembre). Validée par Damien le 05/12/2026.",
+   "source": "Offre nationale Intersport du 02/11 au 24/12/2026 (cleanrider.com, 05/11/2026 ; confirmée par l'onglet « Opé Noel 2 » de l'hebdo changements de prix S49 du 02/12/2026 : 2 099,99 € → 1 799,99 €) ; en stock au 04/12/2026 ; prix en caisse du magasin NON VÉRIFIÉ (aucune vente en novembre). Validée par Damien le 05/12/2026.",
    "bg": "#111418",
    "accent": "#ffd400",
    "accentInk": "#111418",
