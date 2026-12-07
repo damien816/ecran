@@ -149,7 +149,8 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden;cursor:none;-webk
 <script>
 (function(){
 "use strict";
-var PLAYER = "1.5";
+var PLAYER = "1.6";
+var STALL_S = 8; // vidéo dont l'image ne bouge plus depuis STALL_S secondes : sautée (lecteur 1.6)
 var DEFAULT_COLORS = {bg:"#0b2f8a", ink:"#ffffff", accent:"#ffd400", accentInk:"#0b1a3d", accent2:"#e4002b"};
 var qs = parseQuery(location.search);
 var FORCE_ITEM = qs.item !== undefined ? parseInt(qs.item, 10) : null;
@@ -545,16 +546,33 @@ function show(item){
     if (old) setTimeout(function(){ disposeLayer(old); }, 1100);
     if (L._video){
       st.vplay[item.src] = L._mode + " lu";
-      var v = L._video, loops = Math.max(1, item.loops || 1), played = 0;
+      var v = L._video, loops = Math.max(1, item.loops || 1), played = 0, t0 = Date.now();
       var p = v.play(); if (p && p.catch) p.catch(function(e){ log("lecture vidéo : " + e); });
       v.addEventListener("ended", function(){
         if (!st.cur || st.cur.layer !== L) return; // ancienne vidéo encore en fondu
         played++;
         if (played < loops){ v.currentTime = 0; v.play(); } else next();
       });
-      var cap = item.duration ? dur : 15 * 60000;
-      st.timer = setTimeout(next, cap);
-      st.expectedEnd = Date.now() + (isFinite(v.duration) ? v.duration * 1000 * loops : cap) + 20000;
+      // durée maximale : celle de la playlist, sinon celle du film dès qu'elle est connue (+ 8 s), sinon 15 min
+      var setCap = function(){
+        if (!st.cur || st.cur.layer !== L || L._disposed) return;
+        var d = v.duration, cap = item.duration ? dur :
+          (isFinite(d) && d > 0 ? d * 1000 * loops + 8000 : 15 * 60000);
+        var left = Math.max(3000, cap - (Date.now() - t0));
+        clearTimer(); st.timer = setTimeout(next, left);
+        st.expectedEnd = Date.now() + left + 20000;
+      };
+      setCap();
+      if (!item.duration) v.addEventListener("durationchange", setCap);
+      // surveillance de l'image : une vidéo figée (image qui ne bouge plus) est sautée
+      var lastT = -1, still = 0;
+      L._watch = setInterval(function(){
+        if (L._disposed || !st.cur || st.cur.layer !== L){ clearInterval(L._watch); return; }
+        var t = v.currentTime;
+        if (t !== lastT){ lastT = t; still = 0; return; }
+        still += 2;
+        if (still >= STALL_S) broken("vidéo figée à " + Math.round(t) + " s");
+      }, 2000);
     } else {
       st.timer = setTimeout(next, dur);
       st.expectedEnd = Date.now() + dur + 20000;
@@ -575,11 +593,21 @@ function show(item){
     st.timer = setTimeout(next, 1000);
     st.expectedEnd = Date.now() + 30000;
   }
+  function broken(why){ // incident pendant la lecture (vidéo figée, erreur) : on passe à la suite
+    if (L._broken || L._disposed || !st.cur || st.cur.layer !== L) return;
+    L._broken = true; clearInterval(L._watch);
+    var er = L._video && L._video.error;
+    var code = er ? " (code " + er.code + ")" : "";
+    log((item.src || "vidéo").replace(/^(\.\.\/)?media\//, "") + " [" + (L._mode || "") + "] : " + why + code);
+    st.vplay[item.src] = L._mode + " " + why;
+    if (L._mode === "mse") st.vmode[item.src] = "direct"; // la prochaine fois : lecture directe depuis le site
+    next();
+  }
   st.cur = {layer: L, src: item.src};
-  L._fail = fail;
+  L._fail = function(why){ if (!done) fail(why); else broken(why); };
   if (L._video){
     L._video.addEventListener("canplay", reveal, {once: true});
-    L._video.addEventListener("error", function(){ fail("vidéo illisible"); }, {once: true});
+    L._video.addEventListener("error", function(){ L._fail("vidéo illisible"); }, {once: true});
     setTimeout(function(){ if (!done) fail("vidéo trop lente à charger"); }, L._mode === "mse" ? 20000 : 30000);
   } else if (L._img){
     L._img.onload = reveal; L._img.onerror = function(){ fail("image introuvable"); };
@@ -594,6 +622,7 @@ function stopCurrentMedia(){
 function disposeLayer(L){
   L._disposed = true;
   if (L._tick) clearInterval(L._tick);
+  if (L._watch) clearInterval(L._watch);
   if (L._video){ try { L._video.pause(); L._video.removeAttribute("src"); L._video.load(); } catch(e){} }
   if (L._msUrl){ try { URL.revokeObjectURL(L._msUrl); } catch(e){} L._msUrl = null; }
   if (L.parentNode) L.parentNode.removeChild(L);

@@ -23,6 +23,7 @@ Champs généraux :
 Champs de chaque élément de `items` :
 - `type` : `video`, `image`, `promo`, `message`, `ambiance`, `test`, `list` (lecteur 1.5).
 - `duration` (s) ; pour une vidéo, elle passe en entier, `loops` fois (1 par défaut), sauf si `duration` est fixé.
+  Toujours donner une `duration` aux vidéos (durée du film + 3 s) : c'est la limite si le film se bloque. Depuis le lecteur 1.6, une vidéo dont l'image ne bouge plus pendant 8 s est sautée (et relue ensuite en direct depuis le site), et une vidéo sans `duration` est coupée 8 s après la fin prévue du film (avant : jusqu'à 15 min d'image figée).
 - Programmation : `enabled` (false = désactivé), `from` / `to` (dates AAAA-MM-JJ, incluses), `days` (0 = dimanche … 6 = samedi), `start` / `end` (HH:MM).
 - `video` / `image` : `src` (chemin relatif, ex. `media/ski.mp4`), `fit` = `cover` (défaut, plein écran) ou `contain`.
 - `promo` : `eyebrow`, `title`, `text`, `price`, `oldPrice`, `badge` (ex. « -40% »), `badgeText`, `image` (photo détourée de préférence), `conditions`.
