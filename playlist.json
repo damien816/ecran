@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07 08:27",
+ "version": "2026-12-07 08:30",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -374,50 +374,56 @@
    "id": "l1-prog",
    "eyebrow": "Ligue 1",
    "title": "Le programme",
-   "when": "14e journée · ce week-end",
+   "when": "14e journée · 11 au 13 décembre",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
    "duration": 16,
    "matches": [
     {
-     "home": "Paris SG",
-     "away": "Paris FC",
-     "time": "sam."
+     "home": "Auxerre",
+     "away": "Toulouse",
+     "time": "ven. 20h45"
     },
     {
-     "home": "Lyon",
-     "away": "Marseille",
-     "time": "dim."
+     "home": "Paris SG",
+     "away": "Paris FC",
+     "time": "sam. 17h15"
+    },
+    {
+     "home": "Nice",
+     "away": "Lens",
+     "time": "sam. 20h45"
+    },
+    {
+     "home": "Angers",
+     "away": "Strasbourg",
+     "time": "sam. 20h45"
+    },
+    {
+     "home": "Brest",
+     "away": "Troyes",
+     "time": "sam. 20h45"
+    },
+    {
+     "home": "Le Havre",
+     "away": "Le Mans",
+     "time": "sam. 20h45"
+    },
+    {
+     "home": "Lorient",
+     "away": "Lille",
+     "time": "dim. 15h00"
     },
     {
      "home": "Rennes",
      "away": "Monaco",
-     "time": "dim."
+     "time": "dim. 17h15"
     },
     {
-     "home": "Nice",
-     "away": "Lens"
-    },
-    {
-     "home": "Lorient",
-     "away": "Lille"
-    },
-    {
-     "home": "Auxerre",
-     "away": "Toulouse"
-    },
-    {
-     "home": "Le Havre",
-     "away": "Le Mans"
-    },
-    {
-     "home": "Brest",
-     "away": "Troyes"
-    },
-    {
-     "home": "Angers",
-     "away": "Strasbourg"
+     "home": "Lyon",
+     "away": "Marseille",
+     "time": "dim. 20h45"
     }
    ],
    "to": "2026-12-13"
@@ -427,12 +433,27 @@
    "id": "region",
    "eyebrow": "Nos clubs de la région",
    "title": "Résultats et prochains matchs",
-   "when": "Lorraine · Belgique",
+   "when": "Lorraine · Luxembourg · Belgique",
    "bg": "#0b2f8a",
    "accent": "#ffd400",
    "accentInk": "#0b1a3d",
    "duration": 16,
    "matches": [
+    {
+     "home": "Differdange",
+     "away": "Strassen",
+     "hs": 2,
+     "as": 0,
+     "hl": true,
+     "comp": "BGL Ligue · dim. 6/12"
+    },
+    {
+     "home": "Atert Bissen",
+     "away": "Differdange",
+     "time": "mer. 9/12",
+     "hl": true,
+     "comp": "BGL Ligue · match en retard"
+    },
     {
      "home": "Clermont",
      "away": "Metz",
