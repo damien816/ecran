@@ -1,5 +1,5 @@
 {
- "version": "2026-12-08 08:19",
+ "version": "2026-12-08 18:20",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -479,6 +479,14 @@
      "time": "mer. 9/12",
      "hl": true,
      "comp": "BGL Ligue · match en retard"
+    },
+    {
+     "home": "Dudelange",
+     "away": "Niederkorn",
+     "hs": 1,
+     "as": 0,
+     "hl": true,
+     "comp": "BGL Ligue · dim. 6/12"
     },
     {
      "home": "Clermont",
