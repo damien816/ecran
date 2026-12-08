@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07 19:09",
+ "version": "2026-12-08 08:19",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -27,6 +27,32 @@
    "accentInk": "#071027",
    "duration": 10,
    "to": "2026-12-08"
+  },
+  {
+   "type": "fixture",
+   "id": "affiche-lille",
+   "eyebrow": "Ligue des champions · mercredi",
+   "home": "Stuttgart",
+   "away": "Lille",
+   "homeColor": "#ffffff",
+   "awayColor": "#e01e13",
+   "date": "Mercredi 9 décembre · 21h00",
+   "place": "6e journée · MHPArena, Stuttgart",
+   "bg": "#0b1640",
+   "accent": "#4fc3ff",
+   "accentInk": "#071027",
+   "duration": 10,
+   "to": "2026-12-09"
+  },
+  {
+   "type": "video",
+   "id": "nike-rip-the-script",
+   "brand": "Nike",
+   "src": "media/nike-rip-the-script-trailer.mp4",
+   "source": "Nike « Rip the Script », bande-annonce 16:9, about.nike.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26",
+   "duration": 63,
+   "codec": "avc1.640029"
   },
   {
    "type": "scores",
@@ -89,16 +115,6 @@
    "to": "2026-12-08"
   },
   {
-   "type": "video",
-   "id": "nike-rip-the-script",
-   "brand": "Nike",
-   "src": "media/nike-rip-the-script-trailer.mp4",
-   "source": "Nike « Rip the Script », bande-annonce 16:9, about.nike.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26",
-   "duration": 63,
-   "codec": "avc1.640029"
-  },
-  {
    "type": "scores",
    "id": "ldc-prog-mer",
    "eyebrow": "Ligue des champions",
@@ -158,6 +174,16 @@
     }
    ],
    "to": "2026-12-09"
+  },
+  {
+   "type": "video",
+   "id": "adidas-predator-f50",
+   "brand": "adidas",
+   "src": "media/adidas-predator-vs-f50-30s.mp4",
+   "source": "adidas « Predator vs F50 / Choose a Side », 30 s 16:9 sans sous-titres, news.adidas.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26",
+   "duration": 33,
+   "codec": "avc1.640029"
   },
   {
    "type": "scores",
@@ -222,16 +248,6 @@
    "to": "2026-12-10"
   },
   {
-   "type": "video",
-   "id": "adidas-predator-f50",
-   "brand": "adidas",
-   "src": "media/adidas-predator-vs-f50-30s.mp4",
-   "source": "adidas « Predator vs F50 / Choose a Side », 30 s 16:9 sans sous-titres, news.adidas.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26",
-   "duration": 33,
-   "codec": "avc1.640029"
-  },
-  {
    "type": "scores",
    "id": "lc-prog-jeu",
    "eyebrow": "Ligue Conférence",
@@ -290,6 +306,16 @@
     }
    ],
    "to": "2026-12-10"
+  },
+  {
+   "type": "video",
+   "id": "puma-portugal",
+   "brand": "Puma",
+   "src": "media/puma-portugal-por-amor-60s.mp4",
+   "source": "Puma « Por Amor à Camisola » (Portugal), 60 s 16:9, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26",
+   "duration": 63,
+   "codec": "avc1.640029"
   },
   {
    "type": "scores",
@@ -360,16 +386,6 @@
    "to": "2026-12-13"
   },
   {
-   "type": "video",
-   "id": "puma-portugal",
-   "brand": "Puma",
-   "src": "media/puma-portugal-por-amor-60s.mp4",
-   "source": "Puma « Por Amor à Camisola » (Portugal), 60 s 16:9, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26",
-   "duration": 63,
-   "codec": "avc1.640029"
-  },
-  {
    "type": "scores",
    "id": "l1-prog",
    "eyebrow": "Ligue 1",
@@ -427,6 +443,16 @@
     }
    ],
    "to": "2026-12-13"
+  },
+  {
+   "type": "video",
+   "id": "its-engages-foot",
+   "brand": "Intersport",
+   "src": "media/intersport-engages-foot-15s.mp4",
+   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
+   "from": "2026-11-26",
+   "duration": 18,
+   "codec": "avc1.4d0029"
   },
   {
    "type": "scores",
@@ -488,16 +514,6 @@
    "to": "2026-12-12"
   },
   {
-   "type": "video",
-   "id": "its-engages-foot",
-   "brand": "Intersport",
-   "src": "media/intersport-engages-foot-15s.mp4",
-   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
-   "from": "2026-11-26",
-   "duration": 18,
-   "codec": "avc1.4d0029"
-  },
-  {
    "type": "fixture",
    "id": "affiche-psg",
    "eyebrow": "Ligue des champions · mardi",
@@ -512,6 +528,32 @@
    "accentInk": "#071027",
    "duration": 10,
    "to": "2026-12-08"
+  },
+  {
+   "type": "video",
+   "id": "puma-be-the-future",
+   "brand": "Puma",
+   "src": "media/puma-be-the-future.mp4",
+   "source": "Puma « Be the Future », film vertical recadré 16:9 sur fond flou, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26",
+   "duration": 69,
+   "codec": "avc1.640029"
+  },
+  {
+   "type": "fixture",
+   "id": "affiche-lille",
+   "eyebrow": "Ligue des champions · mercredi",
+   "home": "Stuttgart",
+   "away": "Lille",
+   "homeColor": "#ffffff",
+   "awayColor": "#e01e13",
+   "date": "Mercredi 9 décembre · 21h00",
+   "place": "6e journée · MHPArena, Stuttgart",
+   "bg": "#0b1640",
+   "accent": "#4fc3ff",
+   "accentInk": "#071027",
+   "duration": 10,
+   "to": "2026-12-09"
   },
   {
    "type": "scores",
@@ -572,139 +614,6 @@
     }
    ],
    "to": "2026-12-08"
-  },
-  {
-   "type": "video",
-   "id": "puma-be-the-future",
-   "brand": "Puma",
-   "src": "media/puma-be-the-future.mp4",
-   "source": "Puma « Be the Future », film vertical recadré 16:9 sur fond flou, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26",
-   "duration": 69,
-   "codec": "avc1.640029"
-  },
-  {
-   "type": "scores",
-   "id": "ldc-prog-mer",
-   "eyebrow": "Ligue des champions",
-   "title": "Le programme",
-   "when": "6e journée · mercredi 9 décembre",
-   "bg": "#0b1640",
-   "accent": "#4fc3ff",
-   "accentInk": "#071027",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Lens",
-     "away": "Bodø/Glimt",
-     "time": "21h00",
-     "hl": true
-    },
-    {
-     "home": "Stuttgart",
-     "away": "Lille",
-     "time": "21h00",
-     "hl": true
-    },
-    {
-     "home": "Arsenal",
-     "away": "Real Madrid",
-     "time": "21h00"
-    },
-    {
-     "home": "Liverpool",
-     "away": "FC Porto",
-     "time": "21h00"
-    },
-    {
-     "home": "Dortmund",
-     "away": "Inter Milan",
-     "time": "21h00"
-    },
-    {
-     "home": "PSV Eindhoven",
-     "away": "Atlético Madrid",
-     "time": "21h00"
-    },
-    {
-     "home": "LASK",
-     "away": "Fenerbahçe",
-     "time": "21h00"
-    },
-    {
-     "home": "Betis Séville",
-     "away": "Côme",
-     "time": "18h45"
-    },
-    {
-     "home": "Slovan Bratislava",
-     "away": "Shakhtar Donetsk",
-     "time": "18h45"
-    }
-   ],
-   "to": "2026-12-09"
-  },
-  {
-   "type": "scores",
-   "id": "le-prog-jeu",
-   "eyebrow": "Ligue Europa",
-   "title": "Le programme",
-   "when": "6e journée · jeudi 10 décembre",
-   "bg": "#1a1030",
-   "accent": "#ff8a1f",
-   "accentInk": "#1a1030",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Marseille",
-     "away": "Celta Vigo",
-     "time": "18h45",
-     "hl": true
-    },
-    {
-     "home": "Rennes",
-     "away": "Dinamo Zagreb",
-     "time": "18h45",
-     "hl": true
-    },
-    {
-     "home": "Lyon",
-     "away": "Union SG",
-     "time": "21h00",
-     "hl": true
-    },
-    {
-     "home": "AC Milan",
-     "away": "Sunderland",
-     "time": "21h00"
-    },
-    {
-     "home": "Hapoël Beer-Sheva",
-     "away": "Juventus",
-     "time": "18h45"
-    },
-    {
-     "home": "Leverkusen",
-     "away": "Beşiktaş",
-     "time": "21h00"
-    },
-    {
-     "home": "Benfica",
-     "away": "OFI Crète",
-     "time": "21h00"
-    },
-    {
-     "home": "Anderlecht",
-     "away": "Hoffenheim",
-     "time": "18h45"
-    },
-    {
-     "home": "Jagiellonia",
-     "away": "Crystal Palace",
-     "time": "18h45"
-    }
-   ],
-   "to": "2026-12-10"
   },
   {
    "type": "video",
