@@ -1,5 +1,5 @@
 {
- "version": "2026-12-08 18:20",
+ "version": "2026-12-09 08:21",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -14,35 +14,35 @@
  "items": [
   {
    "type": "fixture",
-   "id": "affiche-psg",
-   "eyebrow": "Ligue des champions · mardi",
-   "home": "Aston Villa",
-   "away": "Paris SG",
-   "homeColor": "#95bfe5",
-   "awayColor": "#e30613",
-   "date": "Mardi 8 décembre · 21h00",
-   "place": "6e journée · Villa Park, Birmingham",
-   "bg": "#0b1640",
-   "accent": "#4fc3ff",
-   "accentInk": "#071027",
+   "id": "affiche-om",
+   "eyebrow": "Ligue Europa · jeudi",
+   "home": "Marseille",
+   "away": "Celta Vigo",
+   "homeColor": "#ffffff",
+   "awayColor": "#8ac3ee",
+   "date": "Jeudi 10 décembre · 18h45",
+   "place": "6e journée · Stade Vélodrome, Marseille",
+   "bg": "#1a1030",
+   "accent": "#ff8a1f",
+   "accentInk": "#1a1030",
    "duration": 10,
-   "to": "2026-12-08"
+   "to": "2026-12-10"
   },
   {
    "type": "fixture",
-   "id": "affiche-lille",
-   "eyebrow": "Ligue des champions · mercredi",
-   "home": "Stuttgart",
-   "away": "Lille",
+   "id": "affiche-lyon",
+   "eyebrow": "Ligue Europa · jeudi",
+   "home": "Lyon",
+   "away": "Union SG",
    "homeColor": "#ffffff",
-   "awayColor": "#e01e13",
-   "date": "Mercredi 9 décembre · 21h00",
-   "place": "6e journée · MHPArena, Stuttgart",
-   "bg": "#0b1640",
-   "accent": "#4fc3ff",
-   "accentInk": "#071027",
+   "awayColor": "#f5d10c",
+   "date": "Jeudi 10 décembre · 21h00",
+   "place": "6e journée · Décines-Charpieu",
+   "bg": "#1a1030",
+   "accent": "#ff8a1f",
+   "accentInk": "#1a1030",
    "duration": 10,
-   "to": "2026-12-09"
+   "to": "2026-12-10"
   },
   {
    "type": "video",
@@ -56,9 +56,9 @@
   },
   {
    "type": "scores",
-   "id": "ldc-prog-mar",
+   "id": "ldc-res-mar",
    "eyebrow": "Ligue des champions",
-   "title": "Le programme",
+   "title": "Les résultats",
    "when": "6e journée · mardi 8 décembre",
    "bg": "#0b1640",
    "accent": "#4fc3ff",
@@ -68,51 +68,60 @@
     {
      "home": "Aston Villa",
      "away": "Paris SG",
-     "time": "21h00",
+     "hs": 1,
+     "as": 1,
      "hl": true
     },
     {
      "home": "FC Barcelone",
      "away": "Manchester City",
-     "time": "21h00"
+     "hs": 2,
+     "as": 1
     },
     {
      "home": "Bayern Munich",
      "away": "Slavia Prague",
-     "time": "21h00"
+     "hs": 3,
+     "as": 5
     },
     {
      "home": "Manchester United",
      "away": "Leipzig",
-     "time": "21h00"
+     "hs": 1,
+     "as": 1
     },
     {
      "home": "Naples",
      "away": "Club Bruges",
-     "time": "21h00"
+     "hs": 2,
+     "as": 1
     },
     {
      "home": "AS Rome",
      "away": "Sporting CP",
-     "time": "21h00"
+     "hs": 0,
+     "as": 0
     },
     {
      "home": "AEK Athènes",
      "away": "Galatasaray",
-     "time": "21h00"
+     "hs": 3,
+     "as": 3
     },
     {
      "home": "Villarreal",
      "away": "Sabah",
-     "time": "18h45"
+     "hs": 4,
+     "as": 2
     },
     {
      "home": "Viking",
      "away": "Feyenoord",
-     "time": "18h45"
+     "hs": 3,
+     "as": 2
     }
    ],
-   "to": "2026-12-08"
+   "to": "2026-12-15"
   },
   {
    "type": "scores",
@@ -523,19 +532,19 @@
   },
   {
    "type": "fixture",
-   "id": "affiche-psg",
-   "eyebrow": "Ligue des champions · mardi",
-   "home": "Aston Villa",
-   "away": "Paris SG",
-   "homeColor": "#95bfe5",
-   "awayColor": "#e30613",
-   "date": "Mardi 8 décembre · 21h00",
-   "place": "6e journée · Villa Park, Birmingham",
-   "bg": "#0b1640",
-   "accent": "#4fc3ff",
-   "accentInk": "#071027",
+   "id": "affiche-om",
+   "eyebrow": "Ligue Europa · jeudi",
+   "home": "Marseille",
+   "away": "Celta Vigo",
+   "homeColor": "#ffffff",
+   "awayColor": "#8ac3ee",
+   "date": "Jeudi 10 décembre · 18h45",
+   "place": "6e journée · Stade Vélodrome, Marseille",
+   "bg": "#1a1030",
+   "accent": "#ff8a1f",
+   "accentInk": "#1a1030",
    "duration": 10,
-   "to": "2026-12-08"
+   "to": "2026-12-10"
   },
   {
    "type": "video",
@@ -549,25 +558,25 @@
   },
   {
    "type": "fixture",
-   "id": "affiche-lille",
-   "eyebrow": "Ligue des champions · mercredi",
-   "home": "Stuttgart",
-   "away": "Lille",
+   "id": "affiche-lyon",
+   "eyebrow": "Ligue Europa · jeudi",
+   "home": "Lyon",
+   "away": "Union SG",
    "homeColor": "#ffffff",
-   "awayColor": "#e01e13",
-   "date": "Mercredi 9 décembre · 21h00",
-   "place": "6e journée · MHPArena, Stuttgart",
-   "bg": "#0b1640",
-   "accent": "#4fc3ff",
-   "accentInk": "#071027",
+   "awayColor": "#f5d10c",
+   "date": "Jeudi 10 décembre · 21h00",
+   "place": "6e journée · Décines-Charpieu",
+   "bg": "#1a1030",
+   "accent": "#ff8a1f",
+   "accentInk": "#1a1030",
    "duration": 10,
-   "to": "2026-12-09"
+   "to": "2026-12-10"
   },
   {
    "type": "scores",
-   "id": "ldc-prog-mar",
+   "id": "ldc-res-mar",
    "eyebrow": "Ligue des champions",
-   "title": "Le programme",
+   "title": "Les résultats",
    "when": "6e journée · mardi 8 décembre",
    "bg": "#0b1640",
    "accent": "#4fc3ff",
@@ -577,51 +586,60 @@
     {
      "home": "Aston Villa",
      "away": "Paris SG",
-     "time": "21h00",
+     "hs": 1,
+     "as": 1,
      "hl": true
     },
     {
      "home": "FC Barcelone",
      "away": "Manchester City",
-     "time": "21h00"
+     "hs": 2,
+     "as": 1
     },
     {
      "home": "Bayern Munich",
      "away": "Slavia Prague",
-     "time": "21h00"
+     "hs": 3,
+     "as": 5
     },
     {
      "home": "Manchester United",
      "away": "Leipzig",
-     "time": "21h00"
+     "hs": 1,
+     "as": 1
     },
     {
      "home": "Naples",
      "away": "Club Bruges",
-     "time": "21h00"
+     "hs": 2,
+     "as": 1
     },
     {
      "home": "AS Rome",
      "away": "Sporting CP",
-     "time": "21h00"
+     "hs": 0,
+     "as": 0
     },
     {
      "home": "AEK Athènes",
      "away": "Galatasaray",
-     "time": "21h00"
+     "hs": 3,
+     "as": 3
     },
     {
      "home": "Villarreal",
      "away": "Sabah",
-     "time": "18h45"
+     "hs": 4,
+     "as": 2
     },
     {
      "home": "Viking",
      "away": "Feyenoord",
-     "time": "18h45"
+     "hs": 3,
+     "as": 2
     }
    ],
-   "to": "2026-12-08"
+   "to": "2026-12-15"
   },
   {
    "type": "video",
