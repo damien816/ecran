@@ -1,5 +1,5 @@
 {
- "version": "2026-12-09 18:19",
+ "version": "2026-12-10 08:22",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -125,9 +125,9 @@
   },
   {
    "type": "scores",
-   "id": "ldc-prog-mer",
+   "id": "ldc-res-mer",
    "eyebrow": "Ligue des champions",
-   "title": "Le programme",
+   "title": "Les résultats",
    "when": "6e journée · mercredi 9 décembre",
    "bg": "#0b1640",
    "accent": "#4fc3ff",
@@ -137,52 +137,61 @@
     {
      "home": "Lens",
      "away": "Bodø/Glimt",
-     "time": "21h00",
+     "hs": 4,
+     "as": 0,
      "hl": true
     },
     {
      "home": "Stuttgart",
      "away": "Lille",
-     "time": "21h00",
+     "hs": 0,
+     "as": 1,
      "hl": true
     },
     {
      "home": "Arsenal",
      "away": "Real Madrid",
-     "time": "21h00"
+     "hs": 2,
+     "as": 4
     },
     {
      "home": "Liverpool",
      "away": "FC Porto",
-     "time": "21h00"
+     "hs": 1,
+     "as": 2
     },
     {
      "home": "Dortmund",
      "away": "Inter Milan",
-     "time": "21h00"
+     "hs": 2,
+     "as": 1
     },
     {
      "home": "PSV Eindhoven",
      "away": "Atlético Madrid",
-     "time": "21h00"
+     "hs": 1,
+     "as": 1
     },
     {
      "home": "LASK",
      "away": "Fenerbahçe",
-     "time": "21h00"
+     "hs": 2,
+     "as": 2
     },
     {
      "home": "Betis Séville",
      "away": "Côme",
-     "time": "18h45"
+     "hs": 0,
+     "as": 0
     },
     {
      "home": "Slovan Bratislava",
      "away": "Shakhtar Donetsk",
-     "time": "18h45"
+     "hs": 0,
+     "as": 3
     }
    ],
-   "to": "2026-12-09"
+   "to": "2026-12-16"
   },
   {
    "type": "video",
@@ -475,19 +484,12 @@
    "duration": 16,
    "matches": [
     {
-     "home": "Differdange",
-     "away": "Strassen",
-     "hs": 2,
-     "as": 0,
-     "hl": true,
-     "comp": "BGL Ligue · dim. 6/12"
-    },
-    {
      "home": "Atert Bissen",
      "away": "Differdange",
-     "time": "mer. 9/12",
+     "hs": 2,
+     "as": 3,
      "hl": true,
-     "comp": "BGL Ligue · match en retard"
+     "comp": "BGL Ligue · mer. 9/12"
     },
     {
      "home": "Dudelange",
