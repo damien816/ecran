@@ -1,5 +1,5 @@
 {
- "version": "2026-12-10 18:19",
+ "version": "2026-12-11 08:28",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -14,35 +14,35 @@
  "items": [
   {
    "type": "fixture",
-   "id": "affiche-om",
-   "eyebrow": "Ligue Europa · jeudi",
-   "home": "Marseille",
-   "away": "Celta Vigo",
-   "homeColor": "#ffffff",
-   "awayColor": "#8ac3ee",
-   "date": "Jeudi 10 décembre · 18h45",
-   "place": "6e journée · Stade Vélodrome, Marseille",
-   "bg": "#1a1030",
-   "accent": "#ff8a1f",
-   "accentInk": "#1a1030",
+   "id": "affiche-psg",
+   "eyebrow": "Ligue 1 · samedi",
+   "home": "Paris SG",
+   "away": "Paris FC",
+   "homeColor": "#e30613",
+   "awayColor": "#ffffff",
+   "date": "Samedi 12 décembre · 17h15",
+   "place": "14e journée · Parc des Princes, Paris",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
    "duration": 10,
-   "to": "2026-12-10"
+   "to": "2026-12-12"
   },
   {
    "type": "fixture",
-   "id": "affiche-lyon",
-   "eyebrow": "Ligue Europa · jeudi",
-   "home": "Lyon",
-   "away": "Union SG",
-   "homeColor": "#ffffff",
-   "awayColor": "#f5d10c",
-   "date": "Jeudi 10 décembre · 21h00",
-   "place": "6e journée · Décines-Charpieu",
-   "bg": "#1a1030",
-   "accent": "#ff8a1f",
-   "accentInk": "#1a1030",
+   "id": "affiche-lens",
+   "eyebrow": "Ligue 1 · samedi",
+   "home": "Nice",
+   "away": "Lens",
+   "homeColor": "#e30613",
+   "awayColor": "#ffd400",
+   "date": "Samedi 12 décembre · 20h45",
+   "place": "14e journée · Nice",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
    "duration": 10,
-   "to": "2026-12-10"
+   "to": "2026-12-12"
   },
   {
    "type": "video",
@@ -205,9 +205,9 @@
   },
   {
    "type": "scores",
-   "id": "le-prog-jeu",
+   "id": "le-res-jeu",
    "eyebrow": "Ligue Europa",
-   "title": "Le programme",
+   "title": "Les résultats",
    "when": "6e journée · jeudi 10 décembre",
    "bg": "#1a1030",
    "accent": "#ff8a1f",
@@ -217,59 +217,68 @@
     {
      "home": "Marseille",
      "away": "Celta Vigo",
-     "time": "18h45",
+     "hs": 1,
+     "as": 1,
      "hl": true
     },
     {
      "home": "Rennes",
      "away": "Dinamo Zagreb",
-     "time": "18h45",
+     "hs": 2,
+     "as": 1,
      "hl": true
     },
     {
      "home": "Lyon",
      "away": "Union SG",
-     "time": "21h00",
+     "hs": 2,
+     "as": 2,
      "hl": true
     },
     {
      "home": "AC Milan",
      "away": "Sunderland",
-     "time": "21h00"
+     "hs": 3,
+     "as": 0
     },
     {
      "home": "Hapoël Beer-Sheva",
      "away": "Juventus",
-     "time": "18h45"
+     "hs": 1,
+     "as": 5
     },
     {
      "home": "Leverkusen",
      "away": "Beşiktaş",
-     "time": "21h00"
+     "hs": 4,
+     "as": 0
     },
     {
      "home": "Benfica",
      "away": "OFI Crète",
-     "time": "21h00"
+     "hs": 6,
+     "as": 1
     },
     {
      "home": "Anderlecht",
      "away": "Hoffenheim",
-     "time": "18h45"
+     "hs": 1,
+     "as": 4
     },
     {
      "home": "Jagiellonia",
      "away": "Crystal Palace",
-     "time": "18h45"
+     "hs": 2,
+     "as": 2
     }
    ],
-   "to": "2026-12-10"
+   "to": "2026-12-17"
   },
   {
    "type": "scores",
-   "id": "lc-prog-jeu",
+   "id": "lc-res-jeu",
    "eyebrow": "Ligue Conférence",
-   "title": "Le programme",
+   "title": "Les résultats",
    "when": "5e journée · jeudi 10 décembre",
    "bg": "#06281f",
    "accent": "#3ee08f",
@@ -279,51 +288,60 @@
     {
      "home": "Brighton",
      "away": "Monaco",
-     "time": "21h00",
+     "hs": 2,
+     "as": 2,
      "hl": true
     },
     {
      "home": "Saint-Trond",
      "away": "Ajax",
-     "time": "21h00"
+     "hs": 2,
+     "as": 0
     },
     {
      "home": "Thoune",
      "away": "La Gantoise",
-     "time": "21h00"
-    },
-    {
-     "home": "Hearts",
-     "away": "Borac Banja Luka",
-     "time": "21h00"
+     "hs": 2,
+     "as": 3
     },
     {
      "home": "Riga",
      "away": "Atalanta",
-     "time": "18h45"
+     "hs": 1,
+     "as": 6
     },
     {
      "home": "Fribourg",
      "away": "Panathinaïkos",
-     "time": "18h45"
+     "hs": 2,
+     "as": 1
     },
     {
      "home": "Getafe",
      "away": "Inter Escaldes",
-     "time": "18h45"
+     "hs": 4,
+     "as": 1
     },
     {
      "home": "Copenhague",
      "away": "Lugano",
-     "time": "18h45"
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "home": "Hearts",
+     "away": "Borac Banja Luka",
+     "hs": 1,
+     "as": 0
     },
     {
      "home": "Brann",
      "away": "Braga",
-     "time": "18h45"
+     "hs": 1,
+     "as": 0
     }
    ],
-   "to": "2026-12-10"
+   "to": "2026-12-17"
   },
   {
    "type": "video",
@@ -334,6 +352,66 @@
    "from": "2026-11-26",
    "duration": 63,
    "codec": "avc1.640029"
+  },
+  {
+   "type": "scores",
+   "id": "lc-prog-17",
+   "eyebrow": "Ligue Conférence",
+   "title": "Le programme",
+   "when": "6e journée · jeudi 17 décembre",
+   "bg": "#06281f",
+   "accent": "#3ee08f",
+   "accentInk": "#06281f",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Monaco",
+     "away": "Lincoln Red Imps",
+     "time": "21h00",
+     "hl": true
+    },
+    {
+     "home": "Panathinaïkos",
+     "away": "Brighton",
+     "time": "21h00"
+    },
+    {
+     "home": "Ajax",
+     "away": "Getafe",
+     "time": "21h00"
+    },
+    {
+     "home": "Atalanta",
+     "away": "Mjällby",
+     "time": "21h00"
+    },
+    {
+     "home": "La Gantoise",
+     "away": "Brann",
+     "time": "21h00"
+    },
+    {
+     "home": "Lugano",
+     "away": "Saint-Trond",
+     "time": "21h00"
+    },
+    {
+     "home": "Kauno Žalgiris",
+     "away": "Fribourg",
+     "time": "21h00"
+    },
+    {
+     "home": "Étoile rouge",
+     "away": "Trabzonspor",
+     "time": "21h00"
+    },
+    {
+     "home": "Craiova",
+     "away": "Copenhague",
+     "time": "21h00"
+    }
+   ],
+   "to": "2026-12-17"
   },
   {
    "type": "scores",
@@ -404,6 +482,16 @@
    "to": "2026-12-13"
   },
   {
+   "type": "video",
+   "id": "its-engages-foot",
+   "brand": "Intersport",
+   "src": "media/intersport-engages-foot-15s.mp4",
+   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
+   "from": "2026-11-26",
+   "duration": 18,
+   "codec": "avc1.4d0029"
+  },
+  {
    "type": "scores",
    "id": "l1-prog",
    "eyebrow": "Ligue 1",
@@ -463,14 +551,136 @@
    "to": "2026-12-13"
   },
   {
+   "type": "scores",
+   "id": "cdf-prog-1",
+   "eyebrow": "Coupe de France",
+   "title": "Les 32es de finale",
+   "when": "Vendredi 18 et samedi 19 décembre",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Nice",
+     "away": "Toulouse",
+     "time": "ven. 18h00"
+    },
+    {
+     "home": "Oberlauterbach",
+     "away": "Strasbourg",
+     "time": "ven."
+    },
+    {
+     "home": "Bayonne",
+     "away": "Angers",
+     "time": "ven."
+    },
+    {
+     "home": "Stade Bordelais",
+     "away": "Lorient",
+     "time": "ven."
+    },
+    {
+     "home": "Chambly",
+     "away": "Épinal",
+     "time": "sam.",
+     "hl": true
+    },
+    {
+     "home": "Lannion",
+     "away": "Le Mans",
+     "time": "sam."
+    },
+    {
+     "home": "Cosne",
+     "away": "Auxerre",
+     "time": "sam."
+    },
+    {
+     "home": "St-Paul-en-Jarez",
+     "away": "Troyes",
+     "time": "sam."
+    },
+    {
+     "home": "Châteaubriant",
+     "away": "Brest",
+     "time": "sam."
+    }
+   ],
+   "note": "Clubs de Ligue 1 et clubs lorrains",
+   "to": "2026-12-19"
+  },
+  {
    "type": "video",
-   "id": "its-engages-foot",
-   "brand": "Intersport",
-   "src": "media/intersport-engages-foot-15s.mp4",
-   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
+   "id": "puma-be-the-future",
+   "brand": "Puma",
+   "src": "media/puma-be-the-future.mp4",
+   "source": "Puma « Be the Future », film vertical recadré 16:9 sur fond flou, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
    "from": "2026-11-26",
-   "duration": 18,
-   "codec": "avc1.4d0029"
+   "duration": 69,
+   "codec": "avc1.640029"
+  },
+  {
+   "type": "scores",
+   "id": "cdf-prog-2",
+   "eyebrow": "Coupe de France",
+   "title": "Les 32es de finale",
+   "when": "Samedi 19 et dimanche 20 décembre",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Racing CF",
+     "away": "Le Havre",
+     "time": "sam."
+    },
+    {
+     "home": "Milizac",
+     "away": "Paris SG",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Castanet",
+     "away": "Marseille",
+     "time": "dim."
+    },
+    {
+     "home": "Lyon",
+     "away": "Nancy",
+     "time": "dim.",
+     "hl": true
+    },
+    {
+     "home": "Valenciennes",
+     "away": "Lille",
+     "time": "dim."
+    },
+    {
+     "home": "Sablé",
+     "away": "Rennes",
+     "time": "dim."
+    },
+    {
+     "home": "Paris FC",
+     "away": "Sochaux",
+     "time": "dim."
+    },
+    {
+     "home": "Riviera FC",
+     "away": "Monaco",
+     "time": "dim."
+    },
+    {
+     "home": "Reipertswiller",
+     "away": "Lens",
+     "time": "dim. 21h00"
+    }
+   ],
+   "note": "Clubs de Ligue 1 et clubs lorrains",
+   "to": "2026-12-20"
   },
   {
    "type": "scores",
@@ -525,123 +735,12 @@
     {
      "home": "Virton",
      "away": "RFC Liège",
-     "time": "ven. 11/12",
+     "time": "ven. 11/12 20h00",
      "hl": true,
      "comp": "Challenger Pro League"
     }
    ],
    "to": "2026-12-12"
-  },
-  {
-   "type": "fixture",
-   "id": "affiche-om",
-   "eyebrow": "Ligue Europa · jeudi",
-   "home": "Marseille",
-   "away": "Celta Vigo",
-   "homeColor": "#ffffff",
-   "awayColor": "#8ac3ee",
-   "date": "Jeudi 10 décembre · 18h45",
-   "place": "6e journée · Stade Vélodrome, Marseille",
-   "bg": "#1a1030",
-   "accent": "#ff8a1f",
-   "accentInk": "#1a1030",
-   "duration": 10,
-   "to": "2026-12-10"
-  },
-  {
-   "type": "video",
-   "id": "puma-be-the-future",
-   "brand": "Puma",
-   "src": "media/puma-be-the-future.mp4",
-   "source": "Puma « Be the Future », film vertical recadré 16:9 sur fond flou, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26",
-   "duration": 69,
-   "codec": "avc1.640029"
-  },
-  {
-   "type": "fixture",
-   "id": "affiche-lyon",
-   "eyebrow": "Ligue Europa · jeudi",
-   "home": "Lyon",
-   "away": "Union SG",
-   "homeColor": "#ffffff",
-   "awayColor": "#f5d10c",
-   "date": "Jeudi 10 décembre · 21h00",
-   "place": "6e journée · Décines-Charpieu",
-   "bg": "#1a1030",
-   "accent": "#ff8a1f",
-   "accentInk": "#1a1030",
-   "duration": 10,
-   "to": "2026-12-10"
-  },
-  {
-   "type": "scores",
-   "id": "ldc-res-mar",
-   "eyebrow": "Ligue des champions",
-   "title": "Les résultats",
-   "when": "6e journée · mardi 8 décembre",
-   "bg": "#0b1640",
-   "accent": "#4fc3ff",
-   "accentInk": "#071027",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Aston Villa",
-     "away": "Paris SG",
-     "hs": 1,
-     "as": 1,
-     "hl": true
-    },
-    {
-     "home": "FC Barcelone",
-     "away": "Manchester City",
-     "hs": 2,
-     "as": 1
-    },
-    {
-     "home": "Bayern Munich",
-     "away": "Slavia Prague",
-     "hs": 3,
-     "as": 5
-    },
-    {
-     "home": "Manchester United",
-     "away": "Leipzig",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "home": "Naples",
-     "away": "Club Bruges",
-     "hs": 2,
-     "as": 1
-    },
-    {
-     "home": "AS Rome",
-     "away": "Sporting CP",
-     "hs": 0,
-     "as": 0
-    },
-    {
-     "home": "AEK Athènes",
-     "away": "Galatasaray",
-     "hs": 3,
-     "as": 3
-    },
-    {
-     "home": "Villarreal",
-     "away": "Sabah",
-     "hs": 4,
-     "as": 2
-    },
-    {
-     "home": "Viking",
-     "away": "Feyenoord",
-     "hs": 3,
-     "as": 2
-    }
-   ],
-   "to": "2026-12-15"
   },
   {
    "type": "video",
