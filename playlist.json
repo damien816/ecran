@@ -1,5 +1,5 @@
 {
- "version": "2026-12-11 08:28",
+ "version": "2026-12-11 18:23",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -552,10 +552,10 @@
   },
   {
    "type": "scores",
-   "id": "cdf-prog-1",
+   "id": "cdf-prog-ven",
    "eyebrow": "Coupe de France",
    "title": "Les 32es de finale",
-   "when": "Vendredi 18 et samedi 19 décembre",
+   "when": "Vendredi 18 décembre",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
@@ -580,6 +580,37 @@
      "home": "Stade Bordelais",
      "away": "Lorient",
      "time": "ven."
+    }
+   ],
+   "note": "Clubs de Ligue 1 et clubs lorrains",
+   "to": "2026-12-18"
+  },
+  {
+   "type": "video",
+   "id": "puma-be-the-future",
+   "brand": "Puma",
+   "src": "media/puma-be-the-future.mp4",
+   "source": "Puma « Be the Future », film vertical recadré 16:9 sur fond flou, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26",
+   "duration": 69,
+   "codec": "avc1.640029"
+  },
+  {
+   "type": "scores",
+   "id": "cdf-prog-sam",
+   "eyebrow": "Coupe de France",
+   "title": "Les 32es de finale",
+   "when": "Samedi 19 décembre",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Thaon",
+     "away": "Quevilly-Rouen",
+     "time": "sam. 15h30",
+     "hl": true
     },
     {
      "home": "Chambly",
@@ -606,32 +637,7 @@
      "home": "Châteaubriant",
      "away": "Brest",
      "time": "sam."
-    }
-   ],
-   "note": "Clubs de Ligue 1 et clubs lorrains",
-   "to": "2026-12-19"
-  },
-  {
-   "type": "video",
-   "id": "puma-be-the-future",
-   "brand": "Puma",
-   "src": "media/puma-be-the-future.mp4",
-   "source": "Puma « Be the Future », film vertical recadré 16:9 sur fond flou, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26",
-   "duration": 69,
-   "codec": "avc1.640029"
-  },
-  {
-   "type": "scores",
-   "id": "cdf-prog-2",
-   "eyebrow": "Coupe de France",
-   "title": "Les 32es de finale",
-   "when": "Samedi 19 et dimanche 20 décembre",
-   "bg": "#101a2c",
-   "accent": "#ffd400",
-   "accentInk": "#101a2c",
-   "duration": 16,
-   "matches": [
+    },
     {
      "home": "Racing CF",
      "away": "Le Havre",
@@ -641,7 +647,22 @@
      "home": "Milizac",
      "away": "Paris SG",
      "time": "sam. 21h00"
-    },
+    }
+   ],
+   "note": "Clubs de Ligue 1 et clubs lorrains",
+   "to": "2026-12-19"
+  },
+  {
+   "type": "scores",
+   "id": "cdf-prog-dim",
+   "eyebrow": "Coupe de France",
+   "title": "Les 32es de finale",
+   "when": "Dimanche 20 décembre",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
     {
      "home": "Castanet",
      "away": "Marseille",
@@ -681,6 +702,16 @@
    ],
    "note": "Clubs de Ligue 1 et clubs lorrains",
    "to": "2026-12-20"
+  },
+  {
+   "type": "video",
+   "id": "its-1erprix-foot",
+   "brand": "Intersport",
+   "src": "media/intersport-1er-prix-foot-15s.mp4",
+   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
+   "from": "2026-11-26",
+   "duration": 18,
+   "codec": "avc1.4d0029"
   },
   {
    "type": "scores",
@@ -743,14 +774,30 @@
    "to": "2026-12-12"
   },
   {
+   "type": "fixture",
+   "id": "affiche-psg",
+   "eyebrow": "Ligue 1 · samedi",
+   "home": "Paris SG",
+   "away": "Paris FC",
+   "homeColor": "#e30613",
+   "awayColor": "#ffffff",
+   "date": "Samedi 12 décembre · 17h15",
+   "place": "14e journée · Parc des Princes, Paris",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 10,
+   "to": "2026-12-12"
+  },
+  {
    "type": "video",
-   "id": "its-1erprix-foot",
-   "brand": "Intersport",
-   "src": "media/intersport-1er-prix-foot-15s.mp4",
-   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
+   "id": "nike-rip-the-script",
+   "brand": "Nike",
+   "src": "media/nike-rip-the-script-trailer.mp4",
+   "source": "Nike « Rip the Script », bande-annonce 16:9, about.nike.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
    "from": "2026-11-26",
-   "duration": 18,
-   "codec": "avc1.4d0029"
+   "duration": 63,
+   "codec": "avc1.640029"
   }
  ],
  "hours": {
