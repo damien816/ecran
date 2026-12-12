@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12 08:21",
+ "version": "2026-12-12 18:21",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -14,19 +14,19 @@
  "items": [
   {
    "type": "fixture",
-   "id": "affiche-psg",
-   "eyebrow": "Ligue 1 · aujourd'hui",
-   "home": "Paris SG",
-   "away": "Paris FC",
-   "homeColor": "#e30613",
-   "awayColor": "#ffffff",
-   "date": "Samedi 12 décembre · 17h15",
-   "place": "14e journée · Parc des Princes, Paris",
+   "id": "affiche-losc",
+   "eyebrow": "Ligue 1 · dimanche",
+   "home": "Lorient",
+   "away": "Lille",
+   "homeColor": "#f37021",
+   "awayColor": "#e01e13",
+   "date": "Dimanche 13 décembre · 15h00",
+   "place": "14e journée · Stade du Moustoir, Lorient",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
    "duration": 10,
-   "to": "2026-12-12"
+   "to": "2026-12-13"
   },
   {
    "type": "fixture",
@@ -726,6 +726,14 @@
    "duration": 16,
    "matches": [
     {
+     "home": "Longwy",
+     "away": "Les Ayvelles",
+     "hs": 3,
+     "as": 0,
+     "hl": true,
+     "comp": "Régional 3 · dim. 6/12"
+    },
+    {
      "home": "Atert Bissen",
      "away": "Differdange",
      "hs": 2,
@@ -776,19 +784,19 @@
   },
   {
    "type": "fixture",
-   "id": "affiche-psg",
-   "eyebrow": "Ligue 1 · aujourd'hui",
-   "home": "Paris SG",
-   "away": "Paris FC",
-   "homeColor": "#e30613",
-   "awayColor": "#ffffff",
-   "date": "Samedi 12 décembre · 17h15",
-   "place": "14e journée · Parc des Princes, Paris",
+   "id": "affiche-losc",
+   "eyebrow": "Ligue 1 · dimanche",
+   "home": "Lorient",
+   "away": "Lille",
+   "homeColor": "#f37021",
+   "awayColor": "#e01e13",
+   "date": "Dimanche 13 décembre · 15h00",
+   "place": "14e journée · Stade du Moustoir, Lorient",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
    "duration": 10,
-   "to": "2026-12-12"
+   "to": "2026-12-13"
   },
   {
    "type": "video",

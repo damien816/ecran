@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-12 08:20",
-  "source": "Passage du 12/12 au matin (08h20). Ligue 1, 14e journée : Auxerre 1-1 Toulouse (ven. 11/12) lu sur sportsmole.co.uk et gidstats.com (match terminé, concordants) ; heures du week-end revérifiées sur ligue1.com (programmation TV de la J13 à la J18) : Paris SG – Paris FC sam. 17h15, Nice – Lens, Angers – Strasbourg, Brest – Troyes, Le Havre – Le Mans sam. 20h45, Lorient – Lille dim. 15h00, Rennes – Monaco dim. 17h15, Lyon – Marseille dim. 20h45. Affiches (2 au plus, ordre OM, PSG, Lyon…) : Paris SG – Paris FC (aujourd'hui) et Lyon – Marseille (demain) ; Nice – Lens retiré de l'affiche mais présent au programme. Région : Virton 0-3 RFC Liège (ven. 11/12) lu sur rtbf.be et sporx.com (concordants) ; prochain match Patro Eisden – Virton ven. 18/12 (rtbf.be, starting11.com, soccerstats.com), heure non publiée par une source officielle donc jour seul ; Metz – Reims sam. 12/12 20h00 (ligue1.com, programmation TV Ligue 2) ; repris : Clermont 0-3 Metz, Atert Bissen 2-3 Differdange (telefootball, forebet ; prochain match le 7/02/2027), Dudelange 1-0 Niederkorn (365scores, telefootball, besoccer ; prochain match le 7/02/2027). Coupe de France, 32es (18 au 20/12) : fff.fr article 17886 (programmation TV actualisée le 11/12) relu, inchangé : Nice – Toulouse ven. 18h00, Milizac – Paris SG sam. 21h00, Reipertswiller – Lens dim. 21h00 ; Thaon – Quevilly-Rouen sam. 15h30 (fff.fr article 17956) ; les autres au jour seul (multiplex sans liste). Repris sans changement : Ligue des champions 6e journée (uefa.com, maxifoot, cbssports, footballwebpages, blueprint.ng, mykhel, sportschau), Ligue Europa 6e journée (fr.uefa.com, parisfans.fr, news.footeo.com), Ligue Conférence 5e journée et programme de la 6e (uefa.com, apa.az, ESPN, Sky Sports, footballwebpages.co.uk), Ligue 1 13e journée (scores croisés sur au moins 2 sources). Prochaine journée de LDC et de Ligue Europa le 21/01/2027 (hors fenêtre). Omis : Longwy (Longwy 3-0 Les Ayvelles le 6/12 en Régional 3 vu sur sportcorico seulement, aucune seconde source trouvée ; prochain match le 21/02/2027) ; Rodange (aucun match récent ni prévu trouvé). Pas de match international (pas de trêve).",
+  "updated": "2026-12-12 18:21",
+  "source": "Passage du 12/12 au soir (18h21). Ligue 1, 14e journée : aucun nouveau match terminé depuis le passage du matin (Paris SG – Paris FC en cours, coup d'envoi 17h15 confirmé par sportytrader.com ; pas de score en direct fiable, donc rien d'affiché) ; heures du week-end reprises de ligue1.com (programmation TV J13 à J18, relue ce matin). Affiches (2 au plus, ordre OM, PSG, Lyon, Lille…) : Paris SG – Paris FC retiré car déjà commencé ; Lorient – Lille dim. 15h00 et Lyon – Marseille dim. 20h45 (ligue1.com). Région : Longwy 3-0 Les Ayvelles (Régional 3, dim. 6/12) lu sur sportcorico.com et confirmé par le classement Régional 3 poule A de scorenco.com (Longwy 6e, 11 matchs, 4 V 3 N 4 D, 24 buts pour, 21 contre, forme V N D V N : bilan identique à la somme des 11 résultats de sportcorico, 3-0 compris) ; prochain match de Longwy le 21/02/2027 (hors fenêtre). Metz – Reims sam. 12/12 20h00, Ligue 2 15e journée (ligue1.com ; date confirmée par foresportia, ontourfootball). Repris sans changement du passage du matin : Virton 0-3 RFC Liège et Patro Eisden – Virton ven. 18/12 (jour seul) ; Clermont 0-3 Metz ; Atert Bissen 2-3 Differdange et Dudelange 1-0 Niederkorn (prochains matchs le 7/02/2027) ; Coupe de France, 32es (fff.fr, programmation TV actualisée le 11/12 ; Thaon – Quevilly-Rouen fff.fr) ; Ligue des champions et Ligue Europa 6e journée, Ligue Conférence 5e journée et programme de la 6e (uefa.com et sources croisées) ; Ligue 1 13e journée. Prochaine journée de LDC et de Ligue Europa le 21/01/2027 (hors fenêtre). Omis : Rodange (fotmob : aucun match de la saison 2026-27 publié, dernier match le 23/05/2026). Pas de match international (pas de trêve).",
   "items": [
     {
       "type": "fixture",
-      "id": "affiche-psg",
-      "eyebrow": "Ligue 1 · aujourd'hui",
-      "home": "Paris SG",
-      "away": "Paris FC",
-      "homeColor": "#e30613",
-      "awayColor": "#ffffff",
-      "date": "Samedi 12 décembre · 17h15",
-      "place": "14e journée · Parc des Princes, Paris",
+      "id": "affiche-losc",
+      "eyebrow": "Ligue 1 · dimanche",
+      "home": "Lorient",
+      "away": "Lille",
+      "homeColor": "#f37021",
+      "awayColor": "#e01e13",
+      "date": "Dimanche 13 décembre · 15h00",
+      "place": "14e journée · Stade du Moustoir, Lorient",
       "bg": "#101a2c",
       "accent": "#ffd400",
       "accentInk": "#101a2c",
       "duration": 10,
-      "to": "2026-12-12"
+      "to": "2026-12-13"
     },
     {
       "type": "fixture",
@@ -270,6 +270,7 @@
       "accentInk": "#0b1a3d",
       "duration": 16,
       "matches": [
+        {"home": "Longwy", "away": "Les Ayvelles", "hs": 3, "as": 0, "hl": true, "comp": "Régional 3 · dim. 6/12"},
         {"home": "Atert Bissen", "away": "Differdange", "hs": 2, "as": 3, "hl": true, "comp": "BGL Ligue · mer. 9/12"},
         {"home": "Dudelange", "away": "Niederkorn", "hs": 1, "as": 0, "hl": true, "comp": "BGL Ligue · dim. 6/12"},
         {"home": "Clermont", "away": "Metz", "hs": 0, "as": 3, "hl": true, "comp": "Ligue 2 · ven. 4/12"},
