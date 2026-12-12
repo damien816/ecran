@@ -1,5 +1,5 @@
 {
- "version": "2026-12-11 18:23",
+ "version": "2026-12-12 08:21",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -15,7 +15,7 @@
   {
    "type": "fixture",
    "id": "affiche-psg",
-   "eyebrow": "Ligue 1 · samedi",
+   "eyebrow": "Ligue 1 · aujourd'hui",
    "home": "Paris SG",
    "away": "Paris FC",
    "homeColor": "#e30613",
@@ -30,19 +30,19 @@
   },
   {
    "type": "fixture",
-   "id": "affiche-lens",
-   "eyebrow": "Ligue 1 · samedi",
-   "home": "Nice",
-   "away": "Lens",
-   "homeColor": "#e30613",
-   "awayColor": "#ffd400",
-   "date": "Samedi 12 décembre · 20h45",
-   "place": "14e journée · Nice",
+   "id": "affiche-om",
+   "eyebrow": "Ligue 1 · dimanche",
+   "home": "Lyon",
+   "away": "Marseille",
+   "homeColor": "#ffffff",
+   "awayColor": "#2faee0",
+   "date": "Dimanche 13 décembre · 20h45",
+   "place": "14e journée · Décines-Charpieu",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
    "duration": 10,
-   "to": "2026-12-12"
+   "to": "2026-12-13"
   },
   {
    "type": "video",
@@ -505,7 +505,8 @@
     {
      "home": "Auxerre",
      "away": "Toulouse",
-     "time": "ven. 20h45"
+     "hs": 1,
+     "as": 1
     },
     {
      "home": "Paris SG",
@@ -756,17 +757,17 @@
      "comp": "Ligue 2"
     },
     {
-     "home": "Gantoise B",
-     "away": "Virton",
-     "hs": 2,
-     "as": 3,
-     "hl": true,
-     "comp": "Challenger Pro League · ven. 4/12"
-    },
-    {
      "home": "Virton",
      "away": "RFC Liège",
-     "time": "ven. 11/12 20h00",
+     "hs": 0,
+     "as": 3,
+     "hl": true,
+     "comp": "Challenger Pro League · ven. 11/12"
+    },
+    {
+     "home": "Patro Eisden",
+     "away": "Virton",
+     "time": "ven. 18/12",
      "hl": true,
      "comp": "Challenger Pro League"
     }
@@ -776,7 +777,7 @@
   {
    "type": "fixture",
    "id": "affiche-psg",
-   "eyebrow": "Ligue 1 · samedi",
+   "eyebrow": "Ligue 1 · aujourd'hui",
    "home": "Paris SG",
    "away": "Paris FC",
    "homeColor": "#e30613",
