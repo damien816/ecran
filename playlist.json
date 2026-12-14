@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12 18:21",
+ "version": "2026-12-14 08:31",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -12,48 +12,6 @@
  },
  "debug": false,
  "items": [
-  {
-   "type": "fixture",
-   "id": "affiche-losc",
-   "eyebrow": "Ligue 1 · dimanche",
-   "home": "Lorient",
-   "away": "Lille",
-   "homeColor": "#f37021",
-   "awayColor": "#e01e13",
-   "date": "Dimanche 13 décembre · 15h00",
-   "place": "14e journée · Stade du Moustoir, Lorient",
-   "bg": "#101a2c",
-   "accent": "#ffd400",
-   "accentInk": "#101a2c",
-   "duration": 10,
-   "to": "2026-12-13"
-  },
-  {
-   "type": "fixture",
-   "id": "affiche-om",
-   "eyebrow": "Ligue 1 · dimanche",
-   "home": "Lyon",
-   "away": "Marseille",
-   "homeColor": "#ffffff",
-   "awayColor": "#2faee0",
-   "date": "Dimanche 13 décembre · 20h45",
-   "place": "14e journée · Décines-Charpieu",
-   "bg": "#101a2c",
-   "accent": "#ffd400",
-   "accentInk": "#101a2c",
-   "duration": 10,
-   "to": "2026-12-13"
-  },
-  {
-   "type": "video",
-   "id": "nike-rip-the-script",
-   "brand": "Nike",
-   "src": "media/nike-rip-the-script-trailer.mp4",
-   "source": "Nike « Rip the Script », bande-annonce 16:9, about.nike.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26",
-   "duration": 63,
-   "codec": "avc1.640029"
-  },
   {
    "type": "scores",
    "id": "ldc-res-mar",
@@ -195,12 +153,12 @@
   },
   {
    "type": "video",
-   "id": "adidas-predator-f50",
-   "brand": "adidas",
-   "src": "media/adidas-predator-vs-f50-30s.mp4",
-   "source": "adidas « Predator vs F50 / Choose a Side », 30 s 16:9 sans sous-titres, news.adidas.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "id": "nike-rip-the-script",
+   "brand": "Nike",
+   "src": "media/nike-rip-the-script-trailer.mp4",
+   "source": "Nike « Rip the Script », bande-annonce 16:9, about.nike.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
    "from": "2026-11-26",
-   "duration": 33,
+   "duration": 63,
    "codec": "avc1.640029"
   },
   {
@@ -345,12 +303,12 @@
   },
   {
    "type": "video",
-   "id": "puma-portugal",
-   "brand": "Puma",
-   "src": "media/puma-portugal-por-amor-60s.mp4",
-   "source": "Puma « Por Amor à Camisola » (Portugal), 60 s 16:9, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "id": "adidas-predator-f50",
+   "brand": "adidas",
+   "src": "media/adidas-predator-vs-f50-30s.mp4",
+   "source": "adidas « Predator vs F50 / Choose a Side », 30 s 16:9 sans sous-titres, news.adidas.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
    "from": "2026-11-26",
-   "duration": 63,
+   "duration": 33,
    "codec": "avc1.640029"
   },
   {
@@ -418,84 +376,6 @@
    "id": "l1-res",
    "eyebrow": "Ligue 1",
    "title": "Les derniers résultats",
-   "when": "13e journée · 4 au 6 décembre",
-   "bg": "#101a2c",
-   "accent": "#ffd400",
-   "accentInk": "#101a2c",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Toulouse",
-     "away": "Paris SG",
-     "hs": 0,
-     "as": 2
-    },
-    {
-     "home": "Lille",
-     "away": "Auxerre",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "home": "Lens",
-     "away": "Le Havre",
-     "hs": 0,
-     "as": 1
-    },
-    {
-     "home": "Monaco",
-     "away": "Angers",
-     "hs": 2,
-     "as": 1
-    },
-    {
-     "home": "Strasbourg",
-     "away": "Lorient",
-     "hs": 0,
-     "as": 2
-    },
-    {
-     "home": "Paris FC",
-     "away": "Le Mans",
-     "hs": 0,
-     "as": 0
-    },
-    {
-     "home": "Troyes",
-     "away": "Lyon",
-     "hs": 1,
-     "as": 2
-    },
-    {
-     "home": "Rennes",
-     "away": "Brest",
-     "hs": 4,
-     "as": 3
-    },
-    {
-     "home": "Marseille",
-     "away": "Nice",
-     "hs": 1,
-     "as": 0
-    }
-   ],
-   "to": "2026-12-13"
-  },
-  {
-   "type": "video",
-   "id": "its-engages-foot",
-   "brand": "Intersport",
-   "src": "media/intersport-engages-foot-15s.mp4",
-   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
-   "from": "2026-11-26",
-   "duration": 18,
-   "codec": "avc1.4d0029"
-  },
-  {
-   "type": "scores",
-   "id": "l1-prog",
-   "eyebrow": "Ligue 1",
-   "title": "Le programme",
    "when": "14e journée · 11 au 13 décembre",
    "bg": "#101a2c",
    "accent": "#ffd400",
@@ -511,45 +391,123 @@
     {
      "home": "Paris SG",
      "away": "Paris FC",
-     "time": "sam. 17h15"
+     "hs": 2,
+     "as": 0
     },
     {
      "home": "Nice",
      "away": "Lens",
-     "time": "sam. 20h45"
+     "hs": 1,
+     "as": 2
     },
     {
      "home": "Angers",
      "away": "Strasbourg",
-     "time": "sam. 20h45"
+     "hs": 1,
+     "as": 0
     },
     {
      "home": "Brest",
      "away": "Troyes",
-     "time": "sam. 20h45"
+     "hs": 0,
+     "as": 1
     },
     {
      "home": "Le Havre",
      "away": "Le Mans",
-     "time": "sam. 20h45"
+     "hs": 2,
+     "as": 0
     },
     {
      "home": "Lorient",
      "away": "Lille",
-     "time": "dim. 15h00"
+     "hs": 2,
+     "as": 0
     },
     {
      "home": "Rennes",
      "away": "Monaco",
-     "time": "dim. 17h15"
+     "hs": 4,
+     "as": 2
     },
     {
      "home": "Lyon",
      "away": "Marseille",
+     "hs": 1,
+     "as": 2
+    }
+   ],
+   "to": "2027-01-03"
+  },
+  {
+   "type": "video",
+   "id": "puma-portugal",
+   "brand": "Puma",
+   "src": "media/puma-portugal-por-amor-60s.mp4",
+   "source": "Puma « Por Amor à Camisola » (Portugal), 60 s 16:9, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26",
+   "duration": 63,
+   "codec": "avc1.640029"
+  },
+  {
+   "type": "scores",
+   "id": "l1-prog",
+   "eyebrow": "Ligue 1",
+   "title": "Le programme",
+   "when": "15e journée · 2 et 3 janvier",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Brest",
+     "away": "Marseille",
+     "time": "sam. 17h00"
+    },
+    {
+     "home": "Monaco",
+     "away": "Nice",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Troyes",
+     "away": "Rennes",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Toulouse",
+     "away": "Angers",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Lorient",
+     "away": "Auxerre",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Paris FC",
+     "away": "Le Havre",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Le Mans",
+     "away": "Lyon",
+     "time": "dim. 15h00"
+    },
+    {
+     "home": "Lille",
+     "away": "Strasbourg",
+     "time": "dim. 17h15"
+    },
+    {
+     "home": "Lens",
+     "away": "Paris SG",
      "time": "dim. 20h45"
     }
    ],
-   "to": "2026-12-13"
+   "note": "Reprise après la trêve hivernale",
+   "to": "2027-01-03"
   },
   {
    "type": "scores",
@@ -588,13 +546,13 @@
   },
   {
    "type": "video",
-   "id": "puma-be-the-future",
-   "brand": "Puma",
-   "src": "media/puma-be-the-future.mp4",
-   "source": "Puma « Be the Future », film vertical recadré 16:9 sur fond flou, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "id": "its-engages-foot",
+   "brand": "Intersport",
+   "src": "media/intersport-engages-foot-15s.mp4",
+   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
    "from": "2026-11-26",
-   "duration": 69,
-   "codec": "avc1.640029"
+   "duration": 18,
+   "codec": "avc1.4d0029"
   },
   {
    "type": "scores",
@@ -706,13 +664,13 @@
   },
   {
    "type": "video",
-   "id": "its-1erprix-foot",
-   "brand": "Intersport",
-   "src": "media/intersport-1er-prix-foot-15s.mp4",
-   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
+   "id": "puma-be-the-future",
+   "brand": "Puma",
+   "src": "media/puma-be-the-future.mp4",
+   "source": "Puma « Be the Future », film vertical recadré 16:9 sur fond flou, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
    "from": "2026-11-26",
-   "duration": 18,
-   "codec": "avc1.4d0029"
+   "duration": 69,
+   "codec": "avc1.640029"
   },
   {
    "type": "scores",
@@ -734,12 +692,12 @@
      "comp": "Régional 3 · dim. 6/12"
     },
     {
-     "home": "Atert Bissen",
+     "home": "Belval",
      "away": "Differdange",
      "hs": 2,
-     "as": 3,
+     "as": 7,
      "hl": true,
-     "comp": "BGL Ligue · mer. 9/12"
+     "comp": "Coupe de Luxembourg, 8es · dim. 13/12"
     },
     {
      "home": "Dudelange",
@@ -750,19 +708,20 @@
      "comp": "BGL Ligue · dim. 6/12"
     },
     {
-     "home": "Clermont",
-     "away": "Metz",
+     "home": "Echternach",
+     "away": "Rodange",
      "hs": 0,
-     "as": 3,
+     "as": 4,
      "hl": true,
-     "comp": "Ligue 2 · ven. 4/12"
+     "comp": "Coupe de Luxembourg, 8es · dim. 13/12"
     },
     {
      "home": "Metz",
      "away": "Reims",
-     "time": "sam. 12/12 20h00",
+     "hs": 1,
+     "as": 2,
      "hl": true,
-     "comp": "Ligue 2"
+     "comp": "Ligue 2 · sam. 12/12"
     },
     {
      "home": "Virton",
@@ -780,33 +739,86 @@
      "comp": "Challenger Pro League"
     }
    ],
-   "to": "2026-12-12"
+   "to": "2026-12-16"
   },
   {
-   "type": "fixture",
-   "id": "affiche-losc",
-   "eyebrow": "Ligue 1 · dimanche",
-   "home": "Lorient",
-   "away": "Lille",
-   "homeColor": "#f37021",
-   "awayColor": "#e01e13",
-   "date": "Dimanche 13 décembre · 15h00",
-   "place": "14e journée · Stade du Moustoir, Lorient",
-   "bg": "#101a2c",
-   "accent": "#ffd400",
-   "accentInk": "#101a2c",
-   "duration": 10,
-   "to": "2026-12-13"
+   "type": "scores",
+   "id": "ldc-res-mar",
+   "eyebrow": "Ligue des champions",
+   "title": "Les résultats",
+   "when": "6e journée · mardi 8 décembre",
+   "bg": "#0b1640",
+   "accent": "#4fc3ff",
+   "accentInk": "#071027",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Aston Villa",
+     "away": "Paris SG",
+     "hs": 1,
+     "as": 1,
+     "hl": true
+    },
+    {
+     "home": "FC Barcelone",
+     "away": "Manchester City",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "home": "Bayern Munich",
+     "away": "Slavia Prague",
+     "hs": 3,
+     "as": 5
+    },
+    {
+     "home": "Manchester United",
+     "away": "Leipzig",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "home": "Naples",
+     "away": "Club Bruges",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "home": "AS Rome",
+     "away": "Sporting CP",
+     "hs": 0,
+     "as": 0
+    },
+    {
+     "home": "AEK Athènes",
+     "away": "Galatasaray",
+     "hs": 3,
+     "as": 3
+    },
+    {
+     "home": "Villarreal",
+     "away": "Sabah",
+     "hs": 4,
+     "as": 2
+    },
+    {
+     "home": "Viking",
+     "away": "Feyenoord",
+     "hs": 3,
+     "as": 2
+    }
+   ],
+   "to": "2026-12-15"
   },
   {
    "type": "video",
-   "id": "nike-rip-the-script",
-   "brand": "Nike",
-   "src": "media/nike-rip-the-script-trailer.mp4",
-   "source": "Nike « Rip the Script », bande-annonce 16:9, about.nike.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "id": "its-1erprix-foot",
+   "brand": "Intersport",
+   "src": "media/intersport-1er-prix-foot-15s.mp4",
+   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
    "from": "2026-11-26",
-   "duration": 63,
-   "codec": "avc1.640029"
+   "duration": 18,
+   "codec": "avc1.4d0029"
   }
  ],
  "hours": {
