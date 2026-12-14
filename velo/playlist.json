@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12 18:21",
+ "version": "2026-12-14 08:29",
  "player": "1.6",
  "updateEveryMinutes": 3,
  "defaultDuration": 14,
@@ -33,7 +33,21 @@
      "detail": "4 parcours VTT fléchés : 14, 21, 34 et 42 km · Départs de 7 h 30 à 10 h 30, centre sportif",
      "value": "5 à 10 €",
      "to": "2026-12-19",
-     "source": "https://www.bikers.be/evenement/2-a-travers-la-foret-danlier/ – vu le 05/12/2026"
+     "source": "https://www.bikers.be/evenement/2-a-travers-la-foret-danlier/ – vu le 05/12/2026, date confirmée le 14/12/2026"
+    },
+    {
+     "tag": "DIM.\n10 JANV.",
+     "label": "L'Hivernale · Bellefontaine (B)",
+     "detail": "Rando VTT, parcours fléchés de 17, 27, 35 et 45 km · Départs dès 8 h, complexe sportif",
+     "to": "2027-01-10",
+     "source": "https://www.bikers.be/evenement/lhivernale-2/ (organisateur CC Bellefontaine) – vu le 14/12/2026"
+    },
+    {
+     "tag": "DIM.\n17 JANV.",
+     "label": "Rando Meilleurs Vœux · Rulles (B)",
+     "detail": "Rando VTT et gravel · Départ à 8 h 30, salle du RBC, rue Maurice Grévisse",
+     "to": "2027-01-17",
+     "source": "https://www.bikers.be/agenda/ (fiche https://www.bikers.be/evenement/rando-meilleurs-voeux-2/ non lisible ce jour) – vu le 14/12/2026"
     }
    ],
    "note": "Infos et inscriptions auprès des organisateurs. Éclairage, gants et vêtements chauds : tout est au rayon cycle.",
@@ -79,14 +93,14 @@
   },
   {
    "type": "message",
-   "id": "rando-hemonight",
-   "eyebrow": "Rando VTT de nuit · samedi 12 décembre",
-   "title": "HemoNIGHT\nà Strassen (L)",
-   "text": "VTT 26 km (500 m de dénivelé), gravel 30 km, marche 7 km. Inscription sur place de 16 h 30 à 18 h 30 au Centre Barblé : 10 €.",
-   "footer": "Éclairage avant et arrière : rayon cycle",
-   "to": "2026-12-12",
-   "source": "https://www.hemoride.lu – vu le 05/12/2026",
-   "bg": "#0e1a33",
+   "id": "rando-anlier",
+   "eyebrow": "Rando VTT · samedi 19 décembre",
+   "title": "À travers la forêt\nd'Anlier · Léglise (B)",
+   "text": "4 parcours fléchés : 14, 21, 34 et 42 km. Départs de 7 h 30 à 10 h 30 au centre sportif, rue Haut des Bruyères. De 5 à 10 €.",
+   "footer": "Pneus, garde-boue, lunettes : rayon cycle",
+   "to": "2026-12-19",
+   "source": "https://www.bikers.be/evenement/2-a-travers-la-foret-danlier/ – vu le 05/12/2026",
+   "bg": "#123d2b",
    "accent": "#c8f04b",
    "accentInk": "#0f2a1d",
    "duration": 14
@@ -145,14 +159,39 @@
    "codec": "avc1.640029"
   },
   {
-   "type": "message",
-   "id": "rando-anlier",
-   "eyebrow": "Rando VTT · samedi 19 décembre",
-   "title": "À travers la forêt\nd'Anlier · Léglise (B)",
-   "text": "4 parcours fléchés : 14, 21, 34 et 42 km. Départs de 7 h 30 à 10 h 30 au centre sportif, rue Haut des Bruyères. De 5 à 10 €.",
-   "footer": "Pneus, garde-boue, lunettes : rayon cycle",
-   "to": "2026-12-19",
-   "source": "https://www.bikers.be/evenement/2-a-travers-la-foret-danlier/ – vu le 05/12/2026",
+   "type": "list",
+   "id": "rando-saison",
+   "eyebrow": "Randos VTT · à noter pour 2027",
+   "title": "Plus tard dans la saison",
+   "when": "Dates à confirmer\npar les organisateurs",
+   "rows": [
+    {
+     "tag": "FIN\nJANV.",
+     "label": "La Rando · Lexy (54)",
+     "detail": "À deux pas du magasin · édition 2026 le 30 janvier",
+     "to": "2027-02-07",
+     "source": "https://www.sport-nature.net/calendrier/rando-vtt-la-rando/ (date 2027 estimée par le site au 29/01/2027, non annoncée par l'organisateur – vu le 14/12/2026)"
+    },
+    {
+     "tag": "MARS",
+     "label": "La Lionel · Roussy-le-Village (57)",
+     "to": "2027-03-31",
+     "source": "https://www.sport-nature.net/calendrier/rando-vtt-la-lionel/ (date 2027 estimée : 21/03)"
+    },
+    {
+     "tag": "AVRIL",
+     "label": "Nocturne du Saint-Quentin · Montigny-lès-Metz",
+     "to": "2027-04-30",
+     "source": "https://www.sport-nature.net/calendrier/rando-vtt-la-montignienne-a-velo-la-nocturne-du-saint-quentin/ (date 2027 estimée : 09/04)"
+    },
+    {
+     "tag": "AVRIL",
+     "label": "La Tristan · Koenigsmacker (57)",
+     "to": "2027-04-30",
+     "source": "https://www.sport-nature.net/calendrier/rando-vtt-la-tristan/ (date 2027 estimée : 18/04)"
+    }
+   ],
+   "note": "Les dates exactes s'afficheront ici dès leur annonce.",
    "bg": "#123d2b",
    "accent": "#c8f04b",
    "accentInk": "#0f2a1d",
@@ -171,7 +210,7 @@
    "conditions": "Offre valable jusqu'au 24/12/2026 inclus, dans la limite des stocks disponibles. Prix barré : prix de vente pratiqué avant le 02/11/2026.",
    "from": "2026-12-05",
    "to": "2026-12-24",
-   "source": "Offre nationale Intersport du 02/11 au 24/12/2026 (cleanrider.com, 05/11/2026) ; vendu 1 399,99 € au magasin le 02/11/2026 (journal des ventes Ginkoia) ; en stock au 04/12/2026. Validée par Damien le 05/12/2026.",
+   "source": "Offre nationale Intersport du 02/11 au 24/12/2026 (cleanrider.com, 05/11/2026) ; mail « HEBDO CHANGEMENTS DE PRIX SEMAINE N° 50 » de hebdochangementprix@intersport.fr du 09/12/2026, onglet « Opé Noel 2 » : 1 599,99 € → 1 399,99 €. Validée par Damien le 05/12/2026.",
    "bg": "#111418",
    "accent": "#ffd400",
    "accentInk": "#111418",
@@ -229,45 +268,6 @@
    "codec": "avc1.640029"
   },
   {
-   "type": "list",
-   "id": "rando-saison",
-   "eyebrow": "Randos VTT · à noter pour 2027",
-   "title": "Plus tard dans la saison",
-   "when": "Dates à confirmer\npar les organisateurs",
-   "rows": [
-    {
-     "tag": "FIN\nJANV.",
-     "label": "La Rando · Lexy (54)",
-     "detail": "À deux pas du magasin · édition 2026 le 30 janvier",
-     "to": "2027-02-07",
-     "source": "https://www.sport-nature.net/calendrier/rando-vtt-la-rando/ (date 2027 estimée)"
-    },
-    {
-     "tag": "MARS",
-     "label": "La Lionel · Roussy-le-Village (57)",
-     "to": "2027-03-31",
-     "source": "https://www.sport-nature.net/calendrier/rando-vtt-la-lionel/ (date 2027 estimée : 21/03)"
-    },
-    {
-     "tag": "AVRIL",
-     "label": "Nocturne du Saint-Quentin · Montigny-lès-Metz",
-     "to": "2027-04-30",
-     "source": "https://www.sport-nature.net/calendrier/rando-vtt-la-montignienne-a-velo-la-nocturne-du-saint-quentin/ (date 2027 estimée : 09/04)"
-    },
-    {
-     "tag": "AVRIL",
-     "label": "La Tristan · Koenigsmacker (57)",
-     "to": "2027-04-30",
-     "source": "https://www.sport-nature.net/calendrier/rando-vtt-la-tristan/ (date 2027 estimée : 18/04)"
-    }
-   ],
-   "note": "Les dates exactes s'afficheront ici dès leur annonce.",
-   "bg": "#123d2b",
-   "accent": "#c8f04b",
-   "accentInk": "#0f2a1d",
-   "duration": 14
-  },
-  {
    "type": "promo",
    "id": "promo-crossover-gt",
    "eyebrow": "Nakamura · VTC électrique",
@@ -280,7 +280,7 @@
    "conditions": "Offre valable jusqu'au 24/12/2026 inclus, dans la limite des stocks disponibles. Prix barré : prix de vente pratiqué avant le 02/11/2026.",
    "from": "2026-12-05",
    "to": "2026-12-24",
-   "source": "Offre nationale Intersport du 02/11 au 24/12/2026 (cleanrider.com, 05/11/2026 ; confirmée par l'onglet « Opé Noel 2 » de l'hebdo changements de prix S49 du 02/12/2026 : 2 099,99 € → 1 799,99 €) ; en stock au 04/12/2026 ; prix en caisse du magasin NON VÉRIFIÉ (aucune vente en novembre). Validée par Damien le 05/12/2026.",
+   "source": "Offre nationale Intersport du 02/11 au 24/12/2026 (cleanrider.com, 05/11/2026) ; mail « HEBDO CHANGEMENTS DE PRIX SEMAINE N° 49 » de hebdochangementprix@intersport.fr du 02/12/2026 et mail « HEBDO CHANGEMENTS DE PRIX SEMAINE N° 50 » de hebdochangementprix@intersport.fr du 09/12/2026, onglet « Opé Noel 2 » : 2 099,99 € → 1 799,99 €. Validée par Damien le 05/12/2026.",
    "bg": "#111418",
    "accent": "#ffd400",
    "accentInk": "#111418",
