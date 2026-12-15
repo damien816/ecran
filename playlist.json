@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15 08:20",
+ "version": "2026-12-15 18:19",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -734,7 +734,7 @@
     {
      "home": "Patro Eisden",
      "away": "Virton",
-     "time": "ven. 18/12",
+     "time": "ven. 18/12 20h00",
      "hl": true,
      "comp": "Challenger Pro League"
     }
