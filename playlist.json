@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15 18:19",
+ "version": "2026-12-16 08:26",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -13,73 +13,20 @@
  "debug": false,
  "items": [
   {
-   "type": "scores",
-   "id": "ldc-res-mar",
-   "eyebrow": "Ligue des champions",
-   "title": "Les résultats",
-   "when": "6e journée · mardi 8 décembre",
-   "bg": "#0b1640",
-   "accent": "#4fc3ff",
-   "accentInk": "#071027",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Aston Villa",
-     "away": "Paris SG",
-     "hs": 1,
-     "as": 1,
-     "hl": true
-    },
-    {
-     "home": "FC Barcelone",
-     "away": "Manchester City",
-     "hs": 2,
-     "as": 1
-    },
-    {
-     "home": "Bayern Munich",
-     "away": "Slavia Prague",
-     "hs": 3,
-     "as": 5
-    },
-    {
-     "home": "Manchester United",
-     "away": "Leipzig",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "home": "Naples",
-     "away": "Club Bruges",
-     "hs": 2,
-     "as": 1
-    },
-    {
-     "home": "AS Rome",
-     "away": "Sporting CP",
-     "hs": 0,
-     "as": 0
-    },
-    {
-     "home": "AEK Athènes",
-     "away": "Galatasaray",
-     "hs": 3,
-     "as": 3
-    },
-    {
-     "home": "Villarreal",
-     "away": "Sabah",
-     "hs": 4,
-     "as": 2
-    },
-    {
-     "home": "Viking",
-     "away": "Feyenoord",
-     "hs": 3,
-     "as": 2
-    }
-   ],
-   "to": "2026-12-15"
+   "type": "fixture",
+   "id": "affiche-monaco",
+   "eyebrow": "Ligue Conférence · jeudi",
+   "home": "Monaco",
+   "away": "Lincoln Red Imps",
+   "homeColor": "#e30613",
+   "awayColor": "#ffffff",
+   "date": "Jeudi 17 décembre · 21h00",
+   "place": "6e journée · Stade Louis-II, Monaco",
+   "bg": "#06281f",
+   "accent": "#3ee08f",
+   "accentInk": "#06281f",
+   "duration": 10,
+   "to": "2026-12-17"
   },
   {
    "type": "scores",
@@ -625,7 +572,7 @@
     {
      "home": "Castanet",
      "away": "Marseille",
-     "time": "dim."
+     "time": "dim. 14h45"
     },
     {
      "home": "Lyon",
@@ -742,73 +689,20 @@
    "to": "2026-12-16"
   },
   {
-   "type": "scores",
-   "id": "ldc-res-mar",
-   "eyebrow": "Ligue des champions",
-   "title": "Les résultats",
-   "when": "6e journée · mardi 8 décembre",
-   "bg": "#0b1640",
-   "accent": "#4fc3ff",
-   "accentInk": "#071027",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Aston Villa",
-     "away": "Paris SG",
-     "hs": 1,
-     "as": 1,
-     "hl": true
-    },
-    {
-     "home": "FC Barcelone",
-     "away": "Manchester City",
-     "hs": 2,
-     "as": 1
-    },
-    {
-     "home": "Bayern Munich",
-     "away": "Slavia Prague",
-     "hs": 3,
-     "as": 5
-    },
-    {
-     "home": "Manchester United",
-     "away": "Leipzig",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "home": "Naples",
-     "away": "Club Bruges",
-     "hs": 2,
-     "as": 1
-    },
-    {
-     "home": "AS Rome",
-     "away": "Sporting CP",
-     "hs": 0,
-     "as": 0
-    },
-    {
-     "home": "AEK Athènes",
-     "away": "Galatasaray",
-     "hs": 3,
-     "as": 3
-    },
-    {
-     "home": "Villarreal",
-     "away": "Sabah",
-     "hs": 4,
-     "as": 2
-    },
-    {
-     "home": "Viking",
-     "away": "Feyenoord",
-     "hs": 3,
-     "as": 2
-    }
-   ],
-   "to": "2026-12-15"
+   "type": "fixture",
+   "id": "affiche-monaco",
+   "eyebrow": "Ligue Conférence · jeudi",
+   "home": "Monaco",
+   "away": "Lincoln Red Imps",
+   "homeColor": "#e30613",
+   "awayColor": "#ffffff",
+   "date": "Jeudi 17 décembre · 21h00",
+   "place": "6e journée · Stade Louis-II, Monaco",
+   "bg": "#06281f",
+   "accent": "#3ee08f",
+   "accentInk": "#06281f",
+   "duration": 10,
+   "to": "2026-12-17"
   },
   {
    "type": "video",
