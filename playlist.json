@@ -1,5 +1,5 @@
 {
- "version": "2026-12-16 08:26",
+ "version": "2026-12-16 18:25",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -577,23 +577,23 @@
     {
      "home": "Lyon",
      "away": "Nancy",
-     "time": "dim.",
+     "time": "dim. 14h45",
      "hl": true
     },
     {
      "home": "Valenciennes",
      "away": "Lille",
-     "time": "dim."
+     "time": "dim. 14h45"
     },
     {
      "home": "Sablé",
      "away": "Rennes",
-     "time": "dim."
+     "time": "dim. 14h45"
     },
     {
      "home": "Paris FC",
      "away": "Sochaux",
-     "time": "dim."
+     "time": "dim. 14h45"
     },
     {
      "home": "Riviera FC",
