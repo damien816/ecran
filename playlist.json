@@ -1,5 +1,5 @@
 {
- "version": "2026-12-16 18:25",
+ "version": "2026-12-17 08:22",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -27,86 +27,6 @@
    "accentInk": "#06281f",
    "duration": 10,
    "to": "2026-12-17"
-  },
-  {
-   "type": "scores",
-   "id": "ldc-res-mer",
-   "eyebrow": "Ligue des champions",
-   "title": "Les résultats",
-   "when": "6e journée · mercredi 9 décembre",
-   "bg": "#0b1640",
-   "accent": "#4fc3ff",
-   "accentInk": "#071027",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Lens",
-     "away": "Bodø/Glimt",
-     "hs": 4,
-     "as": 0,
-     "hl": true
-    },
-    {
-     "home": "Stuttgart",
-     "away": "Lille",
-     "hs": 0,
-     "as": 1,
-     "hl": true
-    },
-    {
-     "home": "Arsenal",
-     "away": "Real Madrid",
-     "hs": 2,
-     "as": 4
-    },
-    {
-     "home": "Liverpool",
-     "away": "FC Porto",
-     "hs": 1,
-     "as": 2
-    },
-    {
-     "home": "Dortmund",
-     "away": "Inter Milan",
-     "hs": 2,
-     "as": 1
-    },
-    {
-     "home": "PSV Eindhoven",
-     "away": "Atlético Madrid",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "home": "LASK",
-     "away": "Fenerbahçe",
-     "hs": 2,
-     "as": 2
-    },
-    {
-     "home": "Betis Séville",
-     "away": "Côme",
-     "hs": 0,
-     "as": 0
-    },
-    {
-     "home": "Slovan Bratislava",
-     "away": "Shakhtar Donetsk",
-     "hs": 0,
-     "as": 3
-    }
-   ],
-   "to": "2026-12-16"
-  },
-  {
-   "type": "video",
-   "id": "nike-rip-the-script",
-   "brand": "Nike",
-   "src": "media/nike-rip-the-script-trailer.mp4",
-   "source": "Nike « Rip the Script », bande-annonce 16:9, about.nike.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26",
-   "duration": 63,
-   "codec": "avc1.640029"
   },
   {
    "type": "scores",
@@ -180,6 +100,16 @@
    "to": "2026-12-17"
   },
   {
+   "type": "video",
+   "id": "nike-rip-the-script",
+   "brand": "Nike",
+   "src": "media/nike-rip-the-script-trailer.mp4",
+   "source": "Nike « Rip the Script », bande-annonce 16:9, about.nike.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26",
+   "duration": 63,
+   "codec": "avc1.640029"
+  },
+  {
    "type": "scores",
    "id": "lc-res-jeu",
    "eyebrow": "Ligue Conférence",
@@ -249,16 +179,6 @@
    "to": "2026-12-17"
   },
   {
-   "type": "video",
-   "id": "adidas-predator-f50",
-   "brand": "adidas",
-   "src": "media/adidas-predator-vs-f50-30s.mp4",
-   "source": "adidas « Predator vs F50 / Choose a Side », 30 s 16:9 sans sous-titres, news.adidas.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26",
-   "duration": 33,
-   "codec": "avc1.640029"
-  },
-  {
    "type": "scores",
    "id": "lc-prog-17",
    "eyebrow": "Ligue Conférence",
@@ -317,6 +237,16 @@
     }
    ],
    "to": "2026-12-17"
+  },
+  {
+   "type": "video",
+   "id": "adidas-predator-f50",
+   "brand": "adidas",
+   "src": "media/adidas-predator-vs-f50-30s.mp4",
+   "source": "adidas « Predator vs F50 / Choose a Side », 30 s 16:9 sans sous-titres, news.adidas.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26",
+   "duration": 33,
+   "codec": "avc1.640029"
   },
   {
    "type": "scores",
@@ -387,16 +317,6 @@
    "to": "2027-01-03"
   },
   {
-   "type": "video",
-   "id": "puma-portugal",
-   "brand": "Puma",
-   "src": "media/puma-portugal-por-amor-60s.mp4",
-   "source": "Puma « Por Amor à Camisola » (Portugal), 60 s 16:9, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26",
-   "duration": 63,
-   "codec": "avc1.640029"
-  },
-  {
    "type": "scores",
    "id": "l1-prog",
    "eyebrow": "Ligue 1",
@@ -457,6 +377,16 @@
    "to": "2027-01-03"
   },
   {
+   "type": "video",
+   "id": "puma-portugal",
+   "brand": "Puma",
+   "src": "media/puma-portugal-por-amor-60s.mp4",
+   "source": "Puma « Por Amor à Camisola » (Portugal), 60 s 16:9, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26",
+   "duration": 63,
+   "codec": "avc1.640029"
+  },
+  {
    "type": "scores",
    "id": "cdf-prog-ven",
    "eyebrow": "Coupe de France",
@@ -490,16 +420,6 @@
    ],
    "note": "Clubs de Ligue 1 et clubs lorrains",
    "to": "2026-12-18"
-  },
-  {
-   "type": "video",
-   "id": "its-engages-foot",
-   "brand": "Intersport",
-   "src": "media/intersport-engages-foot-15s.mp4",
-   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
-   "from": "2026-11-26",
-   "duration": 18,
-   "codec": "avc1.4d0029"
   },
   {
    "type": "scores",
@@ -559,6 +479,16 @@
    "to": "2026-12-19"
   },
   {
+   "type": "video",
+   "id": "its-engages-foot",
+   "brand": "Intersport",
+   "src": "media/intersport-engages-foot-15s.mp4",
+   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
+   "from": "2026-11-26",
+   "duration": 18,
+   "codec": "avc1.4d0029"
+  },
+  {
    "type": "scores",
    "id": "cdf-prog-dim",
    "eyebrow": "Coupe de France",
@@ -610,16 +540,6 @@
    "to": "2026-12-20"
   },
   {
-   "type": "video",
-   "id": "puma-be-the-future",
-   "brand": "Puma",
-   "src": "media/puma-be-the-future.mp4",
-   "source": "Puma « Be the Future », film vertical recadré 16:9 sur fond flou, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26",
-   "duration": 69,
-   "codec": "avc1.640029"
-  },
-  {
    "type": "scores",
    "id": "region",
    "eyebrow": "Nos clubs de la région",
@@ -631,28 +551,12 @@
    "duration": 16,
    "matches": [
     {
-     "home": "Longwy",
-     "away": "Les Ayvelles",
-     "hs": 3,
-     "as": 0,
-     "hl": true,
-     "comp": "Régional 3 · dim. 6/12"
-    },
-    {
      "home": "Belval",
      "away": "Differdange",
      "hs": 2,
      "as": 7,
      "hl": true,
      "comp": "Coupe de Luxembourg, 8es · dim. 13/12"
-    },
-    {
-     "home": "Dudelange",
-     "away": "Niederkorn",
-     "hs": 1,
-     "as": 0,
-     "hl": true,
-     "comp": "BGL Ligue · dim. 6/12"
     },
     {
      "home": "Echternach",
@@ -686,7 +590,17 @@
      "comp": "Challenger Pro League"
     }
    ],
-   "to": "2026-12-16"
+   "to": "2026-12-18"
+  },
+  {
+   "type": "video",
+   "id": "puma-be-the-future",
+   "brand": "Puma",
+   "src": "media/puma-be-the-future.mp4",
+   "source": "Puma « Be the Future », film vertical recadré 16:9 sur fond flou, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26",
+   "duration": 69,
+   "codec": "avc1.640029"
   },
   {
    "type": "fixture",
@@ -702,6 +616,77 @@
    "accent": "#3ee08f",
    "accentInk": "#06281f",
    "duration": 10,
+   "to": "2026-12-17"
+  },
+  {
+   "type": "scores",
+   "id": "le-res-jeu",
+   "eyebrow": "Ligue Europa",
+   "title": "Les résultats",
+   "when": "6e journée · jeudi 10 décembre",
+   "bg": "#1a1030",
+   "accent": "#ff8a1f",
+   "accentInk": "#1a1030",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Marseille",
+     "away": "Celta Vigo",
+     "hs": 1,
+     "as": 1,
+     "hl": true
+    },
+    {
+     "home": "Rennes",
+     "away": "Dinamo Zagreb",
+     "hs": 2,
+     "as": 1,
+     "hl": true
+    },
+    {
+     "home": "Lyon",
+     "away": "Union SG",
+     "hs": 2,
+     "as": 2,
+     "hl": true
+    },
+    {
+     "home": "AC Milan",
+     "away": "Sunderland",
+     "hs": 3,
+     "as": 0
+    },
+    {
+     "home": "Hapoël Beer-Sheva",
+     "away": "Juventus",
+     "hs": 1,
+     "as": 5
+    },
+    {
+     "home": "Leverkusen",
+     "away": "Beşiktaş",
+     "hs": 4,
+     "as": 0
+    },
+    {
+     "home": "Benfica",
+     "away": "OFI Crète",
+     "hs": 6,
+     "as": 1
+    },
+    {
+     "home": "Anderlecht",
+     "away": "Hoffenheim",
+     "hs": 1,
+     "as": 4
+    },
+    {
+     "home": "Jagiellonia",
+     "away": "Crystal Palace",
+     "hs": 2,
+     "as": 2
+    }
+   ],
    "to": "2026-12-17"
   },
   {
