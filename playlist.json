@@ -1,5 +1,5 @@
 {
- "version": "2026-12-18 08:28",
+ "version": "2026-12-18 18:22",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -275,7 +275,7 @@
     {
      "home": "Bayonne",
      "away": "Angers",
-     "time": "ven."
+     "time": "ven. 20h45"
     }
    ],
    "note": "Clubs de Ligue 1 et clubs lorrains",
@@ -301,7 +301,7 @@
     {
      "home": "Chambly",
      "away": "Épinal",
-     "time": "sam.",
+     "time": "sam. 15h30",
      "hl": true
     },
     {
