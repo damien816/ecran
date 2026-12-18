@@ -1,5 +1,5 @@
 {
- "version": "2026-12-17 18:23",
+ "version": "2026-12-18 08:28",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -14,175 +14,25 @@
  "items": [
   {
    "type": "fixture",
-   "id": "affiche-monaco",
-   "eyebrow": "Ligue Conférence · jeudi",
-   "home": "Monaco",
-   "away": "Lincoln Red Imps",
-   "homeColor": "#e30613",
-   "awayColor": "#ffffff",
-   "date": "Jeudi 17 décembre · 21h00",
-   "place": "6e journée · Stade Louis-II, Monaco",
-   "bg": "#06281f",
-   "accent": "#3ee08f",
-   "accentInk": "#06281f",
+   "id": "affiche-psg",
+   "eyebrow": "Coupe de France · samedi",
+   "home": "Milizac",
+   "away": "Paris SG",
+   "homeColor": "#ffd400",
+   "awayColor": "#e30613",
+   "date": "Samedi 19 décembre · 21h00",
+   "place": "32es de finale · Stade Francis-Le Blé, Brest",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
    "duration": 10,
-   "to": "2026-12-17"
+   "to": "2026-12-19"
   },
   {
    "type": "scores",
-   "id": "le-res-jeu",
-   "eyebrow": "Ligue Europa",
-   "title": "Les résultats",
-   "when": "6e journée · jeudi 10 décembre",
-   "bg": "#1a1030",
-   "accent": "#ff8a1f",
-   "accentInk": "#1a1030",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Marseille",
-     "away": "Celta Vigo",
-     "hs": 1,
-     "as": 1,
-     "hl": true
-    },
-    {
-     "home": "Rennes",
-     "away": "Dinamo Zagreb",
-     "hs": 2,
-     "as": 1,
-     "hl": true
-    },
-    {
-     "home": "Lyon",
-     "away": "Union SG",
-     "hs": 2,
-     "as": 2,
-     "hl": true
-    },
-    {
-     "home": "AC Milan",
-     "away": "Sunderland",
-     "hs": 3,
-     "as": 0
-    },
-    {
-     "home": "Hapoël Beer-Sheva",
-     "away": "Juventus",
-     "hs": 1,
-     "as": 5
-    },
-    {
-     "home": "Leverkusen",
-     "away": "Beşiktaş",
-     "hs": 4,
-     "as": 0
-    },
-    {
-     "home": "Benfica",
-     "away": "OFI Crète",
-     "hs": 6,
-     "as": 1
-    },
-    {
-     "home": "Anderlecht",
-     "away": "Hoffenheim",
-     "hs": 1,
-     "as": 4
-    },
-    {
-     "home": "Jagiellonia",
-     "away": "Crystal Palace",
-     "hs": 2,
-     "as": 2
-    }
-   ],
-   "to": "2026-12-17"
-  },
-  {
-   "type": "video",
-   "id": "nike-rip-the-script",
-   "brand": "Nike",
-   "src": "media/nike-rip-the-script-trailer.mp4",
-   "source": "Nike « Rip the Script », bande-annonce 16:9, about.nike.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26",
-   "duration": 63,
-   "codec": "avc1.640029"
-  },
-  {
-   "type": "scores",
-   "id": "lc-res-jeu",
+   "id": "lc-res-17",
    "eyebrow": "Ligue Conférence",
    "title": "Les résultats",
-   "when": "5e journée · jeudi 10 décembre",
-   "bg": "#06281f",
-   "accent": "#3ee08f",
-   "accentInk": "#06281f",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Brighton",
-     "away": "Monaco",
-     "hs": 2,
-     "as": 2,
-     "hl": true
-    },
-    {
-     "home": "Saint-Trond",
-     "away": "Ajax",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "home": "Thoune",
-     "away": "La Gantoise",
-     "hs": 2,
-     "as": 3
-    },
-    {
-     "home": "Riga",
-     "away": "Atalanta",
-     "hs": 1,
-     "as": 6
-    },
-    {
-     "home": "Fribourg",
-     "away": "Panathinaïkos",
-     "hs": 2,
-     "as": 1
-    },
-    {
-     "home": "Getafe",
-     "away": "Inter Escaldes",
-     "hs": 4,
-     "as": 1
-    },
-    {
-     "home": "Copenhague",
-     "away": "Lugano",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "home": "Hearts",
-     "away": "Borac Banja Luka",
-     "hs": 1,
-     "as": 0
-    },
-    {
-     "home": "Brann",
-     "away": "Braga",
-     "hs": 1,
-     "as": 0
-    }
-   ],
-   "to": "2026-12-17"
-  },
-  {
-   "type": "scores",
-   "id": "lc-prog-17",
-   "eyebrow": "Ligue Conférence",
-   "title": "Le programme",
    "when": "6e journée · jeudi 17 décembre",
    "bg": "#06281f",
    "accent": "#3ee08f",
@@ -192,60 +42,70 @@
     {
      "home": "Monaco",
      "away": "Lincoln Red Imps",
-     "time": "21h00",
+     "hs": 6,
+     "as": 0,
      "hl": true
     },
     {
      "home": "Panathinaïkos",
      "away": "Brighton",
-     "time": "21h00"
+     "hs": 1,
+     "as": 1
     },
     {
      "home": "Ajax",
      "away": "Getafe",
-     "time": "21h00"
+     "hs": 1,
+     "as": 2
     },
     {
      "home": "Atalanta",
      "away": "Mjällby",
-     "time": "21h00"
+     "hs": 4,
+     "as": 0
     },
     {
      "home": "La Gantoise",
      "away": "Brann",
-     "time": "21h00"
+     "hs": 2,
+     "as": 0
     },
     {
      "home": "Lugano",
      "away": "Saint-Trond",
-     "time": "21h00"
+     "hs": 2,
+     "as": 0
     },
     {
      "home": "Kauno Žalgiris",
      "away": "Fribourg",
-     "time": "21h00"
+     "hs": 0,
+     "as": 3
     },
     {
      "home": "Étoile rouge",
      "away": "Trabzonspor",
-     "time": "21h00"
+     "hs": 2,
+     "as": 1
     },
     {
      "home": "Craiova",
      "away": "Copenhague",
-     "time": "21h00"
+     "hs": 0,
+     "as": 3
     }
    ],
-   "to": "2026-12-17"
+   "note": "Monaco termine 1er de la phase de ligue et file directement en 8es de finale",
+   "to": "2026-12-24"
   },
   {
    "type": "video",
-   "id": "adidas-predator-f50",
-   "brand": "adidas",
-   "src": "media/adidas-predator-vs-f50-30s.mp4",
-   "source": "adidas « Predator vs F50 / Choose a Side », 30 s 16:9 sans sous-titres, news.adidas.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "id": "nike-rip-the-script",
+   "brand": "Nike",
+   "src": "media/nike-rip-the-script-trailer.mp4",
+   "source": "Nike « Rip the Script », bande-annonce 16:9, about.nike.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
    "from": "2026-11-26",
-   "duration": 33,
+   "duration": 63,
    "codec": "avc1.640029"
   },
   {
@@ -378,12 +238,12 @@
   },
   {
    "type": "video",
-   "id": "puma-portugal",
-   "brand": "Puma",
-   "src": "media/puma-portugal-por-amor-60s.mp4",
-   "source": "Puma « Por Amor à Camisola » (Portugal), 60 s 16:9, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "id": "adidas-predator-f50",
+   "brand": "adidas",
+   "src": "media/adidas-predator-vs-f50-30s.mp4",
+   "source": "adidas « Predator vs F50 / Choose a Side », 30 s 16:9 sans sous-titres, news.adidas.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
    "from": "2026-11-26",
-   "duration": 63,
+   "duration": 33,
    "codec": "avc1.640029"
   },
   {
@@ -405,16 +265,16 @@
     {
      "home": "Oberlauterbach",
      "away": "Strasbourg",
-     "time": "ven."
-    },
-    {
-     "home": "Bayonne",
-     "away": "Angers",
-     "time": "ven."
+     "time": "ven. 20h45"
     },
     {
      "home": "Stade Bordelais",
      "away": "Lorient",
+     "time": "ven. 20h45"
+    },
+    {
+     "home": "Bayonne",
+     "away": "Angers",
      "time": "ven."
     }
    ],
@@ -447,27 +307,27 @@
     {
      "home": "Lannion",
      "away": "Le Mans",
-     "time": "sam."
+     "time": "sam. 18h00"
     },
     {
      "home": "Cosne",
      "away": "Auxerre",
-     "time": "sam."
+     "time": "sam. 18h00"
     },
     {
      "home": "St-Paul-en-Jarez",
      "away": "Troyes",
-     "time": "sam."
+     "time": "sam. 18h00"
     },
     {
      "home": "Châteaubriant",
      "away": "Brest",
-     "time": "sam."
+     "time": "sam. 18h00"
     },
     {
      "home": "Racing CF",
      "away": "Le Havre",
-     "time": "sam."
+     "time": "sam. 18h00"
     },
     {
      "home": "Milizac",
@@ -480,13 +340,13 @@
   },
   {
    "type": "video",
-   "id": "its-engages-foot",
-   "brand": "Intersport",
-   "src": "media/intersport-engages-foot-15s.mp4",
-   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
+   "id": "puma-portugal",
+   "brand": "Puma",
+   "src": "media/puma-portugal-por-amor-60s.mp4",
+   "source": "Puma « Por Amor à Camisola » (Portugal), 60 s 16:9, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
    "from": "2026-11-26",
-   "duration": 18,
-   "codec": "avc1.4d0029"
+   "duration": 63,
+   "codec": "avc1.640029"
   },
   {
    "type": "scores",
@@ -528,7 +388,7 @@
     {
      "home": "Riviera FC",
      "away": "Monaco",
-     "time": "dim."
+     "time": "dim. 17h30"
     },
     {
      "home": "Reipertswiller",
@@ -585,12 +445,108 @@
     {
      "home": "Patro Eisden",
      "away": "Virton",
-     "time": "ven. 18/12 20h00",
+     "time": "ce soir 20h00",
      "hl": true,
-     "comp": "Challenger Pro League"
+     "comp": "Challenger Pro League · ven. 18/12"
     }
    ],
    "to": "2026-12-18"
+  },
+  {
+   "type": "video",
+   "id": "its-engages-foot",
+   "brand": "Intersport",
+   "src": "media/intersport-engages-foot-15s.mp4",
+   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
+   "from": "2026-11-26",
+   "duration": 18,
+   "codec": "avc1.4d0029"
+  },
+  {
+   "type": "fixture",
+   "id": "affiche-psg",
+   "eyebrow": "Coupe de France · samedi",
+   "home": "Milizac",
+   "away": "Paris SG",
+   "homeColor": "#ffd400",
+   "awayColor": "#e30613",
+   "date": "Samedi 19 décembre · 21h00",
+   "place": "32es de finale · Stade Francis-Le Blé, Brest",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 10,
+   "to": "2026-12-19"
+  },
+  {
+   "type": "scores",
+   "id": "lc-res-17",
+   "eyebrow": "Ligue Conférence",
+   "title": "Les résultats",
+   "when": "6e journée · jeudi 17 décembre",
+   "bg": "#06281f",
+   "accent": "#3ee08f",
+   "accentInk": "#06281f",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Monaco",
+     "away": "Lincoln Red Imps",
+     "hs": 6,
+     "as": 0,
+     "hl": true
+    },
+    {
+     "home": "Panathinaïkos",
+     "away": "Brighton",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "home": "Ajax",
+     "away": "Getafe",
+     "hs": 1,
+     "as": 2
+    },
+    {
+     "home": "Atalanta",
+     "away": "Mjällby",
+     "hs": 4,
+     "as": 0
+    },
+    {
+     "home": "La Gantoise",
+     "away": "Brann",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "Lugano",
+     "away": "Saint-Trond",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "Kauno Žalgiris",
+     "away": "Fribourg",
+     "hs": 0,
+     "as": 3
+    },
+    {
+     "home": "Étoile rouge",
+     "away": "Trabzonspor",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "home": "Craiova",
+     "away": "Copenhague",
+     "hs": 0,
+     "as": 3
+    }
+   ],
+   "note": "Monaco termine 1er de la phase de ligue et file directement en 8es de finale",
+   "to": "2026-12-24"
   },
   {
    "type": "video",
@@ -603,91 +559,132 @@
    "codec": "avc1.640029"
   },
   {
-   "type": "fixture",
-   "id": "affiche-monaco",
-   "eyebrow": "Ligue Conférence · jeudi",
-   "home": "Monaco",
-   "away": "Lincoln Red Imps",
-   "homeColor": "#e30613",
-   "awayColor": "#ffffff",
-   "date": "Jeudi 17 décembre · 21h00",
-   "place": "6e journée · Stade Louis-II, Monaco",
-   "bg": "#06281f",
-   "accent": "#3ee08f",
-   "accentInk": "#06281f",
-   "duration": 10,
-   "to": "2026-12-17"
-  },
-  {
    "type": "scores",
-   "id": "le-res-jeu",
-   "eyebrow": "Ligue Europa",
-   "title": "Les résultats",
-   "when": "6e journée · jeudi 10 décembre",
-   "bg": "#1a1030",
-   "accent": "#ff8a1f",
-   "accentInk": "#1a1030",
+   "id": "l1-res",
+   "eyebrow": "Ligue 1",
+   "title": "Les derniers résultats",
+   "when": "14e journée · 11 au 13 décembre",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
    "duration": 16,
    "matches": [
     {
-     "home": "Marseille",
-     "away": "Celta Vigo",
+     "home": "Auxerre",
+     "away": "Toulouse",
      "hs": 1,
-     "as": 1,
-     "hl": true
-    },
-    {
-     "home": "Rennes",
-     "away": "Dinamo Zagreb",
-     "hs": 2,
-     "as": 1,
-     "hl": true
-    },
-    {
-     "home": "Lyon",
-     "away": "Union SG",
-     "hs": 2,
-     "as": 2,
-     "hl": true
-    },
-    {
-     "home": "AC Milan",
-     "away": "Sunderland",
-     "hs": 3,
-     "as": 0
-    },
-    {
-     "home": "Hapoël Beer-Sheva",
-     "away": "Juventus",
-     "hs": 1,
-     "as": 5
-    },
-    {
-     "home": "Leverkusen",
-     "away": "Beşiktaş",
-     "hs": 4,
-     "as": 0
-    },
-    {
-     "home": "Benfica",
-     "away": "OFI Crète",
-     "hs": 6,
      "as": 1
     },
     {
-     "home": "Anderlecht",
-     "away": "Hoffenheim",
-     "hs": 1,
-     "as": 4
+     "home": "Paris SG",
+     "away": "Paris FC",
+     "hs": 2,
+     "as": 0
     },
     {
-     "home": "Jagiellonia",
-     "away": "Crystal Palace",
+     "home": "Nice",
+     "away": "Lens",
+     "hs": 1,
+     "as": 2
+    },
+    {
+     "home": "Angers",
+     "away": "Strasbourg",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "home": "Brest",
+     "away": "Troyes",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "home": "Le Havre",
+     "away": "Le Mans",
      "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "Lorient",
+     "away": "Lille",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "Rennes",
+     "away": "Monaco",
+     "hs": 4,
+     "as": 2
+    },
+    {
+     "home": "Lyon",
+     "away": "Marseille",
+     "hs": 1,
      "as": 2
     }
    ],
-   "to": "2026-12-17"
+   "to": "2027-01-03"
+  },
+  {
+   "type": "scores",
+   "id": "l1-prog",
+   "eyebrow": "Ligue 1",
+   "title": "Le programme",
+   "when": "15e journée · 2 et 3 janvier",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Brest",
+     "away": "Marseille",
+     "time": "sam. 17h00"
+    },
+    {
+     "home": "Monaco",
+     "away": "Nice",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Troyes",
+     "away": "Rennes",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Toulouse",
+     "away": "Angers",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Lorient",
+     "away": "Auxerre",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Paris FC",
+     "away": "Le Havre",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Le Mans",
+     "away": "Lyon",
+     "time": "dim. 15h00"
+    },
+    {
+     "home": "Lille",
+     "away": "Strasbourg",
+     "time": "dim. 17h15"
+    },
+    {
+     "home": "Lens",
+     "away": "Paris SG",
+     "time": "dim. 20h45"
+    }
+   ],
+   "note": "Reprise après la trêve hivernale",
+   "to": "2027-01-03"
   },
   {
    "type": "video",
