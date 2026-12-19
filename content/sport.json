@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19 08:26",
-  "source": "Passage du samedi 19/12 au matin (08h23). Nouveau : affiche Castanet – Marseille dim. 14h45 (heure officielle FFF, article 18003 « Suivez les 32es de finale en direct » ; Stadium de Toulouse selon madeinmarseille.net du 16/12 et foot01.com) ; résultats Coupe de France du vendredi 18/12 confirmés par fff.fr (article 18003) et recoupés par footeo.com, morning-foot.com et peuple-vert.fr : Nice 3-1 Toulouse, Oberlauterbach 0-8 Strasbourg, Stade Bordelais 1-5 Lorient, Bayonne 3-0 Angers ; la même page FFF confirme toutes les heures des samedi 19 et dimanche 20/12 déjà affichées, sans report, et le tirage des 16es dim. 20/12 à 19h45. Patro Eisden 1-1 Virton (Challenger Pro League, 18/12 ; walfoot.be et voetbalkrant.com) ; prochain match de Virton : Virton – RSCA Futures le 17/01/2027 (rtbf.be, betexplorer.com), hors fenêtre. Repris sans changement : affiche Milizac – Paris SG sam. 21h00 (psg.fr, fff.fr) ; Ligue Conférence, 6e journée du 17/12 (uefa.com, recoupé par 112.ua et report.az) ; Ligue 1 14e journée (psg.fr, kickfootball.fr, t-online.de) et 15e journée (heures ligue1.com), reprise le 2/01/2027 ; prochaines journées de LDC et Ligue Europa le 21/01/2027 (hors fenêtre) ; clubs de la région : Belval 2-7 Differdange et Echternach 0-4 Rodange (Coupe de Luxembourg, 13/12 ; futbol24.com, betexplorer.com), Metz 1-2 Reims (12/12 ; livefoot.fr, ontourfootball.com, fotmob). Reipertswiller – Lens : ordre conservé d'après rclens.fr (la page FFF écrit « RC Lens – US Reipertwiller », match à Bollaert). Une seule affiche pour dimanche (2 au plus) : Marseille retenu parmi Marseille, Lyon, Lille, Monaco et Lens. Omis : US Bassin de Longwy (dernier match le 6/12, prochain le 21/02/2027) et Progrès Niederkorn (dernier match le 6/12, prochain le 7/02/2027), hors fenêtre de 10 jours ; BGL Ligue en trêve jusqu'au 7/02/2027 ; Metz : prochain match Nancy – Metz le 2/01/2027 (hors fenêtre), absent des 32es de la Coupe de France. Pas de match international (pas de trêve).",
+  "updated": "2026-12-19 18:35",
+  "source": "Passage du samedi 19/12 au soir (18h20). Nouveau : Coupe de France, 32es du samedi 15h30 : Thaon 2-1 Quevilly-Rouen et Chambly 4-0 Épinal, scores donnés par fff.fr (article 18003, mis à jour à 18h13) et recoupés par footeo.com (bilan du multiplex de 15h30) et footmercato.net (Thaon – QRM noté terminé) ; regroupés avec les résultats du vendredi 18/12 (Nice 3-1 Toulouse, Oberlauterbach 0-8 Strasbourg, Stade Bordelais 1-5 Lorient, Bayonne 3-0 Angers ; fff.fr, footeo.com, morning-foot.com, peuple-vert.fr). Matchs de 18h00 en cours à 18h13 selon fff.fr : laissés au programme avec leur heure, aucun score affiché. La même page FFF confirme Milizac – Paris SG sam. 21h00 et les heures du dimanche 20/12 (14h45, Riviera – Monaco 17h30, Lens – Reipertswiller 21h00), sans report, et le tirage des 16es dim. 20/12 à 19h45. Repris sans changement du passage de 08h23 : affiches Milizac – Paris SG (lieu psg.fr) et Castanet – Marseille (Stadium de Toulouse, madeinmarseille.net, foot01.com) ; Ligue Conférence 6e journée du 17/12 (uefa.com, 112.ua, report.az) ; Ligue 1 14e journée (psg.fr, kickfootball.fr, t-online.de) et 15e journée (heures ligue1.com), reprise le 2/01/2027 ; LDC et Ligue Europa : prochaine journée le 21/01/2027, dernière journée à plus de 7 jours ; clubs de la région : Belval 2-7 Differdange et Echternach 0-4 Rodange (Coupe de Luxembourg, 13/12 ; futbol24.com, betexplorer.com), Patro Eisden 1-1 Virton (18/12 ; walfoot.be, voetbalkrant.com), Metz 1-2 Reims (12/12 ; livefoot.fr, ontourfootball.com, fotmob). Reipertswiller – Lens : ordre de rclens.fr conservé (fff.fr écrit « RC Lens – US Reipertwiller », match à Bollaert). Omis : US Bassin de Longwy (dernier match le 6/12, prochain le 21/02/2027) et Progrès Niederkorn (dernier match le 6/12, prochain le 7/02/2027), hors fenêtre de 10 jours ; BGL Ligue en trêve jusqu'au 7/02/2027 ; prochains matchs de Differdange, Rodange, Virton (17/01/2027) et Metz (Nancy – Metz le 2/01/2027) hors fenêtre. Pas de match international (pas de trêve).",
   "items": [
     {
       "type": "fixture",
@@ -107,10 +107,10 @@
     },
     {
       "type": "scores",
-      "id": "cdf-res-ven",
+      "id": "cdf-res",
       "eyebrow": "Coupe de France",
       "title": "Les résultats",
-      "when": "32es de finale · vendredi 18 décembre",
+      "when": "32es de finale · 18 et 19 décembre",
       "bg": "#101a2c",
       "accent": "#ffd400",
       "accentInk": "#101a2c",
@@ -119,9 +119,11 @@
         {"home": "Nice", "away": "Toulouse", "hs": 3, "as": 1},
         {"home": "Oberlauterbach", "away": "Strasbourg", "hs": 0, "as": 8},
         {"home": "Stade Bordelais", "away": "Lorient", "hs": 1, "as": 5},
-        {"home": "Bayonne", "away": "Angers", "hs": 3, "as": 0}
+        {"home": "Bayonne", "away": "Angers", "hs": 3, "as": 0},
+        {"home": "Thaon", "away": "Quevilly-Rouen", "hs": 2, "as": 1, "hl": true},
+        {"home": "Chambly", "away": "Épinal", "hs": 4, "as": 0, "hl": true}
       ],
-      "note": "Angers et Toulouse éliminés · tirage des 16es dimanche à 19h45",
+      "note": "Thaon qualifié, Épinal éliminé · Angers et Toulouse sortis · tirage dim. 19h45",
       "to": "2026-12-25"
     },
     {
@@ -135,8 +137,6 @@
       "accentInk": "#101a2c",
       "duration": 16,
       "matches": [
-        {"home": "Thaon", "away": "Quevilly-Rouen", "time": "sam. 15h30", "hl": true},
-        {"home": "Chambly", "away": "Épinal", "time": "sam. 15h30", "hl": true},
         {"home": "Lannion", "away": "Le Mans", "time": "sam. 18h00"},
         {"home": "Cosne", "away": "Auxerre", "time": "sam. 18h00"},
         {"home": "St-Paul-en-Jarez", "away": "Troyes", "time": "sam. 18h00"},
@@ -144,7 +144,7 @@
         {"home": "Racing CF", "away": "Le Havre", "time": "sam. 18h00"},
         {"home": "Milizac", "away": "Paris SG", "time": "sam. 21h00"}
       ],
-      "note": "Clubs de Ligue 1 et clubs lorrains",
+      "note": "Clubs de Ligue 1 · matchs de 18h00 en cours",
       "to": "2026-12-19"
     },
     {

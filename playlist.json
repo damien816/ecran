@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19 08:24",
+ "version": "2026-12-19 18:22",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -264,10 +264,10 @@
   },
   {
    "type": "scores",
-   "id": "cdf-res-ven",
+   "id": "cdf-res",
    "eyebrow": "Coupe de France",
    "title": "Les résultats",
-   "when": "32es de finale · vendredi 18 décembre",
+   "when": "32es de finale · 18 et 19 décembre",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
@@ -296,9 +296,23 @@
      "away": "Angers",
      "hs": 3,
      "as": 0
+    },
+    {
+     "home": "Thaon",
+     "away": "Quevilly-Rouen",
+     "hs": 2,
+     "as": 1,
+     "hl": true
+    },
+    {
+     "home": "Chambly",
+     "away": "Épinal",
+     "hs": 4,
+     "as": 0,
+     "hl": true
     }
    ],
-   "note": "Angers et Toulouse éliminés · tirage des 16es dimanche à 19h45",
+   "note": "Thaon qualifié, Épinal éliminé · Angers et Toulouse sortis · tirage dim. 19h45",
    "to": "2026-12-25"
   },
   {
@@ -322,18 +336,6 @@
    "accentInk": "#101a2c",
    "duration": 16,
    "matches": [
-    {
-     "home": "Thaon",
-     "away": "Quevilly-Rouen",
-     "time": "sam. 15h30",
-     "hl": true
-    },
-    {
-     "home": "Chambly",
-     "away": "Épinal",
-     "time": "sam. 15h30",
-     "hl": true
-    },
     {
      "home": "Lannion",
      "away": "Le Mans",
@@ -365,7 +367,7 @@
      "time": "sam. 21h00"
     }
    ],
-   "note": "Clubs de Ligue 1 et clubs lorrains",
+   "note": "Clubs de Ligue 1 · matchs de 18h00 en cours",
    "to": "2026-12-19"
   },
   {
