@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 08:23",
+  "updated": "2026-12-19 08:26",
   "source": "Passage du samedi 19/12 au matin (08h23). Nouveau : affiche Castanet – Marseille dim. 14h45 (heure officielle FFF, article 18003 « Suivez les 32es de finale en direct » ; Stadium de Toulouse selon madeinmarseille.net du 16/12 et foot01.com) ; résultats Coupe de France du vendredi 18/12 confirmés par fff.fr (article 18003) et recoupés par footeo.com, morning-foot.com et peuple-vert.fr : Nice 3-1 Toulouse, Oberlauterbach 0-8 Strasbourg, Stade Bordelais 1-5 Lorient, Bayonne 3-0 Angers ; la même page FFF confirme toutes les heures des samedi 19 et dimanche 20/12 déjà affichées, sans report, et le tirage des 16es dim. 20/12 à 19h45. Patro Eisden 1-1 Virton (Challenger Pro League, 18/12 ; walfoot.be et voetbalkrant.com) ; prochain match de Virton : Virton – RSCA Futures le 17/01/2027 (rtbf.be, betexplorer.com), hors fenêtre. Repris sans changement : affiche Milizac – Paris SG sam. 21h00 (psg.fr, fff.fr) ; Ligue Conférence, 6e journée du 17/12 (uefa.com, recoupé par 112.ua et report.az) ; Ligue 1 14e journée (psg.fr, kickfootball.fr, t-online.de) et 15e journée (heures ligue1.com), reprise le 2/01/2027 ; prochaines journées de LDC et Ligue Europa le 21/01/2027 (hors fenêtre) ; clubs de la région : Belval 2-7 Differdange et Echternach 0-4 Rodange (Coupe de Luxembourg, 13/12 ; futbol24.com, betexplorer.com), Metz 1-2 Reims (12/12 ; livefoot.fr, ontourfootball.com, fotmob). Reipertswiller – Lens : ordre conservé d'après rclens.fr (la page FFF écrit « RC Lens – US Reipertwiller », match à Bollaert). Une seule affiche pour dimanche (2 au plus) : Marseille retenu parmi Marseille, Lyon, Lille, Monaco et Lens. Omis : US Bassin de Longwy (dernier match le 6/12, prochain le 21/02/2027) et Progrès Niederkorn (dernier match le 6/12, prochain le 7/02/2027), hors fenêtre de 10 jours ; BGL Ligue en trêve jusqu'au 7/02/2027 ; Metz : prochain match Nancy – Metz le 2/01/2027 (hors fenêtre), absent des 32es de la Coupe de France. Pas de match international (pas de trêve).",
   "items": [
     {
@@ -173,7 +173,7 @@
       "type": "scores",
       "id": "region",
       "eyebrow": "Nos clubs de la région",
-      "title": "Résultats et prochains matchs",
+      "title": "Les derniers résultats",
       "when": "Lorraine · Luxembourg · Belgique",
       "bg": "#0b2f8a",
       "accent": "#ffd400",

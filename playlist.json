@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19 08:23",
+ "version": "2026-12-19 08:24",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -433,7 +433,7 @@
    "type": "scores",
    "id": "region",
    "eyebrow": "Nos clubs de la région",
-   "title": "Résultats et prochains matchs",
+   "title": "Les derniers résultats",
    "when": "Lorraine · Luxembourg · Belgique",
    "bg": "#0b2f8a",
    "accent": "#ffd400",
