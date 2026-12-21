@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19 18:22",
+ "version": "2026-12-21 07:23",
  "player": "1.6",
  "updateEveryMinutes": 3,
  "defaultDuration": 14,
@@ -20,14 +20,6 @@
    "when": "Agenda mis à jour\nchaque semaine",
    "rows": [
     {
-     "tag": "SAM.\n12 DÉC.",
-     "label": "HemoNIGHT · Strassen (L)",
-     "detail": "Rando VTT de nuit 26 km, gravel 30 km, marche 7 km · Inscription sur place 16 h 30 – 18 h 30, Centre Barblé",
-     "value": "10 €",
-     "to": "2026-12-12",
-     "source": "https://www.hemoride.lu (8e HemoNIGHT, biker.lu) – vu le 05/12/2026"
-    },
-    {
      "tag": "SAM.\n19 DÉC.",
      "label": "À travers la forêt d'Anlier · Léglise (B)",
      "detail": "4 parcours VTT fléchés : 14, 21, 34 et 42 km · Départs de 7 h 30 à 10 h 30, centre sportif",
@@ -38,16 +30,17 @@
     {
      "tag": "DIM.\n10 JANV.",
      "label": "L'Hivernale · Bellefontaine (B)",
-     "detail": "Rando VTT, parcours fléchés de 17, 27, 35 et 45 km · Départs dès 8 h, complexe sportif",
+     "detail": "Rando VTT, parcours fléchés de 17, 27, 35 et 45 km · Départs de 8 h à 10 h 30, complexe sportif",
      "to": "2027-01-10",
-     "source": "https://www.bikers.be/evenement/lhivernale-2/ (organisateur CC Bellefontaine) – vu le 14/12/2026"
+     "source": "https://www.bikers.be/evenement/lhivernale-2/ (organisateur CC Bellefontaine) – vu le 21/12/2026"
     },
     {
      "tag": "DIM.\n17 JANV.",
      "label": "Rando Meilleurs Vœux · Rulles (B)",
-     "detail": "Rando VTT et gravel · Départ à 8 h 30, salle du RBC, rue Maurice Grévisse",
+     "detail": "VTT 18, 25, 35 et 45 km, gravel 45 et 60 km (GPS) · Départs de 8 h à 10 h, salle du RBC La Rulles, rue Maurice Grévisse",
+     "value": "3,50 à 7 €",
      "to": "2027-01-17",
-     "source": "https://www.bikers.be/agenda/ (fiche https://www.bikers.be/evenement/rando-meilleurs-voeux-2/ non lisible ce jour) – vu le 14/12/2026"
+     "source": "https://www.bikers.be/evenement/rando-meilleurs-voeux-2/ (organisateur Biking Club La Rulles) – vu le 21/12/2026"
     }
    ],
    "note": "Infos et inscriptions auprès des organisateurs. Éclairage, gants et vêtements chauds : tout est au rayon cycle.",
@@ -93,14 +86,14 @@
   },
   {
    "type": "message",
-   "id": "rando-anlier",
-   "eyebrow": "Rando VTT · samedi 19 décembre",
-   "title": "À travers la forêt\nd'Anlier · Léglise (B)",
-   "text": "4 parcours fléchés : 14, 21, 34 et 42 km. Départs de 7 h 30 à 10 h 30 au centre sportif, rue Haut des Bruyères. De 5 à 10 €.",
-   "footer": "Pneus, garde-boue, lunettes : rayon cycle",
-   "to": "2026-12-19",
-   "source": "https://www.bikers.be/evenement/2-a-travers-la-foret-danlier/ – vu le 05/12/2026",
-   "bg": "#123d2b",
+   "id": "rando-bellefontaine",
+   "eyebrow": "Rando VTT · dimanche 10 janvier",
+   "title": "L'Hivernale\nà Bellefontaine (B)",
+   "text": "4 parcours fléchés : 17, 27, 35 et 45 km. Départs dès 8 h au complexe sportif, jusqu'à 10 h 30 (17 et 27 km), 10 h (35 km) ou 9 h 30 (45 km).",
+   "footer": "Gants, vêtements chauds, pneus : rayon cycle",
+   "to": "2027-01-10",
+   "source": "https://www.bikers.be/evenement/lhivernale-2/ (organisateur CC Bellefontaine) – vu le 21/12/2026",
+   "bg": "#0e1a33",
    "accent": "#c8f04b",
    "accentInk": "#0f2a1d",
    "duration": 14
@@ -170,7 +163,7 @@
      "label": "La Rando · Lexy (54)",
      "detail": "À deux pas du magasin · édition 2026 le 30 janvier",
      "to": "2027-02-07",
-     "source": "https://www.sport-nature.net/calendrier/rando-vtt-la-rando/ (date 2027 estimée par le site au 29/01/2027, non annoncée par l'organisateur – vu le 14/12/2026)"
+     "source": "https://www.sport-nature.net/calendrier/rando-vtt-la-rando/ (date 2027 estimée par le site au 29/01/2027, non annoncée par l'organisateur – vu le 21/12/2026)"
     },
     {
      "tag": "MARS",
