@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21 08:24",
-  "source": "Passage du lundi 21/12 au matin. Coupe de France, 32es de finale : scores du samedi 19/12 (18h00 et 21h00) donnés par psg.fr (page des résultats complets) et news.footeo.com (article 20607) ; scores du dimanche 20/12 par psg.fr et peuple-vert.fr (soirée comprise : Riviera 0-6 Monaco, Lens 2-0 Reipertswiller), et news.footeo.com pour les matchs de 14h45 ; vendredi 18/12 et samedi 15h30 inchangés, de nouveau concordants. Thaon – Quevilly-Rouen classé au samedi 19/12 (fff.fr et footeo.com ; psg.fr l'affiche par erreur au dimanche). Tirage des 16es : fff.fr (article 18020, « week-end du 9 et 10 janvier 2027 »), footeo.com et beinsports.com ; beIN annonce du 8 au 10 janvier, date de la FFF retenue, aucune heure affichée. Adversaire du Mans non affiché : Clermont 6-1 Red Star sous recours (psg.fr). Pas d'affiche : aucun match des clubs suivis les 21 et 22/12. Repris sans changement : Ligue Conférence 6e journée du 17/12 (uefa.com, 112.ua, report.az) ; Ligue 1 14e journée (psg.fr, kickfootball.fr, t-online.de) ; Ligue 1 15e journée, heures relues sur ligue1.com (article 5979). LDC et Ligue Europa : dernière journée à plus de 7 jours, prochaine en janvier. Clubs de la région, relus ce matin : Belval 2-7 Differdange et Echternach 0-4 Rodange (13/12 ; flf.lu, globalsportsarchive.com), Patro Eisden 1-1 Virton (18/12 ; flashscore.com, walfoot.be), Metz 1-2 Reims (12/12 ; ici.fr, morning-foot.com). Prochains matchs hors fenêtre de 10 jours : Metz – Nancy le 2/01/2027, Virton – Anderlecht Futures le 17/01/2027, Rodange – Differdange le 3/03/2027 (quart de Coupe de Luxembourg, flf.lu). Omis : US Bassin de Longwy (dernier match le 6/12, prochain le 21/02/2027 ; sportcorico.com, epreuves.fff.fr inaccessible) et Progrès Niederkorn (dernier match le 6/12, prochain le 7/02/2027 selon le passage du 19/12). Pas de match international (pas de trêve).",
+  "updated": "2026-12-21 18:25",
+  "source": "Passage du lundi 21/12 au soir. Coupe de France, 16es de finale : programmation FFF du 21/12 (fff.fr, article 18023) ; heures affichées seulement pour les trois matchs nommés par la FFF (Endoume – Lyon, Concarneau – Paris SG, Thaon – Marseille). Autres matchs : jour seul, donné par ouest-france.fr, foot01.com, antichambre.eu et lensois.com, qui concordent (samedi 15h et 18h, dimanche 15h), car la FFF ne nomme pas ces matchs et annonce le premier multiplex du samedi à 15h30 et non 15h00. Le Mans : adversaire inconnu, Clermont 6-1 Red Star sous recours, pas de décision de la FFF ce soir. Ligue 1, 15e journée : Paris FC – Le Havre corrigé, décalé au dimanche 3/01 à 17h15 (ligue1.com article 6093, lfp.fr, parisfc.fr) ; les huit autres heures relues sur ligue1.com (article 5979) et walfoot.be. Résultats repris du passage du matin sans changement : Coupe de France, 32es (psg.fr, news.footeo.com, peuple-vert.fr) ; Ligue Conférence, 6e journée du 17/12 (uefa.com, 112.ua, report.az) ; Ligue 1, 14e journée (psg.fr, kickfootball.fr, t-online.de). Ligue des champions et Ligue Europa : dernière journée à plus de 7 jours, prochaine en janvier. Pas d'affiche : aucun match des clubs suivis les 21 et 22/12. Pas de match international (pas de trêve). Clubs de la région, relus ce soir : Belval 2-7 Differdange et Echternach 0-4 Rodange (13/12, flf.lu), Patro Eisden 1-1 Virton (18/12, revirton.be), Metz 1-2 Reims (12/12 ; ici.fr, morning-foot.com). Prochains matchs hors fenêtre de 10 jours : Metz – Nancy reporté au lundi 4/01/2027 à 20h45 (lessentiel.lu, ouest-france.fr), Virton – Anderlecht Futures le 17/01/2027 (revirton.be), Rodange – Differdange le 3/03/2027 (quart de Coupe de Luxembourg, flf.lu). Omis : US Bassin de Longwy (dernier match le 6/12, prochain le 21/02/2027 ; sportcorico.com, epreuves.fff.fr inaccessible) et Progrès Niederkorn (dernier match le 6/12, prochain le 7/02/2027 selon le passage du 19/12).",
   "items": [
     {
       "type": "scores",
@@ -65,9 +65,9 @@
         {"home": "Troyes", "away": "Rennes", "time": "sam. 21h00"},
         {"home": "Toulouse", "away": "Angers", "time": "sam. 21h00"},
         {"home": "Lorient", "away": "Auxerre", "time": "sam. 21h00"},
-        {"home": "Paris FC", "away": "Le Havre", "time": "sam. 21h00"},
         {"home": "Le Mans", "away": "Lyon", "time": "dim. 15h00"},
         {"home": "Lille", "away": "Strasbourg", "time": "dim. 17h15"},
+        {"home": "Paris FC", "away": "Le Havre", "time": "dim. 17h15"},
         {"home": "Lens", "away": "Paris SG", "time": "dim. 20h45"}
       ],
       "note": "Reprise après la trêve hivernale",
@@ -139,26 +139,26 @@
     },
     {
       "type": "scores",
-      "id": "cdf-tirage",
+      "id": "cdf-prog-16",
       "eyebrow": "Coupe de France",
-      "title": "Le tirage des 16es",
-      "when": "Week-end du 9 et 10 janvier",
+      "title": "Le programme",
+      "when": "16es de finale · 8 au 10 janvier",
       "bg": "#101a2c",
       "accent": "#ffd400",
       "accentInk": "#101a2c",
       "duration": 16,
       "matches": [
-        {"home": "Thaon", "away": "Marseille", "hl": true},
-        {"home": "Concarneau", "away": "Paris SG"},
-        {"home": "Endoume", "away": "Lyon"},
-        {"home": "Lens", "away": "Auxerre"},
-        {"home": "Lille", "away": "Troyes"},
-        {"home": "Chambly", "away": "Monaco"},
-        {"home": "Strasbourg", "away": "Le Havre"},
-        {"home": "Brest", "away": "Rennes"},
-        {"home": "Bayonne", "away": "Nice"}
+        {"home": "Endoume", "away": "Lyon", "time": "ven. 21h00"},
+        {"home": "Strasbourg", "away": "Le Havre", "time": "sam."},
+        {"home": "Brest", "away": "Rennes", "time": "sam."},
+        {"home": "Lens", "away": "Auxerre", "time": "sam."},
+        {"home": "Lille", "away": "Troyes", "time": "sam."},
+        {"home": "Concarneau", "away": "Paris SG", "time": "sam. 21h00"},
+        {"home": "Chambly", "away": "Monaco", "time": "dim."},
+        {"home": "Bayonne", "away": "Nice", "time": "dim."},
+        {"home": "Thaon", "away": "Marseille", "time": "dim. 21h10", "hl": true}
       ],
-      "note": "Aussi : Les Ulis – Lorient, et Le Mans en déplacement · jours et heures à confirmer",
+      "note": "Aussi : Le Mans en déplacement samedi, Les Ulis – Lorient dimanche",
       "to": "2026-12-27"
     },
     {
