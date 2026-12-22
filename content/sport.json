@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22 08:22",
-  "source": "Passage du mardi 22/12 au matin. Rien de nouveau depuis le passage du 21/12 au soir : Coupe de France, pas de décision de la FFF sur la réclamation du Red Star (Clermont 6-1 Red Star), donc adversaire du Mans toujours inconnu (ouest-france.fr, 21/12 17h21 ; tv-direct.fr) ; 16es de finale relus sur ouest-france.fr et news.footeo.com (programmation FFF du 21/12) : heures gardées seulement pour Endoume – Lyon (ven. 21h00), Concarneau – Paris SG (sam. 21h00) et Thaon – Marseille (dim. 21h10), jour seul pour les autres (multiplex du samedi annoncé à 15h00 par Ouest-France et 15h30 par Footeo). Repris sans changement du passage précédent : Ligue 1, 14e journée (psg.fr, kickfootball.fr, t-online.de) et programme de la 15e journée (ligue1.com articles 5979 et 6093, lfp.fr, parisfc.fr) ; Coupe de France, 32es (psg.fr, news.footeo.com, peuple-vert.fr) ; Ligue Conférence, 6e journée du 17/12 (uefa.com, 112.ua, report.az). Ligue des champions et Ligue Europa : dernière journée à plus de 7 jours, prochaine en janvier. Pas d'affiche : aucun match des clubs suivis les 22 et 23/12. Pas de match international (pas de trêve). Clubs de la région : Belval 2-7 Differdange et Echternach 0-4 Rodange (13/12, flf.lu), Patro Eisden 1-1 Virton (18/12, revirton.be), Metz 1-2 Reims (12/12 ; ici.fr, morning-foot.com, maxifoot.fr) ; slide arrêtée au 22/12 (Metz – Reims sort de la fenêtre de 10 jours demain). Prochains matchs hors fenêtre de 10 jours : Metz – Nancy le lundi 4/01/2027 à 20h45, Virton – Anderlecht Futures mi-janvier, Rodange – Differdange le 3/03/2027. Omis : US Bassin de Longwy (dernier match le 6/12, prochain le 21/02/2027) et Progrès Niederkorn (dernier match le 6/12, prochain le 7/02/2027).",
+  "updated": "2026-12-22 18:23",
+  "source": "Passage du mardi 22/12 au soir. Coupe de France, 16es de finale : programmation officielle lue sur fff.fr (article 18023, 21/12 16h00) : Endoume – Lyon ven. 21h00, deux multiplex le samedi à 15h30 et 18h00, Concarneau – Paris SG sam. 21h00, multiplex du dimanche à 15h00 pour quatre des cinq matchs, Thaon – Marseille dim. 21h10. Répartition des matchs entre les multiplex lue sur ouest-france.fr (21/12) et eurofootnews.net (22/12), concordants : Brest – Rennes, Lens – Auxerre et Lille – Troyes sam. 18h00 ; Chambly – Monaco, Bayonne – Nice et Les Ulis – Lorient dim. 15h00. Strasbourg – Le Havre laissé au jour seul : ces deux sites l'annoncent à 15h00, la FFF place le premier multiplex à 15h30. Réclamation du Red Star (Clermont 6-1 Red Star) : toujours pas de décision connue de la FFF (attendue mardi soir ou mercredi selon Ouest-France ; befoot.net, radiorva.com), donc adversaire du Mans affiché « Clermont ou Red Star ». Pas d'affiche : aucun match des clubs suivis les 22 et 23/12 (Trophée des champions joué le 16/08, ligue1.com). Virton revérifié sur rtbf.be : Patro Eisden 1-1 Virton (18/12), prochain match Virton – RSCA Futures le 17/01/2027. Repris sans changement du passage précédent : Ligue 1, 14e journée (psg.fr, kickfootball.fr, t-online.de) et programme de la 15e journée (ligue1.com articles 5979 et 6093, lfp.fr, parisfc.fr) ; Coupe de France, 32es (psg.fr, news.footeo.com, peuple-vert.fr) ; Ligue Conférence, 6e journée du 17/12 (uefa.com, 112.ua, report.az). Ligue des champions et Ligue Europa : dernière journée à plus de 7 jours, prochaine en janvier. Pas de match international (pas de trêve). Clubs de la région : Belval 2-7 Differdange et Echternach 0-4 Rodange (13/12, flf.lu), Patro Eisden 1-1 Virton (18/12, revirton.be), Metz 1-2 Reims (12/12 ; ici.fr, morning-foot.com, maxifoot.fr) ; slide arrêtée au 22/12 (Metz – Reims sort de la fenêtre de 10 jours demain). Prochains matchs hors fenêtre de 10 jours : Metz – Nancy le lundi 4/01/2027 à 20h45, Virton – Anderlecht Futures mi-janvier, Rodange – Differdange le 3/03/2027. Omis : US Bassin de Longwy (dernier match le 6/12, prochain le 21/02/2027) et Progrès Niederkorn (dernier match le 6/12, prochain le 7/02/2027).",
   "items": [
     {
       "type": "scores",
@@ -150,15 +150,15 @@
       "matches": [
         {"home": "Endoume", "away": "Lyon", "time": "ven. 21h00"},
         {"home": "Strasbourg", "away": "Le Havre", "time": "sam."},
-        {"home": "Brest", "away": "Rennes", "time": "sam."},
-        {"home": "Lens", "away": "Auxerre", "time": "sam."},
-        {"home": "Lille", "away": "Troyes", "time": "sam."},
+        {"home": "Brest", "away": "Rennes", "time": "sam. 18h00"},
+        {"home": "Lens", "away": "Auxerre", "time": "sam. 18h00"},
+        {"home": "Lille", "away": "Troyes", "time": "sam. 18h00"},
         {"home": "Concarneau", "away": "Paris SG", "time": "sam. 21h00"},
-        {"home": "Chambly", "away": "Monaco", "time": "dim."},
-        {"home": "Bayonne", "away": "Nice", "time": "dim."},
+        {"home": "Chambly", "away": "Monaco", "time": "dim. 15h00"},
+        {"home": "Bayonne", "away": "Nice", "time": "dim. 15h00"},
         {"home": "Thaon", "away": "Marseille", "time": "dim. 21h10", "hl": true}
       ],
-      "note": "Aussi : Le Mans en déplacement samedi, Les Ulis – Lorient dimanche",
+      "note": "Aussi : Clermont ou Red Star – Le Mans samedi, Les Ulis – Lorient dimanche 15h00",
       "to": "2026-12-27"
     },
     {

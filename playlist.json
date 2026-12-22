@@ -1,5 +1,5 @@
 {
- "version": "2026-12-22 08:22",
+ "version": "2026-12-22 18:23",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -428,17 +428,17 @@
     {
      "home": "Brest",
      "away": "Rennes",
-     "time": "sam."
+     "time": "sam. 18h00"
     },
     {
      "home": "Lens",
      "away": "Auxerre",
-     "time": "sam."
+     "time": "sam. 18h00"
     },
     {
      "home": "Lille",
      "away": "Troyes",
-     "time": "sam."
+     "time": "sam. 18h00"
     },
     {
      "home": "Concarneau",
@@ -448,12 +448,12 @@
     {
      "home": "Chambly",
      "away": "Monaco",
-     "time": "dim."
+     "time": "dim. 15h00"
     },
     {
      "home": "Bayonne",
      "away": "Nice",
-     "time": "dim."
+     "time": "dim. 15h00"
     },
     {
      "home": "Thaon",
@@ -462,7 +462,7 @@
      "hl": true
     }
    ],
-   "note": "Aussi : Le Mans en déplacement samedi, Les Ulis – Lorient dimanche",
+   "note": "Aussi : Clermont ou Red Star – Le Mans samedi, Les Ulis – Lorient dimanche 15h00",
    "to": "2026-12-27"
   },
   {
