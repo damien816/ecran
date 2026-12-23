@@ -1,5 +1,5 @@
 {
- "version": "2026-12-22 18:23",
+ "version": "2026-12-23 08:28",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -462,7 +462,7 @@
      "hl": true
     }
    ],
-   "note": "Aussi : Clermont ou Red Star – Le Mans samedi, Les Ulis – Lorient dimanche 15h00",
+   "note": "Aussi : Clermont ou Red Star – Le Mans samedi, Les Ulis – Lorient dimanche 15h00 au Moustoir",
    "to": "2026-12-27"
   },
   {
@@ -499,17 +499,9 @@
      "as": 1,
      "hl": true,
      "comp": "Challenger Pro League · ven. 18/12"
-    },
-    {
-     "home": "Metz",
-     "away": "Reims",
-     "hs": 1,
-     "as": 2,
-     "hl": true,
-     "comp": "Ligue 2 · sam. 12/12"
     }
    ],
-   "to": "2026-12-22"
+   "to": "2026-12-23"
   },
   {
    "type": "video",
