@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23 18:25",
-  "source": "Passage du mercredi 23/12 au soir. Nouveau : réclamation du Red Star rejetée le 23/12, Clermont reçoit Le Mans samedi 9 janvier (fff.fr article 18032) ; heure laissée de côté car la FFF annonce 15h00 dans cet article mais des multiplex à 15h30 et 18h00 dans l'article 18023. Endoume – Lyon ven. 21h00 et Thaon – Marseille dim. 21h10 (fff.fr 18023), Concarneau – Paris SG sam. 21h00 à Guingamp (fff.fr 18033). Répartition des matchs entre multiplex et heures de 15h00 / 18h00 reprises du passage précédent (ouest-france.fr, eurofootnews.net). Les Ulis – Lorient dim. 15h00 au Moustoir (fclorient.bzh, repris du matin). Coupe de France, 32es : les 19 scores affichés relus et confirmés ce soir (psg.fr). Repris du matin sans nouvelle lecture : Ligue 1, 14e journée (psg.fr, kickfootball.fr, t-online.de) et programme de la 15e (ligue1.com articles 5979 et 6093, lfp.fr, parisfc.fr) ; Ligue Conférence, 6e journée du 17/12 (uefa.com, 112.ua, report.az) ; clubs de la région : Belval 2-7 Differdange et Echternach 0-4 Rodange (13/12, flf.lu), Patro Eisden 1-1 Virton (18/12, revirton.be, rtbf.be). Ligue des champions et Ligue Europa : dernière journée à plus de 7 jours, prochaine en janvier. Pas de match international (pas de trêve). Pas d'affiche : trêve hivernale. Omis : US Bassin de Longwy (dernier match le 6/12, prochain le 21/02/2027), Progrès Niederkorn (dernier match le 6/12, prochain le 7/02/2027) et FC Metz (dernier match le 12/12, prochain le 4/01).",
+  "updated": "2026-12-24 08:25",
+  "source": "Passage du jeudi 24/12 au matin. Relu ce matin : Ligue 1, 14e journée (psg.fr, maxifoot.fr) et programme de la 15e (ligue1.com article 5979, parisfc.fr) ; Virton 1-1 à Patro Eisden le 18/12 (infosports.dhnet.be, infosports.lavenir.net) ; Coupe de France, 16es (fff.fr article 18023, psg.fr) : la FFF ne donne l'heure nominative que pour Endoume – Lyon, Concarneau – Paris SG et Thaon – Marseille, les autres matchs sont donc affichés avec le jour seul (jours repris des passages précédents, ouest-france.fr). Repris du 23/12 sans nouvelle lecture : 32es de Coupe de France (psg.fr), Clermont – Le Mans (fff.fr article 18032), Les Ulis – Lorient (fclorient.bzh), Ligue Conférence, 6e journée du 17/12 (uefa.com, 112.ua, report.az). Ligue des champions et Ligue Europa : dernière journée à plus de 7 jours, prochaine en janvier. Pas de match international (pas de trêve). Pas d'affiche : trêve hivernale. Omis : FC Differdange 03 et FC Rodange 91 (derniers matchs le 13/12, plus de 10 jours), US Bassin de Longwy (dernier le 6/12, prochain le 21/02/2027), Progrès Niederkorn (dernier le 6/12, prochain le 7/02/2027), FC Metz (dernier le 12/12, prochain le 4/01).",
   "items": [
     {
       "type": "scores",
@@ -150,12 +150,12 @@
       "matches": [
         {"home": "Endoume", "away": "Lyon", "time": "ven. 21h00"},
         {"home": "Strasbourg", "away": "Le Havre", "time": "sam."},
-        {"home": "Brest", "away": "Rennes", "time": "sam. 18h00"},
-        {"home": "Lens", "away": "Auxerre", "time": "sam. 18h00"},
-        {"home": "Lille", "away": "Troyes", "time": "sam. 18h00"},
+        {"home": "Brest", "away": "Rennes", "time": "sam."},
+        {"home": "Lens", "away": "Auxerre", "time": "sam."},
+        {"home": "Lille", "away": "Troyes", "time": "sam."},
         {"home": "Concarneau", "away": "Paris SG", "time": "sam. 21h00"},
-        {"home": "Chambly", "away": "Monaco", "time": "dim. 15h00"},
-        {"home": "Bayonne", "away": "Nice", "time": "dim. 15h00"},
+        {"home": "Chambly", "away": "Monaco", "time": "dim."},
+        {"home": "Bayonne", "away": "Nice", "time": "dim."},
         {"home": "Thaon", "away": "Marseille", "time": "dim. 21h10", "hl": true}
       ],
       "note": "Aussi : Clermont – Le Mans samedi, Les Ulis – Lorient dimanche 15h00 au Moustoir",
@@ -165,18 +165,17 @@
       "type": "scores",
       "id": "region",
       "eyebrow": "Nos clubs de la région",
-      "title": "Les derniers résultats",
+      "title": "Le dernier résultat",
       "when": "Lorraine · Luxembourg · Belgique",
       "bg": "#0b2f8a",
       "accent": "#ffd400",
       "accentInk": "#0b1a3d",
       "duration": 16,
       "matches": [
-        {"home": "Belval", "away": "Differdange", "hs": 2, "as": 7, "hl": true, "comp": "Coupe de Luxembourg, 8es · dim. 13/12"},
-        {"home": "Echternach", "away": "Rodange", "hs": 0, "as": 4, "hl": true, "comp": "Coupe de Luxembourg, 8es · dim. 13/12"},
         {"home": "Patro Eisden", "away": "Virton", "hs": 1, "as": 1, "hl": true, "comp": "Challenger Pro League · ven. 18/12"}
       ],
-      "to": "2026-12-23"
+      "note": "Trêve hivernale : reprise en janvier et février selon les clubs",
+      "to": "2026-12-28"
     }
   ]
 }

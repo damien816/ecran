@@ -1,5 +1,5 @@
 {
- "version": "2026-12-23 18:24",
+ "version": "2026-12-24 08:25",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -428,17 +428,17 @@
     {
      "home": "Brest",
      "away": "Rennes",
-     "time": "sam. 18h00"
+     "time": "sam."
     },
     {
      "home": "Lens",
      "away": "Auxerre",
-     "time": "sam. 18h00"
+     "time": "sam."
     },
     {
      "home": "Lille",
      "away": "Troyes",
-     "time": "sam. 18h00"
+     "time": "sam."
     },
     {
      "home": "Concarneau",
@@ -448,12 +448,12 @@
     {
      "home": "Chambly",
      "away": "Monaco",
-     "time": "dim. 15h00"
+     "time": "dim."
     },
     {
      "home": "Bayonne",
      "away": "Nice",
-     "time": "dim. 15h00"
+     "time": "dim."
     },
     {
      "home": "Thaon",
@@ -469,29 +469,13 @@
    "type": "scores",
    "id": "region",
    "eyebrow": "Nos clubs de la région",
-   "title": "Les derniers résultats",
+   "title": "Le dernier résultat",
    "when": "Lorraine · Luxembourg · Belgique",
    "bg": "#0b2f8a",
    "accent": "#ffd400",
    "accentInk": "#0b1a3d",
    "duration": 16,
    "matches": [
-    {
-     "home": "Belval",
-     "away": "Differdange",
-     "hs": 2,
-     "as": 7,
-     "hl": true,
-     "comp": "Coupe de Luxembourg, 8es · dim. 13/12"
-    },
-    {
-     "home": "Echternach",
-     "away": "Rodange",
-     "hs": 0,
-     "as": 4,
-     "hl": true,
-     "comp": "Coupe de Luxembourg, 8es · dim. 13/12"
-    },
     {
      "home": "Patro Eisden",
      "away": "Virton",
@@ -501,7 +485,8 @@
      "comp": "Challenger Pro League · ven. 18/12"
     }
    ],
-   "to": "2026-12-23"
+   "note": "Trêve hivernale : reprise en janvier et février selon les clubs",
+   "to": "2026-12-28"
   },
   {
    "type": "video",
