@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24 08:25",
-  "source": "Passage du jeudi 24/12 au matin. Relu ce matin : Ligue 1, 14e journée (psg.fr, maxifoot.fr) et programme de la 15e (ligue1.com article 5979, parisfc.fr) ; Virton 1-1 à Patro Eisden le 18/12 (infosports.dhnet.be, infosports.lavenir.net) ; Coupe de France, 16es (fff.fr article 18023, psg.fr) : la FFF ne donne l'heure nominative que pour Endoume – Lyon, Concarneau – Paris SG et Thaon – Marseille, les autres matchs sont donc affichés avec le jour seul (jours repris des passages précédents, ouest-france.fr). Repris du 23/12 sans nouvelle lecture : 32es de Coupe de France (psg.fr), Clermont – Le Mans (fff.fr article 18032), Les Ulis – Lorient (fclorient.bzh), Ligue Conférence, 6e journée du 17/12 (uefa.com, 112.ua, report.az). Ligue des champions et Ligue Europa : dernière journée à plus de 7 jours, prochaine en janvier. Pas de match international (pas de trêve). Pas d'affiche : trêve hivernale. Omis : FC Differdange 03 et FC Rodange 91 (derniers matchs le 13/12, plus de 10 jours), US Bassin de Longwy (dernier le 6/12, prochain le 21/02/2027), Progrès Niederkorn (dernier le 6/12, prochain le 7/02/2027), FC Metz (dernier le 12/12, prochain le 4/01).",
+  "updated": "2026-12-24 18:25",
+  "source": "Passage du jeudi 24/12 au soir. Coupe de France, 16es : programme télé de la FFF (fff.fr article 18023), Clermont qualifié (fff.fr article 18032), heures de 18h confirmées par rclens.fr, losc.fr et sb29.bzh ; Clermont – Le Mans et Strasbourg – Le Havre affichés au jour seul (deux articles FFF divergent entre 15h00 et 15h30). 32es : scores relus sur psg.fr et envertetcontretous.fr ; Lens jouait à Reipertswiller (rclens.fr). Ligue 1, 15e journée : ligue1.com article 5979 et parisfc.fr. Virton 1-1 à Patro Eisden le 18/12 (infosports.dhnet.be). Repris sans nouvelle lecture : Ligue 1, 14e journée, et Ligue Conférence du 17/12. Ligue des champions et Ligue Europa : dernière journée à plus de 7 jours, prochaine en janvier. Pas de match international. Pas d'affiche : trêve hivernale. Omis : FC Metz (Metz – Nancy le 4/01, à plus de 10 jours ce soir), FC Differdange 03 et FC Rodange 91 (derniers matchs le 13/12), US Bassin de Longwy et Progrès Niederkorn (pas de match à 10 jours près).",
   "items": [
     {
       "type": "scores",
@@ -86,7 +86,7 @@
       "matches": [
         {"home": "Castanet", "away": "Marseille", "hs": 0, "as": 5},
         {"home": "Lyon", "away": "Nancy", "hs": 2, "as": 2, "pen": "tab 4-1", "hl": true},
-        {"home": "Lens", "away": "Reipertswiller", "hs": 2, "as": 0},
+        {"home": "Reipertswiller", "away": "Lens", "hs": 0, "as": 2},
         {"home": "Valenciennes", "away": "Lille", "hs": 1, "as": 3},
         {"home": "Riviera FC", "away": "Monaco", "hs": 0, "as": 6},
         {"home": "Sablé", "away": "Rennes", "hs": 0, "as": 6},
@@ -150,12 +150,12 @@
       "matches": [
         {"home": "Endoume", "away": "Lyon", "time": "ven. 21h00"},
         {"home": "Strasbourg", "away": "Le Havre", "time": "sam."},
-        {"home": "Brest", "away": "Rennes", "time": "sam."},
-        {"home": "Lens", "away": "Auxerre", "time": "sam."},
-        {"home": "Lille", "away": "Troyes", "time": "sam."},
+        {"home": "Brest", "away": "Rennes", "time": "sam. 18h00"},
+        {"home": "Lens", "away": "Auxerre", "time": "sam. 18h00"},
+        {"home": "Lille", "away": "Troyes", "time": "sam. 18h00"},
         {"home": "Concarneau", "away": "Paris SG", "time": "sam. 21h00"},
-        {"home": "Chambly", "away": "Monaco", "time": "dim."},
-        {"home": "Bayonne", "away": "Nice", "time": "dim."},
+        {"home": "Chambly", "away": "Monaco", "time": "dim. 15h00"},
+        {"home": "Bayonne", "away": "Nice", "time": "dim. 15h00"},
         {"home": "Thaon", "away": "Marseille", "time": "dim. 21h10", "hl": true}
       ],
       "note": "Aussi : Clermont – Le Mans samedi, Les Ulis – Lorient dimanche 15h00 au Moustoir",

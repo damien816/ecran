@@ -1,5 +1,5 @@
 {
- "version": "2026-12-24 08:25",
+ "version": "2026-12-24 18:25",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -246,10 +246,10 @@
      "hl": true
     },
     {
-     "home": "Lens",
-     "away": "Reipertswiller",
-     "hs": 2,
-     "as": 0
+     "home": "Reipertswiller",
+     "away": "Lens",
+     "hs": 0,
+     "as": 2
     },
     {
      "home": "Valenciennes",
@@ -428,17 +428,17 @@
     {
      "home": "Brest",
      "away": "Rennes",
-     "time": "sam."
+     "time": "sam. 18h00"
     },
     {
      "home": "Lens",
      "away": "Auxerre",
-     "time": "sam."
+     "time": "sam. 18h00"
     },
     {
      "home": "Lille",
      "away": "Troyes",
-     "time": "sam."
+     "time": "sam. 18h00"
     },
     {
      "home": "Concarneau",
@@ -448,12 +448,12 @@
     {
      "home": "Chambly",
      "away": "Monaco",
-     "time": "dim."
+     "time": "dim. 15h00"
     },
     {
      "home": "Bayonne",
      "away": "Nice",
-     "time": "dim."
+     "time": "dim. 15h00"
     },
     {
      "home": "Thaon",
@@ -732,10 +732,10 @@
      "hl": true
     },
     {
-     "home": "Lens",
-     "away": "Reipertswiller",
-     "hs": 2,
-     "as": 0
+     "home": "Reipertswiller",
+     "away": "Lens",
+     "hs": 0,
+     "as": 2
     },
     {
      "home": "Valenciennes",
