@@ -1,31 +1,7 @@
 {
-  "updated": "2026-12-24 18:25",
-  "source": "Passage du jeudi 24/12 au soir. Coupe de France, 16es : programme télé de la FFF (fff.fr article 18023), Clermont qualifié (fff.fr article 18032), heures de 18h confirmées par rclens.fr, losc.fr et sb29.bzh ; Clermont – Le Mans et Strasbourg – Le Havre affichés au jour seul (deux articles FFF divergent entre 15h00 et 15h30). 32es : scores relus sur psg.fr et envertetcontretous.fr ; Lens jouait à Reipertswiller (rclens.fr). Ligue 1, 15e journée : ligue1.com article 5979 et parisfc.fr. Virton 1-1 à Patro Eisden le 18/12 (infosports.dhnet.be). Repris sans nouvelle lecture : Ligue 1, 14e journée, et Ligue Conférence du 17/12. Ligue des champions et Ligue Europa : dernière journée à plus de 7 jours, prochaine en janvier. Pas de match international. Pas d'affiche : trêve hivernale. Omis : FC Metz (Metz – Nancy le 4/01, à plus de 10 jours ce soir), FC Differdange 03 et FC Rodange 91 (derniers matchs le 13/12), US Bassin de Longwy et Progrès Niederkorn (pas de match à 10 jours près).",
+  "updated": "2026-12-25 08:24",
+  "source": "Passage du vendredi 25/12 au matin. Coupe de France, 16es : Strasbourg – Le Havre samedi 15h00 (fiche match du club, rcstrasbourgalsace.fr) ; Clermont – Le Mans confirmé, recours du Red Star rejeté par la FFF (Ouest-France, ICI, France 3) ; autres affiches concordantes avec Ouest-France. Ligue 1, 14e journée : les 9 scores relus sur plusieurs sites de presse concordants. Metz – Nancy le lundi 4/01 à 20h45 (billetterie officielle FC Metz, L'essentiel). Virton 1-1 à Patro Eisden le 18/12. Repris sans nouvelle lecture : 32es de finale et programme de la 15e journée de Ligue 1. Coupes d'Europe : aucune journée à 7 jours près (Ligue Conférence du 17/12 retirée). Pas de match international. Pas d'affiche : trêve hivernale. Omis : FC Differdange 03, Progrès Niederkorn et FC Rodange 91 (aucun match à 10 jours près), US Bassin de Longwy (dernier match le 6/12, prochain le 21/02), dernier résultat du FC Metz (12/12, plus de 10 jours).",
   "items": [
-    {
-      "type": "scores",
-      "id": "lc-res-17",
-      "eyebrow": "Ligue Conférence",
-      "title": "Les résultats",
-      "when": "6e journée · jeudi 17 décembre",
-      "bg": "#06281f",
-      "accent": "#3ee08f",
-      "accentInk": "#06281f",
-      "duration": 16,
-      "matches": [
-        {"home": "Monaco", "away": "Lincoln Red Imps", "hs": 6, "as": 0, "hl": true},
-        {"home": "Panathinaïkos", "away": "Brighton", "hs": 1, "as": 1},
-        {"home": "Ajax", "away": "Getafe", "hs": 1, "as": 2},
-        {"home": "Atalanta", "away": "Mjällby", "hs": 4, "as": 0},
-        {"home": "La Gantoise", "away": "Brann", "hs": 2, "as": 0},
-        {"home": "Lugano", "away": "Saint-Trond", "hs": 2, "as": 0},
-        {"home": "Kauno Žalgiris", "away": "Fribourg", "hs": 0, "as": 3},
-        {"home": "Étoile rouge", "away": "Trabzonspor", "hs": 2, "as": 1},
-        {"home": "Craiova", "away": "Copenhague", "hs": 0, "as": 3}
-      ],
-      "note": "Monaco termine 1er de la phase de ligue et file directement en 8es de finale",
-      "to": "2026-12-24"
-    },
     {
       "type": "scores",
       "id": "l1-res",
@@ -149,7 +125,7 @@
       "duration": 16,
       "matches": [
         {"home": "Endoume", "away": "Lyon", "time": "ven. 21h00"},
-        {"home": "Strasbourg", "away": "Le Havre", "time": "sam."},
+        {"home": "Strasbourg", "away": "Le Havre", "time": "sam. 15h00"},
         {"home": "Brest", "away": "Rennes", "time": "sam. 18h00"},
         {"home": "Lens", "away": "Auxerre", "time": "sam. 18h00"},
         {"home": "Lille", "away": "Troyes", "time": "sam. 18h00"},
@@ -165,14 +141,15 @@
       "type": "scores",
       "id": "region",
       "eyebrow": "Nos clubs de la région",
-      "title": "Le dernier résultat",
+      "title": "Résultat et programme",
       "when": "Lorraine · Luxembourg · Belgique",
       "bg": "#0b2f8a",
       "accent": "#ffd400",
       "accentInk": "#0b1a3d",
       "duration": 16,
       "matches": [
-        {"home": "Patro Eisden", "away": "Virton", "hs": 1, "as": 1, "hl": true, "comp": "Challenger Pro League · ven. 18/12"}
+        {"home": "Patro Eisden", "away": "Virton", "hs": 1, "as": 1, "hl": true, "comp": "Challenger Pro League · ven. 18/12"},
+        {"home": "Metz", "away": "Nancy", "time": "lun. 20h45", "hl": true, "comp": "Ligue 2 · lun. 4/01"}
       ],
       "note": "Trêve hivernale : reprise en janvier et février selon les clubs",
       "to": "2026-12-28"

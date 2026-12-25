@@ -1,5 +1,5 @@
 {
- "version": "2026-12-24 18:25",
+ "version": "2026-12-25 08:25",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -14,73 +14,416 @@
  "items": [
   {
    "type": "scores",
-   "id": "lc-res-17",
-   "eyebrow": "Ligue Conférence",
-   "title": "Les résultats",
-   "when": "6e journée · jeudi 17 décembre",
-   "bg": "#06281f",
-   "accent": "#3ee08f",
-   "accentInk": "#06281f",
+   "id": "l1-res",
+   "eyebrow": "Ligue 1",
+   "title": "Les derniers résultats",
+   "when": "14e journée · 11 au 13 décembre",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
    "duration": 16,
    "matches": [
     {
-     "home": "Monaco",
-     "away": "Lincoln Red Imps",
-     "hs": 6,
-     "as": 0,
-     "hl": true
-    },
-    {
-     "home": "Panathinaïkos",
-     "away": "Brighton",
+     "home": "Auxerre",
+     "away": "Toulouse",
      "hs": 1,
      "as": 1
     },
     {
-     "home": "Ajax",
-     "away": "Getafe",
+     "home": "Paris SG",
+     "away": "Paris FC",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "Nice",
+     "away": "Lens",
      "hs": 1,
      "as": 2
     },
     {
-     "home": "Atalanta",
-     "away": "Mjällby",
-     "hs": 4,
+     "home": "Angers",
+     "away": "Strasbourg",
+     "hs": 1,
      "as": 0
     },
     {
-     "home": "La Gantoise",
-     "away": "Brann",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "home": "Lugano",
-     "away": "Saint-Trond",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "home": "Kauno Žalgiris",
-     "away": "Fribourg",
+     "home": "Brest",
+     "away": "Troyes",
      "hs": 0,
-     "as": 3
-    },
-    {
-     "home": "Étoile rouge",
-     "away": "Trabzonspor",
-     "hs": 2,
      "as": 1
     },
     {
-     "home": "Craiova",
-     "away": "Copenhague",
+     "home": "Le Havre",
+     "away": "Le Mans",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "Lorient",
+     "away": "Lille",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "Rennes",
+     "away": "Monaco",
+     "hs": 4,
+     "as": 2
+    },
+    {
+     "home": "Lyon",
+     "away": "Marseille",
+     "hs": 1,
+     "as": 2
+    }
+   ],
+   "to": "2027-01-03"
+  },
+  {
+   "type": "scores",
+   "id": "l1-prog",
+   "eyebrow": "Ligue 1",
+   "title": "Le programme",
+   "when": "15e journée · 2 et 3 janvier",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Brest",
+     "away": "Marseille",
+     "time": "sam. 17h00"
+    },
+    {
+     "home": "Monaco",
+     "away": "Nice",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Troyes",
+     "away": "Rennes",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Toulouse",
+     "away": "Angers",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Lorient",
+     "away": "Auxerre",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Le Mans",
+     "away": "Lyon",
+     "time": "dim. 15h00"
+    },
+    {
+     "home": "Lille",
+     "away": "Strasbourg",
+     "time": "dim. 17h15"
+    },
+    {
+     "home": "Paris FC",
+     "away": "Le Havre",
+     "time": "dim. 17h15"
+    },
+    {
+     "home": "Lens",
+     "away": "Paris SG",
+     "time": "dim. 20h45"
+    }
+   ],
+   "note": "Reprise après la trêve hivernale",
+   "to": "2027-01-03"
+  },
+  {
+   "type": "video",
+   "id": "nike-rip-the-script",
+   "brand": "Nike",
+   "src": "media/nike-rip-the-script-trailer.mp4",
+   "source": "Nike « Rip the Script », bande-annonce 16:9, about.nike.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26",
+   "duration": 63,
+   "codec": "avc1.640029"
+  },
+  {
+   "type": "scores",
+   "id": "cdf-res-dim",
+   "eyebrow": "Coupe de France",
+   "title": "Les résultats",
+   "when": "32es de finale · dimanche 20 décembre",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Castanet",
+     "away": "Marseille",
      "hs": 0,
+     "as": 5
+    },
+    {
+     "home": "Lyon",
+     "away": "Nancy",
+     "hs": 2,
+     "as": 2,
+     "pen": "tab 4-1",
+     "hl": true
+    },
+    {
+     "home": "Reipertswiller",
+     "away": "Lens",
+     "hs": 0,
+     "as": 2
+    },
+    {
+     "home": "Valenciennes",
+     "away": "Lille",
+     "hs": 1,
+     "as": 3
+    },
+    {
+     "home": "Riviera FC",
+     "away": "Monaco",
+     "hs": 0,
+     "as": 6
+    },
+    {
+     "home": "Sablé",
+     "away": "Rennes",
+     "hs": 0,
+     "as": 6
+    },
+    {
+     "home": "Paris FC",
+     "away": "Sochaux",
+     "hs": 2,
      "as": 3
     }
    ],
-   "note": "Monaco termine 1er de la phase de ligue et file directement en 8es de finale",
-   "to": "2026-12-24"
+   "note": "Lyon qualifié aux tirs au but face à Nancy · Paris FC éliminé par Sochaux",
+   "to": "2026-12-27"
+  },
+  {
+   "type": "scores",
+   "id": "cdf-res-sam",
+   "eyebrow": "Coupe de France",
+   "title": "Les résultats",
+   "when": "32es de finale · samedi 19 décembre",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Milizac",
+     "away": "Paris SG",
+     "hs": 0,
+     "as": 6
+    },
+    {
+     "home": "Thaon",
+     "away": "Quevilly-Rouen",
+     "hs": 2,
+     "as": 1,
+     "hl": true
+    },
+    {
+     "home": "Chambly",
+     "away": "Épinal",
+     "hs": 4,
+     "as": 0,
+     "hl": true
+    },
+    {
+     "home": "Lannion",
+     "away": "Le Mans",
+     "hs": 0,
+     "as": 2
+    },
+    {
+     "home": "Cosne",
+     "away": "Auxerre",
+     "hs": 0,
+     "as": 0,
+     "pen": "tab 4-5"
+    },
+    {
+     "home": "St-Paul-en-Jarez",
+     "away": "Troyes",
+     "hs": 0,
+     "as": 7
+    },
+    {
+     "home": "Châteaubriant",
+     "away": "Brest",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "home": "Racing CF",
+     "away": "Le Havre",
+     "hs": 1,
+     "as": 2
+    }
+   ],
+   "note": "Thaon qualifié, Épinal éliminé · Auxerre qualifié aux tirs au but",
+   "to": "2026-12-26"
+  },
+  {
+   "type": "video",
+   "id": "adidas-predator-f50",
+   "brand": "adidas",
+   "src": "media/adidas-predator-vs-f50-30s.mp4",
+   "source": "adidas « Predator vs F50 / Choose a Side », 30 s 16:9 sans sous-titres, news.adidas.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26",
+   "duration": 33,
+   "codec": "avc1.640029"
+  },
+  {
+   "type": "scores",
+   "id": "cdf-res-ven",
+   "eyebrow": "Coupe de France",
+   "title": "Les résultats",
+   "when": "32es de finale · vendredi 18 décembre",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Nice",
+     "away": "Toulouse",
+     "hs": 3,
+     "as": 1
+    },
+    {
+     "home": "Oberlauterbach",
+     "away": "Strasbourg",
+     "hs": 0,
+     "as": 8
+    },
+    {
+     "home": "Stade Bordelais",
+     "away": "Lorient",
+     "hs": 1,
+     "as": 5
+    },
+    {
+     "home": "Bayonne",
+     "away": "Angers",
+     "hs": 3,
+     "as": 0
+    }
+   ],
+   "note": "Toulouse et Angers éliminés",
+   "to": "2026-12-25"
+  },
+  {
+   "type": "scores",
+   "id": "cdf-prog-16",
+   "eyebrow": "Coupe de France",
+   "title": "Le programme",
+   "when": "16es de finale · 8 au 10 janvier",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Endoume",
+     "away": "Lyon",
+     "time": "ven. 21h00"
+    },
+    {
+     "home": "Strasbourg",
+     "away": "Le Havre",
+     "time": "sam. 15h00"
+    },
+    {
+     "home": "Brest",
+     "away": "Rennes",
+     "time": "sam. 18h00"
+    },
+    {
+     "home": "Lens",
+     "away": "Auxerre",
+     "time": "sam. 18h00"
+    },
+    {
+     "home": "Lille",
+     "away": "Troyes",
+     "time": "sam. 18h00"
+    },
+    {
+     "home": "Concarneau",
+     "away": "Paris SG",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Chambly",
+     "away": "Monaco",
+     "time": "dim. 15h00"
+    },
+    {
+     "home": "Bayonne",
+     "away": "Nice",
+     "time": "dim. 15h00"
+    },
+    {
+     "home": "Thaon",
+     "away": "Marseille",
+     "time": "dim. 21h10",
+     "hl": true
+    }
+   ],
+   "note": "Aussi : Clermont – Le Mans samedi, Les Ulis – Lorient dimanche 15h00 au Moustoir",
+   "to": "2026-12-27"
+  },
+  {
+   "type": "video",
+   "id": "puma-portugal",
+   "brand": "Puma",
+   "src": "media/puma-portugal-por-amor-60s.mp4",
+   "source": "Puma « Por Amor à Camisola » (Portugal), 60 s 16:9, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26",
+   "duration": 63,
+   "codec": "avc1.640029"
+  },
+  {
+   "type": "scores",
+   "id": "region",
+   "eyebrow": "Nos clubs de la région",
+   "title": "Résultat et programme",
+   "when": "Lorraine · Luxembourg · Belgique",
+   "bg": "#0b2f8a",
+   "accent": "#ffd400",
+   "accentInk": "#0b1a3d",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Patro Eisden",
+     "away": "Virton",
+     "hs": 1,
+     "as": 1,
+     "hl": true,
+     "comp": "Challenger Pro League · ven. 18/12"
+    },
+    {
+     "home": "Metz",
+     "away": "Nancy",
+     "time": "lun. 20h45",
+     "hl": true,
+     "comp": "Ligue 2 · lun. 4/01"
+    }
+   ],
+   "note": "Trêve hivernale : reprise en janvier et février selon les clubs",
+   "to": "2026-12-28"
   },
   {
    "type": "scores",
@@ -152,13 +495,13 @@
   },
   {
    "type": "video",
-   "id": "nike-rip-the-script",
-   "brand": "Nike",
-   "src": "media/nike-rip-the-script-trailer.mp4",
-   "source": "Nike « Rip the Script », bande-annonce 16:9, about.nike.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "id": "its-engages-foot",
+   "brand": "Intersport",
+   "src": "media/intersport-engages-foot-15s.mp4",
+   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
    "from": "2026-11-26",
-   "duration": 63,
-   "codec": "avc1.640029"
+   "duration": 18,
+   "codec": "avc1.4d0029"
   },
   {
    "type": "scores",
@@ -281,12 +624,12 @@
   },
   {
    "type": "video",
-   "id": "adidas-predator-f50",
-   "brand": "adidas",
-   "src": "media/adidas-predator-vs-f50-30s.mp4",
-   "source": "adidas « Predator vs F50 / Choose a Side », 30 s 16:9 sans sous-titres, news.adidas.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "id": "puma-be-the-future",
+   "brand": "Puma",
+   "src": "media/puma-be-the-future.mp4",
+   "source": "Puma « Be the Future », film vertical recadré 16:9 sur fond flou, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
    "from": "2026-11-26",
-   "duration": 33,
+   "duration": 69,
    "codec": "avc1.640029"
   },
   {
@@ -393,377 +736,6 @@
    ],
    "note": "Toulouse et Angers éliminés",
    "to": "2026-12-25"
-  },
-  {
-   "type": "video",
-   "id": "puma-portugal",
-   "brand": "Puma",
-   "src": "media/puma-portugal-por-amor-60s.mp4",
-   "source": "Puma « Por Amor à Camisola » (Portugal), 60 s 16:9, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26",
-   "duration": 63,
-   "codec": "avc1.640029"
-  },
-  {
-   "type": "scores",
-   "id": "cdf-prog-16",
-   "eyebrow": "Coupe de France",
-   "title": "Le programme",
-   "when": "16es de finale · 8 au 10 janvier",
-   "bg": "#101a2c",
-   "accent": "#ffd400",
-   "accentInk": "#101a2c",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Endoume",
-     "away": "Lyon",
-     "time": "ven. 21h00"
-    },
-    {
-     "home": "Strasbourg",
-     "away": "Le Havre",
-     "time": "sam."
-    },
-    {
-     "home": "Brest",
-     "away": "Rennes",
-     "time": "sam. 18h00"
-    },
-    {
-     "home": "Lens",
-     "away": "Auxerre",
-     "time": "sam. 18h00"
-    },
-    {
-     "home": "Lille",
-     "away": "Troyes",
-     "time": "sam. 18h00"
-    },
-    {
-     "home": "Concarneau",
-     "away": "Paris SG",
-     "time": "sam. 21h00"
-    },
-    {
-     "home": "Chambly",
-     "away": "Monaco",
-     "time": "dim. 15h00"
-    },
-    {
-     "home": "Bayonne",
-     "away": "Nice",
-     "time": "dim. 15h00"
-    },
-    {
-     "home": "Thaon",
-     "away": "Marseille",
-     "time": "dim. 21h10",
-     "hl": true
-    }
-   ],
-   "note": "Aussi : Clermont – Le Mans samedi, Les Ulis – Lorient dimanche 15h00 au Moustoir",
-   "to": "2026-12-27"
-  },
-  {
-   "type": "scores",
-   "id": "region",
-   "eyebrow": "Nos clubs de la région",
-   "title": "Le dernier résultat",
-   "when": "Lorraine · Luxembourg · Belgique",
-   "bg": "#0b2f8a",
-   "accent": "#ffd400",
-   "accentInk": "#0b1a3d",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Patro Eisden",
-     "away": "Virton",
-     "hs": 1,
-     "as": 1,
-     "hl": true,
-     "comp": "Challenger Pro League · ven. 18/12"
-    }
-   ],
-   "note": "Trêve hivernale : reprise en janvier et février selon les clubs",
-   "to": "2026-12-28"
-  },
-  {
-   "type": "video",
-   "id": "its-engages-foot",
-   "brand": "Intersport",
-   "src": "media/intersport-engages-foot-15s.mp4",
-   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
-   "from": "2026-11-26",
-   "duration": 18,
-   "codec": "avc1.4d0029"
-  },
-  {
-   "type": "scores",
-   "id": "lc-res-17",
-   "eyebrow": "Ligue Conférence",
-   "title": "Les résultats",
-   "when": "6e journée · jeudi 17 décembre",
-   "bg": "#06281f",
-   "accent": "#3ee08f",
-   "accentInk": "#06281f",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Monaco",
-     "away": "Lincoln Red Imps",
-     "hs": 6,
-     "as": 0,
-     "hl": true
-    },
-    {
-     "home": "Panathinaïkos",
-     "away": "Brighton",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "home": "Ajax",
-     "away": "Getafe",
-     "hs": 1,
-     "as": 2
-    },
-    {
-     "home": "Atalanta",
-     "away": "Mjällby",
-     "hs": 4,
-     "as": 0
-    },
-    {
-     "home": "La Gantoise",
-     "away": "Brann",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "home": "Lugano",
-     "away": "Saint-Trond",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "home": "Kauno Žalgiris",
-     "away": "Fribourg",
-     "hs": 0,
-     "as": 3
-    },
-    {
-     "home": "Étoile rouge",
-     "away": "Trabzonspor",
-     "hs": 2,
-     "as": 1
-    },
-    {
-     "home": "Craiova",
-     "away": "Copenhague",
-     "hs": 0,
-     "as": 3
-    }
-   ],
-   "note": "Monaco termine 1er de la phase de ligue et file directement en 8es de finale",
-   "to": "2026-12-24"
-  },
-  {
-   "type": "scores",
-   "id": "l1-res",
-   "eyebrow": "Ligue 1",
-   "title": "Les derniers résultats",
-   "when": "14e journée · 11 au 13 décembre",
-   "bg": "#101a2c",
-   "accent": "#ffd400",
-   "accentInk": "#101a2c",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Auxerre",
-     "away": "Toulouse",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "home": "Paris SG",
-     "away": "Paris FC",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "home": "Nice",
-     "away": "Lens",
-     "hs": 1,
-     "as": 2
-    },
-    {
-     "home": "Angers",
-     "away": "Strasbourg",
-     "hs": 1,
-     "as": 0
-    },
-    {
-     "home": "Brest",
-     "away": "Troyes",
-     "hs": 0,
-     "as": 1
-    },
-    {
-     "home": "Le Havre",
-     "away": "Le Mans",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "home": "Lorient",
-     "away": "Lille",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "home": "Rennes",
-     "away": "Monaco",
-     "hs": 4,
-     "as": 2
-    },
-    {
-     "home": "Lyon",
-     "away": "Marseille",
-     "hs": 1,
-     "as": 2
-    }
-   ],
-   "to": "2027-01-03"
-  },
-  {
-   "type": "video",
-   "id": "puma-be-the-future",
-   "brand": "Puma",
-   "src": "media/puma-be-the-future.mp4",
-   "source": "Puma « Be the Future », film vertical recadré 16:9 sur fond flou, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26",
-   "duration": 69,
-   "codec": "avc1.640029"
-  },
-  {
-   "type": "scores",
-   "id": "l1-prog",
-   "eyebrow": "Ligue 1",
-   "title": "Le programme",
-   "when": "15e journée · 2 et 3 janvier",
-   "bg": "#101a2c",
-   "accent": "#ffd400",
-   "accentInk": "#101a2c",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Brest",
-     "away": "Marseille",
-     "time": "sam. 17h00"
-    },
-    {
-     "home": "Monaco",
-     "away": "Nice",
-     "time": "sam. 21h00"
-    },
-    {
-     "home": "Troyes",
-     "away": "Rennes",
-     "time": "sam. 21h00"
-    },
-    {
-     "home": "Toulouse",
-     "away": "Angers",
-     "time": "sam. 21h00"
-    },
-    {
-     "home": "Lorient",
-     "away": "Auxerre",
-     "time": "sam. 21h00"
-    },
-    {
-     "home": "Le Mans",
-     "away": "Lyon",
-     "time": "dim. 15h00"
-    },
-    {
-     "home": "Lille",
-     "away": "Strasbourg",
-     "time": "dim. 17h15"
-    },
-    {
-     "home": "Paris FC",
-     "away": "Le Havre",
-     "time": "dim. 17h15"
-    },
-    {
-     "home": "Lens",
-     "away": "Paris SG",
-     "time": "dim. 20h45"
-    }
-   ],
-   "note": "Reprise après la trêve hivernale",
-   "to": "2027-01-03"
-  },
-  {
-   "type": "scores",
-   "id": "cdf-res-dim",
-   "eyebrow": "Coupe de France",
-   "title": "Les résultats",
-   "when": "32es de finale · dimanche 20 décembre",
-   "bg": "#101a2c",
-   "accent": "#ffd400",
-   "accentInk": "#101a2c",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Castanet",
-     "away": "Marseille",
-     "hs": 0,
-     "as": 5
-    },
-    {
-     "home": "Lyon",
-     "away": "Nancy",
-     "hs": 2,
-     "as": 2,
-     "pen": "tab 4-1",
-     "hl": true
-    },
-    {
-     "home": "Reipertswiller",
-     "away": "Lens",
-     "hs": 0,
-     "as": 2
-    },
-    {
-     "home": "Valenciennes",
-     "away": "Lille",
-     "hs": 1,
-     "as": 3
-    },
-    {
-     "home": "Riviera FC",
-     "away": "Monaco",
-     "hs": 0,
-     "as": 6
-    },
-    {
-     "home": "Sablé",
-     "away": "Rennes",
-     "hs": 0,
-     "as": 6
-    },
-    {
-     "home": "Paris FC",
-     "away": "Sochaux",
-     "hs": 2,
-     "as": 3
-    }
-   ],
-   "note": "Lyon qualifié aux tirs au but face à Nancy · Paris FC éliminé par Sochaux",
-   "to": "2026-12-27"
   },
   {
    "type": "video",
