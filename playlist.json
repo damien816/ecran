@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25 08:25",
+ "version": "2026-12-25 18:26",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -400,7 +400,7 @@
    "id": "region",
    "eyebrow": "Nos clubs de la région",
    "title": "Résultat et programme",
-   "when": "Lorraine · Luxembourg · Belgique",
+   "when": "Lorraine · Belgique",
    "bg": "#0b2f8a",
    "accent": "#ffd400",
    "accentInk": "#0b1a3d",

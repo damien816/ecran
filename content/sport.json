@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25 08:24",
-  "source": "Passage du vendredi 25/12 au matin. Coupe de France, 16es : Strasbourg – Le Havre samedi 15h00 (fiche match du club, rcstrasbourgalsace.fr) ; Clermont – Le Mans confirmé, recours du Red Star rejeté par la FFF (Ouest-France, ICI, France 3) ; autres affiches concordantes avec Ouest-France. Ligue 1, 14e journée : les 9 scores relus sur plusieurs sites de presse concordants. Metz – Nancy le lundi 4/01 à 20h45 (billetterie officielle FC Metz, L'essentiel). Virton 1-1 à Patro Eisden le 18/12. Repris sans nouvelle lecture : 32es de finale et programme de la 15e journée de Ligue 1. Coupes d'Europe : aucune journée à 7 jours près (Ligue Conférence du 17/12 retirée). Pas de match international. Pas d'affiche : trêve hivernale. Omis : FC Differdange 03, Progrès Niederkorn et FC Rodange 91 (aucun match à 10 jours près), US Bassin de Longwy (dernier match le 6/12, prochain le 21/02), dernier résultat du FC Metz (12/12, plus de 10 jours).",
+  "updated": "2026-12-25 18:26",
+  "source": "Passage du vendredi 25/12 au soir. Aucun match joué depuis ce matin : mêmes slides, faits relus. Coupe de France, 32es : les 19 scores affichés confirmés sur fff.fr. 16es (8 au 10/01) : horaires confirmés par les sites officiels des clubs (psg.fr, sb29.bzh, aja.fr, losc.fr, asmonaco.com, ogcnice.com) ; Les Ulis – Lorient au Moustoir (foot01). Ligue 1, 14e journée : 9 scores concordants (psg.fr, Le Petit Lillois) ; 15e journée : programme LFP (ligue1.com), Paris FC – Le Havre déplacé au dimanche 17h15 (parisfc.fr). Metz – Nancy lundi 4/01 à 20h45 (L'essentiel, moselle.tv citant la LFP). Virton 1-1 à Patro Eisden le 18/12 (revirton.be). Coupes d'Europe : aucune journée à 7 jours près. Pas de match international. Pas d'affiche : trêve hivernale. Omis : FC Differdange 03, Progrès Niederkorn et FC Rodange 91 (aucun match trouvé à 10 jours près), US Bassin de Longwy (aucune information récente lisible, site FFF inaccessible), dernier résultat du FC Metz (12/12, plus de 10 jours).",
   "items": [
     {
       "type": "scores",
@@ -142,7 +142,7 @@
       "id": "region",
       "eyebrow": "Nos clubs de la région",
       "title": "Résultat et programme",
-      "when": "Lorraine · Luxembourg · Belgique",
+      "when": "Lorraine · Belgique",
       "bg": "#0b2f8a",
       "accent": "#ffd400",
       "accentInk": "#0b1a3d",
