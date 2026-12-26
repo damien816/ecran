@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25 18:26",
+ "version": "2026-12-26 08:25",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -287,45 +287,6 @@
   },
   {
    "type": "scores",
-   "id": "cdf-res-ven",
-   "eyebrow": "Coupe de France",
-   "title": "Les résultats",
-   "when": "32es de finale · vendredi 18 décembre",
-   "bg": "#101a2c",
-   "accent": "#ffd400",
-   "accentInk": "#101a2c",
-   "duration": 16,
-   "matches": [
-    {
-     "home": "Nice",
-     "away": "Toulouse",
-     "hs": 3,
-     "as": 1
-    },
-    {
-     "home": "Oberlauterbach",
-     "away": "Strasbourg",
-     "hs": 0,
-     "as": 8
-    },
-    {
-     "home": "Stade Bordelais",
-     "away": "Lorient",
-     "hs": 1,
-     "as": 5
-    },
-    {
-     "home": "Bayonne",
-     "away": "Angers",
-     "hs": 3,
-     "as": 0
-    }
-   ],
-   "note": "Toulouse et Angers éliminés",
-   "to": "2026-12-25"
-  },
-  {
-   "type": "scores",
    "id": "cdf-prog-16",
    "eyebrow": "Coupe de France",
    "title": "Le programme",
@@ -343,7 +304,7 @@
     {
      "home": "Strasbourg",
      "away": "Le Havre",
-     "time": "sam. 15h00"
+     "time": "sam."
     },
     {
      "home": "Brest",
@@ -386,16 +347,6 @@
    "to": "2026-12-27"
   },
   {
-   "type": "video",
-   "id": "puma-portugal",
-   "brand": "Puma",
-   "src": "media/puma-portugal-por-amor-60s.mp4",
-   "source": "Puma « Por Amor à Camisola » (Portugal), 60 s 16:9, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26",
-   "duration": 63,
-   "codec": "avc1.640029"
-  },
-  {
    "type": "scores",
    "id": "region",
    "eyebrow": "Nos clubs de la région",
@@ -424,6 +375,16 @@
    ],
    "note": "Trêve hivernale : reprise en janvier et février selon les clubs",
    "to": "2026-12-28"
+  },
+  {
+   "type": "video",
+   "id": "puma-portugal",
+   "brand": "Puma",
+   "src": "media/puma-portugal-por-amor-60s.mp4",
+   "source": "Puma « Por Amor à Camisola » (Portugal), 60 s 16:9, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26",
+   "duration": 63,
+   "codec": "avc1.640029"
   },
   {
    "type": "scores",
@@ -494,16 +455,6 @@
    "to": "2027-01-03"
   },
   {
-   "type": "video",
-   "id": "its-engages-foot",
-   "brand": "Intersport",
-   "src": "media/intersport-engages-foot-15s.mp4",
-   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
-   "from": "2026-11-26",
-   "duration": 18,
-   "codec": "avc1.4d0029"
-  },
-  {
    "type": "scores",
    "id": "l1-prog",
    "eyebrow": "Ligue 1",
@@ -564,6 +515,16 @@
    "to": "2027-01-03"
   },
   {
+   "type": "video",
+   "id": "its-engages-foot",
+   "brand": "Intersport",
+   "src": "media/intersport-engages-foot-15s.mp4",
+   "source": "Interactiv – campagne TV « La rentrée chez Intersport » 2026",
+   "from": "2026-11-26",
+   "duration": 18,
+   "codec": "avc1.4d0029"
+  },
+  {
    "type": "scores",
    "id": "cdf-res-dim",
    "eyebrow": "Coupe de France",
@@ -621,16 +582,6 @@
    ],
    "note": "Lyon qualifié aux tirs au but face à Nancy · Paris FC éliminé par Sochaux",
    "to": "2026-12-27"
-  },
-  {
-   "type": "video",
-   "id": "puma-be-the-future",
-   "brand": "Puma",
-   "src": "media/puma-be-the-future.mp4",
-   "source": "Puma « Be the Future », film vertical recadré 16:9 sur fond flou, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
-   "from": "2026-11-26",
-   "duration": 69,
-   "codec": "avc1.640029"
   },
   {
    "type": "scores",
@@ -699,43 +650,105 @@
    "to": "2026-12-26"
   },
   {
+   "type": "video",
+   "id": "puma-be-the-future",
+   "brand": "Puma",
+   "src": "media/puma-be-the-future.mp4",
+   "source": "Puma « Be the Future », film vertical recadré 16:9 sur fond flou, mediahub.puma.com – espace presse de la marque (téléchargé le 26/11/2026) ; accord de diffusion en magasin demandé par Damien aux commerciaux",
+   "from": "2026-11-26",
+   "duration": 69,
+   "codec": "avc1.640029"
+  },
+  {
    "type": "scores",
-   "id": "cdf-res-ven",
+   "id": "cdf-prog-16",
    "eyebrow": "Coupe de France",
-   "title": "Les résultats",
-   "when": "32es de finale · vendredi 18 décembre",
+   "title": "Le programme",
+   "when": "16es de finale · 8 au 10 janvier",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
    "duration": 16,
    "matches": [
     {
-     "home": "Nice",
-     "away": "Toulouse",
-     "hs": 3,
-     "as": 1
+     "home": "Endoume",
+     "away": "Lyon",
+     "time": "ven. 21h00"
     },
     {
-     "home": "Oberlauterbach",
-     "away": "Strasbourg",
-     "hs": 0,
-     "as": 8
+     "home": "Strasbourg",
+     "away": "Le Havre",
+     "time": "sam."
     },
     {
-     "home": "Stade Bordelais",
-     "away": "Lorient",
-     "hs": 1,
-     "as": 5
+     "home": "Brest",
+     "away": "Rennes",
+     "time": "sam. 18h00"
+    },
+    {
+     "home": "Lens",
+     "away": "Auxerre",
+     "time": "sam. 18h00"
+    },
+    {
+     "home": "Lille",
+     "away": "Troyes",
+     "time": "sam. 18h00"
+    },
+    {
+     "home": "Concarneau",
+     "away": "Paris SG",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Chambly",
+     "away": "Monaco",
+     "time": "dim. 15h00"
     },
     {
      "home": "Bayonne",
-     "away": "Angers",
-     "hs": 3,
-     "as": 0
+     "away": "Nice",
+     "time": "dim. 15h00"
+    },
+    {
+     "home": "Thaon",
+     "away": "Marseille",
+     "time": "dim. 21h10",
+     "hl": true
     }
    ],
-   "note": "Toulouse et Angers éliminés",
-   "to": "2026-12-25"
+   "note": "Aussi : Clermont – Le Mans samedi, Les Ulis – Lorient dimanche 15h00 au Moustoir",
+   "to": "2026-12-27"
+  },
+  {
+   "type": "scores",
+   "id": "region",
+   "eyebrow": "Nos clubs de la région",
+   "title": "Résultat et programme",
+   "when": "Lorraine · Belgique",
+   "bg": "#0b2f8a",
+   "accent": "#ffd400",
+   "accentInk": "#0b1a3d",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Patro Eisden",
+     "away": "Virton",
+     "hs": 1,
+     "as": 1,
+     "hl": true,
+     "comp": "Challenger Pro League · ven. 18/12"
+    },
+    {
+     "home": "Metz",
+     "away": "Nancy",
+     "time": "lun. 20h45",
+     "hl": true,
+     "comp": "Ligue 2 · lun. 4/01"
+    }
+   ],
+   "note": "Trêve hivernale : reprise en janvier et février selon les clubs",
+   "to": "2026-12-28"
   },
   {
    "type": "video",

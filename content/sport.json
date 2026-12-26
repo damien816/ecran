@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25 18:26",
-  "source": "Passage du vendredi 25/12 au soir. Aucun match joué depuis ce matin : mêmes slides, faits relus. Coupe de France, 32es : les 19 scores affichés confirmés sur fff.fr. 16es (8 au 10/01) : horaires confirmés par les sites officiels des clubs (psg.fr, sb29.bzh, aja.fr, losc.fr, asmonaco.com, ogcnice.com) ; Les Ulis – Lorient au Moustoir (foot01). Ligue 1, 14e journée : 9 scores concordants (psg.fr, Le Petit Lillois) ; 15e journée : programme LFP (ligue1.com), Paris FC – Le Havre déplacé au dimanche 17h15 (parisfc.fr). Metz – Nancy lundi 4/01 à 20h45 (L'essentiel, moselle.tv citant la LFP). Virton 1-1 à Patro Eisden le 18/12 (revirton.be). Coupes d'Europe : aucune journée à 7 jours près. Pas de match international. Pas d'affiche : trêve hivernale. Omis : FC Differdange 03, Progrès Niederkorn et FC Rodange 91 (aucun match trouvé à 10 jours près), US Bassin de Longwy (aucune information récente lisible, site FFF inaccessible), dernier résultat du FC Metz (12/12, plus de 10 jours).",
+  "updated": "2026-12-26 08:25",
+  "source": "Passage du samedi 26/12 au matin. Aucun match joué depuis hier. Ligue 1, 14e journée : 9 scores revérifiés (lensois.com, foot-sur7) ; 15e journée : programme LFP, Paris FC – Le Havre le dimanche 17h15 (parisfc.fr). Coupe de France, 32es des 19 et 20/12 : 15 scores revérifiés (fff.fr, psg.fr, Ouest-France) ; les résultats du 18/12 ont plus de 7 jours. 16es : FFF, sites des clubs ; Les Ulis – Lorient au Moustoir (fclorient.bzh) ; Strasbourg – Le Havre sans heure (15h00 sur le site du club, multiplex à 15h30 selon la FFF). Virton 1-1 à Patro Eisden le 18/12 (revirton.be). Metz – Nancy lundi 4/01 à 20h45 (ligue1.com). Coupes d'Europe : aucune journée à 7 jours près. Pas de match international. Pas d'affiche : trêve hivernale. Omis : FC Differdange 03, Progrès Niederkorn et FC Rodange 91 (aucun match trouvé à 10 jours près), US Bassin de Longwy (dernier match le 6/12, prochain le 21/02 selon SportCorico), dernier résultat du FC Metz (12/12, plus de 10 jours).",
   "items": [
     {
       "type": "scores",
@@ -96,25 +96,6 @@
     },
     {
       "type": "scores",
-      "id": "cdf-res-ven",
-      "eyebrow": "Coupe de France",
-      "title": "Les résultats",
-      "when": "32es de finale · vendredi 18 décembre",
-      "bg": "#101a2c",
-      "accent": "#ffd400",
-      "accentInk": "#101a2c",
-      "duration": 16,
-      "matches": [
-        {"home": "Nice", "away": "Toulouse", "hs": 3, "as": 1},
-        {"home": "Oberlauterbach", "away": "Strasbourg", "hs": 0, "as": 8},
-        {"home": "Stade Bordelais", "away": "Lorient", "hs": 1, "as": 5},
-        {"home": "Bayonne", "away": "Angers", "hs": 3, "as": 0}
-      ],
-      "note": "Toulouse et Angers éliminés",
-      "to": "2026-12-25"
-    },
-    {
-      "type": "scores",
       "id": "cdf-prog-16",
       "eyebrow": "Coupe de France",
       "title": "Le programme",
@@ -125,7 +106,7 @@
       "duration": 16,
       "matches": [
         {"home": "Endoume", "away": "Lyon", "time": "ven. 21h00"},
-        {"home": "Strasbourg", "away": "Le Havre", "time": "sam. 15h00"},
+        {"home": "Strasbourg", "away": "Le Havre", "time": "sam."},
         {"home": "Brest", "away": "Rennes", "time": "sam. 18h00"},
         {"home": "Lens", "away": "Auxerre", "time": "sam. 18h00"},
         {"home": "Lille", "away": "Troyes", "time": "sam. 18h00"},
