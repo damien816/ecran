@@ -1,5 +1,5 @@
 {
- "version": "2026-12-26 18:29",
+ "version": "2026-12-28 08:25",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -152,128 +152,101 @@
   },
   {
    "type": "scores",
-   "id": "cdf-res-dim",
-   "eyebrow": "Coupe de France",
-   "title": "Les résultats",
-   "when": "32es de finale · dimanche 20 décembre",
-   "bg": "#101a2c",
+   "id": "region",
+   "eyebrow": "Nos clubs de la région",
+   "title": "Résultat et programme",
+   "when": "Lorraine · Belgique",
+   "bg": "#0b2f8a",
    "accent": "#ffd400",
-   "accentInk": "#101a2c",
+   "accentInk": "#0b1a3d",
    "duration": 16,
    "matches": [
     {
-     "home": "Castanet",
-     "away": "Marseille",
-     "hs": 0,
-     "as": 5
-    },
-    {
-     "home": "Lyon",
-     "away": "Nancy",
-     "hs": 2,
-     "as": 2,
-     "pen": "tab 4-1",
-     "hl": true
-    },
-    {
-     "home": "Reipertswiller",
-     "away": "Lens",
-     "hs": 0,
-     "as": 2
-    },
-    {
-     "home": "Valenciennes",
-     "away": "Lille",
+     "home": "Patro Eisden",
+     "away": "Virton",
      "hs": 1,
-     "as": 3
+     "as": 1,
+     "hl": true,
+     "comp": "Challenger Pro League · ven. 18/12"
     },
     {
-     "home": "Riviera FC",
-     "away": "Monaco",
-     "hs": 0,
-     "as": 6
-    },
-    {
-     "home": "Sablé",
-     "away": "Rennes",
-     "hs": 0,
-     "as": 6
-    },
-    {
-     "home": "Paris FC",
-     "away": "Sochaux",
-     "hs": 2,
-     "as": 3
+     "home": "Metz",
+     "away": "Nancy",
+     "time": "lun. 20h45",
+     "hl": true,
+     "comp": "Ligue 2 · lun. 4/01"
     }
    ],
-   "note": "Lyon qualifié aux tirs au but face à Nancy · Paris FC éliminé par Sochaux",
-   "to": "2026-12-27"
+   "note": "Trêve hivernale : reprise en janvier et février selon les clubs",
+   "to": "2026-12-28"
   },
   {
    "type": "scores",
-   "id": "cdf-res-sam",
-   "eyebrow": "Coupe de France",
-   "title": "Les résultats",
-   "when": "32es de finale · samedi 19 décembre",
+   "id": "l1-res",
+   "eyebrow": "Ligue 1",
+   "title": "Les derniers résultats",
+   "when": "14e journée · 11 au 13 décembre",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
    "duration": 16,
    "matches": [
     {
-     "home": "Milizac",
-     "away": "Paris SG",
-     "hs": 0,
-     "as": 6
+     "home": "Auxerre",
+     "away": "Toulouse",
+     "hs": 1,
+     "as": 1
     },
     {
-     "home": "Thaon",
-     "away": "Quevilly-Rouen",
+     "home": "Paris SG",
+     "away": "Paris FC",
      "hs": 2,
-     "as": 1,
-     "hl": true
+     "as": 0
     },
     {
-     "home": "Chambly",
-     "away": "Épinal",
-     "hs": 4,
-     "as": 0,
-     "hl": true
-    },
-    {
-     "home": "Lannion",
-     "away": "Le Mans",
-     "hs": 0,
+     "home": "Nice",
+     "away": "Lens",
+     "hs": 1,
      "as": 2
     },
     {
-     "home": "Cosne",
-     "away": "Auxerre",
-     "hs": 0,
-     "as": 0,
-     "pen": "tab 4-5"
+     "home": "Angers",
+     "away": "Strasbourg",
+     "hs": 1,
+     "as": 0
     },
     {
-     "home": "St-Paul-en-Jarez",
+     "home": "Brest",
      "away": "Troyes",
-     "hs": 0,
-     "as": 7
-    },
-    {
-     "home": "Châteaubriant",
-     "away": "Brest",
      "hs": 0,
      "as": 1
     },
     {
-     "home": "Racing CF",
-     "away": "Le Havre",
+     "home": "Le Havre",
+     "away": "Le Mans",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "Lorient",
+     "away": "Lille",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "Rennes",
+     "away": "Monaco",
+     "hs": 4,
+     "as": 2
+    },
+    {
+     "home": "Lyon",
+     "away": "Marseille",
      "hs": 1,
      "as": 2
     }
    ],
-   "note": "Thaon qualifié, Épinal éliminé · Auxerre qualifié aux tirs au but",
-   "to": "2026-12-26"
+   "to": "2027-01-03"
   },
   {
    "type": "video",
@@ -287,64 +260,63 @@
   },
   {
    "type": "scores",
-   "id": "cdf-prog-16",
-   "eyebrow": "Coupe de France",
+   "id": "l1-prog",
+   "eyebrow": "Ligue 1",
    "title": "Le programme",
-   "when": "16es de finale · 8 au 10 janvier",
+   "when": "15e journée · 2 et 3 janvier",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
    "duration": 16,
    "matches": [
     {
-     "home": "Endoume",
-     "away": "Lyon",
-     "time": "ven. 21h00"
-    },
-    {
-     "home": "Strasbourg",
-     "away": "Le Havre",
-     "time": "sam."
-    },
-    {
      "home": "Brest",
-     "away": "Rennes",
-     "time": "sam. 18h00"
+     "away": "Marseille",
+     "time": "sam. 17h00"
     },
     {
-     "home": "Lens",
-     "away": "Auxerre",
-     "time": "sam. 18h00"
-    },
-    {
-     "home": "Lille",
-     "away": "Troyes",
-     "time": "sam. 18h00"
-    },
-    {
-     "home": "Concarneau",
-     "away": "Paris SG",
+     "home": "Monaco",
+     "away": "Nice",
      "time": "sam. 21h00"
     },
     {
-     "home": "Chambly",
-     "away": "Monaco",
+     "home": "Troyes",
+     "away": "Rennes",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Toulouse",
+     "away": "Angers",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Lorient",
+     "away": "Auxerre",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Le Mans",
+     "away": "Lyon",
      "time": "dim. 15h00"
     },
     {
-     "home": "Bayonne",
-     "away": "Nice",
-     "time": "dim. 15h00"
+     "home": "Lille",
+     "away": "Strasbourg",
+     "time": "dim. 17h15"
     },
     {
-     "home": "Thaon",
-     "away": "Marseille",
-     "time": "dim. 21h10",
-     "hl": true
+     "home": "Paris FC",
+     "away": "Le Havre",
+     "time": "dim. 17h15"
+    },
+    {
+     "home": "Lens",
+     "away": "Paris SG",
+     "time": "dim. 20h45"
     }
    ],
-   "note": "Aussi : Clermont – Le Mans samedi, Les Ulis – Lorient dimanche 15h00 au Moustoir",
-   "to": "2026-12-27"
+   "note": "Reprise après la trêve hivernale",
+   "to": "2027-01-03"
   },
   {
    "type": "scores",
@@ -526,128 +498,101 @@
   },
   {
    "type": "scores",
-   "id": "cdf-res-dim",
-   "eyebrow": "Coupe de France",
-   "title": "Les résultats",
-   "when": "32es de finale · dimanche 20 décembre",
-   "bg": "#101a2c",
+   "id": "region",
+   "eyebrow": "Nos clubs de la région",
+   "title": "Résultat et programme",
+   "when": "Lorraine · Belgique",
+   "bg": "#0b2f8a",
    "accent": "#ffd400",
-   "accentInk": "#101a2c",
+   "accentInk": "#0b1a3d",
    "duration": 16,
    "matches": [
     {
-     "home": "Castanet",
-     "away": "Marseille",
-     "hs": 0,
-     "as": 5
-    },
-    {
-     "home": "Lyon",
-     "away": "Nancy",
-     "hs": 2,
-     "as": 2,
-     "pen": "tab 4-1",
-     "hl": true
-    },
-    {
-     "home": "Reipertswiller",
-     "away": "Lens",
-     "hs": 0,
-     "as": 2
-    },
-    {
-     "home": "Valenciennes",
-     "away": "Lille",
+     "home": "Patro Eisden",
+     "away": "Virton",
      "hs": 1,
-     "as": 3
+     "as": 1,
+     "hl": true,
+     "comp": "Challenger Pro League · ven. 18/12"
     },
     {
-     "home": "Riviera FC",
-     "away": "Monaco",
-     "hs": 0,
-     "as": 6
-    },
-    {
-     "home": "Sablé",
-     "away": "Rennes",
-     "hs": 0,
-     "as": 6
-    },
-    {
-     "home": "Paris FC",
-     "away": "Sochaux",
-     "hs": 2,
-     "as": 3
+     "home": "Metz",
+     "away": "Nancy",
+     "time": "lun. 20h45",
+     "hl": true,
+     "comp": "Ligue 2 · lun. 4/01"
     }
    ],
-   "note": "Lyon qualifié aux tirs au but face à Nancy · Paris FC éliminé par Sochaux",
-   "to": "2026-12-27"
+   "note": "Trêve hivernale : reprise en janvier et février selon les clubs",
+   "to": "2026-12-28"
   },
   {
    "type": "scores",
-   "id": "cdf-res-sam",
-   "eyebrow": "Coupe de France",
-   "title": "Les résultats",
-   "when": "32es de finale · samedi 19 décembre",
+   "id": "l1-res",
+   "eyebrow": "Ligue 1",
+   "title": "Les derniers résultats",
+   "when": "14e journée · 11 au 13 décembre",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
    "duration": 16,
    "matches": [
     {
-     "home": "Milizac",
-     "away": "Paris SG",
-     "hs": 0,
-     "as": 6
+     "home": "Auxerre",
+     "away": "Toulouse",
+     "hs": 1,
+     "as": 1
     },
     {
-     "home": "Thaon",
-     "away": "Quevilly-Rouen",
+     "home": "Paris SG",
+     "away": "Paris FC",
      "hs": 2,
-     "as": 1,
-     "hl": true
+     "as": 0
     },
     {
-     "home": "Chambly",
-     "away": "Épinal",
-     "hs": 4,
-     "as": 0,
-     "hl": true
-    },
-    {
-     "home": "Lannion",
-     "away": "Le Mans",
-     "hs": 0,
+     "home": "Nice",
+     "away": "Lens",
+     "hs": 1,
      "as": 2
     },
     {
-     "home": "Cosne",
-     "away": "Auxerre",
-     "hs": 0,
-     "as": 0,
-     "pen": "tab 4-5"
+     "home": "Angers",
+     "away": "Strasbourg",
+     "hs": 1,
+     "as": 0
     },
     {
-     "home": "St-Paul-en-Jarez",
+     "home": "Brest",
      "away": "Troyes",
-     "hs": 0,
-     "as": 7
-    },
-    {
-     "home": "Châteaubriant",
-     "away": "Brest",
      "hs": 0,
      "as": 1
     },
     {
-     "home": "Racing CF",
-     "away": "Le Havre",
+     "home": "Le Havre",
+     "away": "Le Mans",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "Lorient",
+     "away": "Lille",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "Rennes",
+     "away": "Monaco",
+     "hs": 4,
+     "as": 2
+    },
+    {
+     "home": "Lyon",
+     "away": "Marseille",
      "hs": 1,
      "as": 2
     }
    ],
-   "note": "Thaon qualifié, Épinal éliminé · Auxerre qualifié aux tirs au but",
-   "to": "2026-12-26"
+   "to": "2027-01-03"
   },
   {
    "type": "video",
@@ -661,64 +606,63 @@
   },
   {
    "type": "scores",
-   "id": "cdf-prog-16",
-   "eyebrow": "Coupe de France",
+   "id": "l1-prog",
+   "eyebrow": "Ligue 1",
    "title": "Le programme",
-   "when": "16es de finale · 8 au 10 janvier",
+   "when": "15e journée · 2 et 3 janvier",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
    "duration": 16,
    "matches": [
     {
-     "home": "Endoume",
-     "away": "Lyon",
-     "time": "ven. 21h00"
-    },
-    {
-     "home": "Strasbourg",
-     "away": "Le Havre",
-     "time": "sam."
-    },
-    {
      "home": "Brest",
-     "away": "Rennes",
-     "time": "sam. 18h00"
+     "away": "Marseille",
+     "time": "sam. 17h00"
     },
     {
-     "home": "Lens",
-     "away": "Auxerre",
-     "time": "sam. 18h00"
-    },
-    {
-     "home": "Lille",
-     "away": "Troyes",
-     "time": "sam. 18h00"
-    },
-    {
-     "home": "Concarneau",
-     "away": "Paris SG",
+     "home": "Monaco",
+     "away": "Nice",
      "time": "sam. 21h00"
     },
     {
-     "home": "Chambly",
-     "away": "Monaco",
+     "home": "Troyes",
+     "away": "Rennes",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Toulouse",
+     "away": "Angers",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Lorient",
+     "away": "Auxerre",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Le Mans",
+     "away": "Lyon",
      "time": "dim. 15h00"
     },
     {
-     "home": "Bayonne",
-     "away": "Nice",
-     "time": "dim. 15h00"
+     "home": "Lille",
+     "away": "Strasbourg",
+     "time": "dim. 17h15"
     },
     {
-     "home": "Thaon",
-     "away": "Marseille",
-     "time": "dim. 21h10",
-     "hl": true
+     "home": "Paris FC",
+     "away": "Le Havre",
+     "time": "dim. 17h15"
+    },
+    {
+     "home": "Lens",
+     "away": "Paris SG",
+     "time": "dim. 20h45"
     }
    ],
-   "note": "Aussi : Clermont – Le Mans samedi, Les Ulis – Lorient dimanche 15h00 au Moustoir",
-   "to": "2026-12-27"
+   "note": "Reprise après la trêve hivernale",
+   "to": "2027-01-03"
   },
   {
    "type": "scores",

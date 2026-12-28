@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26 18:29",
-  "source": "Passage du samedi 26/12 au soir. Aucun changement de match depuis le matin. Ligue 1, 14e journée : 9 scores revérifiés (psg.fr, vavel.fr) ; 15e journée : programme LFP repris du matin, recoupé wesportfr, Paris FC – Le Havre le dimanche 17h15 (parisfc.fr). Coupe de France, 32es des 19 et 20/12 : 15 scores revérifiés (psg.fr, Ouest-France) ; Thaon bien le samedi 19 (Ouest-France, Footeo, contre psg.fr qui dit le 20). 16es : Ouest-France, Footeo, Eurofootnews ; Clermont – Le Mans confirmé après rejet du recours du Red Star (Ouest-France). Virton 1-1 à Patro Eisden le 18/12 (revirton.be, walfoot) ; prochain match le 17/01. Metz – Nancy lundi 4/01 à 20h45 (calendrier billetterie du club, L'essentiel). Coupes d'Europe : aucune journée à 7 jours près. Pas de match international. Pas d'affiche : trêve hivernale. Omis : FC Differdange 03, Progrès Niederkorn et FC Rodange 91 (aucun match trouvé à 10 jours près), US Bassin de Longwy (dernier match le 6/12, prochain le 21/02 selon SportCorico), dernier résultat du FC Metz (12/12, plus de 10 jours).",
+  "updated": "2026-12-28 08:26",
+  "source": "Passage du lundi 28/12 au matin. Ligue 1, 14e journée : 9 scores revérifiés (kickfootball.fr, pulse.com.gh), aucun match de L1 depuis le 13/12. 15e journée : horaires ligue1.com ; Paris FC – Le Havre décalé au dimanche 17h15 (parisfc.fr) ; Lens – Paris SG 20h45 (ligue1.com et fiche match psg.fr ; un communiqué média psg.fr indique 21h00). Virton 1-1 à Patro Eisden le 18/12 (dhnet.be, sofascore), prochain match le 17/01. Metz – Nancy lundi 4/01 à 20h45 (billetterie FC Metz, L'essentiel). Coupe de France : 32es des 19 et 20/12 à plus de 7 jours, 16es à partir du 8/01 : pas de slide cette fois. Coupes d'Europe : aucune journée à 7 jours près. Pas de match international. Pas d'affiche : trêve hivernale. Omis : FC Differdange 03 (dernier match le 9/12, prochain le 7/02, FotMob), Progrès Niederkorn (dernier le 6/12, matchendirect), FC Rodange 91 (dernier le 13/12, prochain le 14/02, Sofascore), US Bassin de Longwy (dernier le 6/12, prochain le 21/02, SportCorico), dernier résultat du FC Metz (12/12, plus de 10 jours).",
   "items": [
     {
       "type": "scores",
@@ -48,75 +48,6 @@
       ],
       "note": "Reprise après la trêve hivernale",
       "to": "2027-01-03"
-    },
-    {
-      "type": "scores",
-      "id": "cdf-res-dim",
-      "eyebrow": "Coupe de France",
-      "title": "Les résultats",
-      "when": "32es de finale · dimanche 20 décembre",
-      "bg": "#101a2c",
-      "accent": "#ffd400",
-      "accentInk": "#101a2c",
-      "duration": 16,
-      "matches": [
-        {"home": "Castanet", "away": "Marseille", "hs": 0, "as": 5},
-        {"home": "Lyon", "away": "Nancy", "hs": 2, "as": 2, "pen": "tab 4-1", "hl": true},
-        {"home": "Reipertswiller", "away": "Lens", "hs": 0, "as": 2},
-        {"home": "Valenciennes", "away": "Lille", "hs": 1, "as": 3},
-        {"home": "Riviera FC", "away": "Monaco", "hs": 0, "as": 6},
-        {"home": "Sablé", "away": "Rennes", "hs": 0, "as": 6},
-        {"home": "Paris FC", "away": "Sochaux", "hs": 2, "as": 3}
-      ],
-      "note": "Lyon qualifié aux tirs au but face à Nancy · Paris FC éliminé par Sochaux",
-      "to": "2026-12-27"
-    },
-    {
-      "type": "scores",
-      "id": "cdf-res-sam",
-      "eyebrow": "Coupe de France",
-      "title": "Les résultats",
-      "when": "32es de finale · samedi 19 décembre",
-      "bg": "#101a2c",
-      "accent": "#ffd400",
-      "accentInk": "#101a2c",
-      "duration": 16,
-      "matches": [
-        {"home": "Milizac", "away": "Paris SG", "hs": 0, "as": 6},
-        {"home": "Thaon", "away": "Quevilly-Rouen", "hs": 2, "as": 1, "hl": true},
-        {"home": "Chambly", "away": "Épinal", "hs": 4, "as": 0, "hl": true},
-        {"home": "Lannion", "away": "Le Mans", "hs": 0, "as": 2},
-        {"home": "Cosne", "away": "Auxerre", "hs": 0, "as": 0, "pen": "tab 4-5"},
-        {"home": "St-Paul-en-Jarez", "away": "Troyes", "hs": 0, "as": 7},
-        {"home": "Châteaubriant", "away": "Brest", "hs": 0, "as": 1},
-        {"home": "Racing CF", "away": "Le Havre", "hs": 1, "as": 2}
-      ],
-      "note": "Thaon qualifié, Épinal éliminé · Auxerre qualifié aux tirs au but",
-      "to": "2026-12-26"
-    },
-    {
-      "type": "scores",
-      "id": "cdf-prog-16",
-      "eyebrow": "Coupe de France",
-      "title": "Le programme",
-      "when": "16es de finale · 8 au 10 janvier",
-      "bg": "#101a2c",
-      "accent": "#ffd400",
-      "accentInk": "#101a2c",
-      "duration": 16,
-      "matches": [
-        {"home": "Endoume", "away": "Lyon", "time": "ven. 21h00"},
-        {"home": "Strasbourg", "away": "Le Havre", "time": "sam."},
-        {"home": "Brest", "away": "Rennes", "time": "sam. 18h00"},
-        {"home": "Lens", "away": "Auxerre", "time": "sam. 18h00"},
-        {"home": "Lille", "away": "Troyes", "time": "sam. 18h00"},
-        {"home": "Concarneau", "away": "Paris SG", "time": "sam. 21h00"},
-        {"home": "Chambly", "away": "Monaco", "time": "dim. 15h00"},
-        {"home": "Bayonne", "away": "Nice", "time": "dim. 15h00"},
-        {"home": "Thaon", "away": "Marseille", "time": "dim. 21h10", "hl": true}
-      ],
-      "note": "Aussi : Clermont – Le Mans samedi, Les Ulis – Lorient dimanche 15h00 au Moustoir",
-      "to": "2026-12-27"
     },
     {
       "type": "scores",
