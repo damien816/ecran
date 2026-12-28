@@ -1,5 +1,5 @@
 {
- "version": "2026-12-26 18:29",
+ "version": "2026-12-28 07:21",
  "player": "1.6",
  "updateEveryMinutes": 3,
  "defaultDuration": 14,
@@ -20,19 +20,11 @@
    "when": "Agenda mis à jour\nchaque semaine",
    "rows": [
     {
-     "tag": "SAM.\n19 DÉC.",
-     "label": "À travers la forêt d'Anlier · Léglise (B)",
-     "detail": "4 parcours VTT fléchés : 14, 21, 34 et 42 km · Départs de 7 h 30 à 10 h 30, centre sportif",
-     "value": "5 à 10 €",
-     "to": "2026-12-19",
-     "source": "https://www.bikers.be/evenement/2-a-travers-la-foret-danlier/ – vu le 05/12/2026, date confirmée le 14/12/2026"
-    },
-    {
      "tag": "DIM.\n10 JANV.",
      "label": "L'Hivernale · Bellefontaine (B)",
      "detail": "Rando VTT, parcours fléchés de 17, 27, 35 et 45 km · Départs de 8 h à 10 h 30, complexe sportif",
      "to": "2027-01-10",
-     "source": "https://www.bikers.be/evenement/lhivernale-2/ (organisateur CC Bellefontaine) – vu le 21/12/2026"
+     "source": "https://www.bikers.be/evenement/lhivernale-2/ (organisateur CC Bellefontaine) – vu le 21/12/2026, date revue le 28/12/2026"
     },
     {
      "tag": "DIM.\n17 JANV.",
@@ -40,7 +32,7 @@
      "detail": "VTT 18, 25, 35 et 45 km, gravel 45 et 60 km (GPS) · Départs de 8 h à 10 h, salle du RBC La Rulles, rue Maurice Grévisse",
      "value": "3,50 à 7 €",
      "to": "2027-01-17",
-     "source": "https://www.bikers.be/evenement/rando-meilleurs-voeux-2/ (organisateur Biking Club La Rulles) – vu le 21/12/2026"
+     "source": "https://www.bikers.be/evenement/rando-meilleurs-voeux-2/ (organisateur Biking Club La Rulles) – vu le 21/12/2026, date revue le 28/12/2026"
     }
    ],
    "note": "Infos et inscriptions auprès des organisateurs. Éclairage, gants et vêtements chauds : tout est au rayon cycle.",
@@ -118,13 +110,77 @@
     },
     {
      "label": "Forfait Électrique",
-     "detail": "Standard et Premium + connexions électriques, diagnostic des moteurs Nakamura (mise à jour, batterie, afficheur), codes erreur",
+     "detail": "Standard et Premium + connexions électriques, diagnostic des moteurs Nakamura et Bosch (mise à jour, batterie, afficheur), codes erreur",
      "value": "69,99 €"
     }
    ],
    "note": "Tarifs main-d'œuvre, pièces en sus. Dépôt et devis en caisse.",
    "duration": 16,
-   "source": "Mail d'Eugenia du 05/12/2026 « Tarifs atelier cycle » (affiches « Tarifs des services atelier cycles » et « Forfaits révision vélo », planche à codes atelier). Sélection des prestations principales demandée par Damien le 05/12/2026, sur le modèle des ateliers concurrents (forfaits + réparations courantes).",
+   "source": "Mail de la direction du magasin du 05/12/2026 « Tarifs atelier cycle » (affiches « Tarifs des services atelier cycles » et « Forfaits révision vélo », planche à codes atelier). Sélection des prestations principales demandée par Damien le 05/12/2026, sur le modèle des ateliers concurrents (forfaits + réparations courantes). Précisions du mail de la direction du magasin du 26/12/2026 (réponse « Atelier cycle : la page du site est en ligne, 8 questions sur les prix et les prestations ») : prix confirmés ; les 25,00 € « roue avec moyeu » sont l'entretien du moyeu (roulements), pas un changement de pneu ; diagnostic et forfait Électrique sur Nakamura et moteurs Bosch (Lapierre, Sunn).",
+   "bg": "#1b2028",
+   "accent": "#ff7a1a",
+   "accentInk": "#1b2028"
+  },
+  {
+   "type": "message",
+   "id": "rando-rulles",
+   "eyebrow": "Rando VTT · dimanche 17 janvier",
+   "title": "Rando Meilleurs Vœux\nà Rulles (B)",
+   "text": "VTT 18, 25, 35 et 45 km, gravel 45 et 60 km (trace GPS). Départs de 8 h à 10 h, salle du RBC La Rulles, rue Maurice Grévisse. De 3,50 à 7 €.",
+   "footer": "Éclairage, pneus gravel, bidons : rayon cycle",
+   "to": "2027-01-17",
+   "source": "https://www.bikers.be/evenement/rando-meilleurs-voeux-2/ (organisateur Biking Club La Rulles) – vu le 21/12/2026, date revue le 28/12/2026",
+   "bg": "#123d2b",
+   "accent": "#c8f04b",
+   "accentInk": "#0f2a1d",
+   "duration": 14
+  },
+  {
+   "type": "video",
+   "id": "nakamura-crossover-gt",
+   "brand": "Nakamura",
+   "src": "../media/nakamura-crossover-gt.mp4",
+   "from": "2026-12-05",
+   "source": "Film Nakamura déposé par Damien le 05/12/2026 dans Drive « Rayon cycle – films Nakamura » (Nakamura - Crossover GT - 19 s.mp4, Drive 1puyWac6Z3JQIUSMR7gKsuIRFwfIIAHdk)",
+   "duration": 22,
+   "codec": "avc1.640029"
+  },
+  {
+   "type": "list",
+   "id": "atelier-reparations",
+   "eyebrow": "Atelier cycles · réparations courantes",
+   "title": "Les petites réparations",
+   "when": "Main-d'œuvre\nhors pièces",
+   "rows": [
+    {
+     "label": "Changement pneu ou chambre à air",
+     "detail": "Avant ou arrière",
+     "value": "10,00 €"
+    },
+    {
+     "label": "Réglage dérailleur",
+     "detail": "Avec lubrification de la transmission",
+     "value": "10,00 €"
+    },
+    {
+     "label": "Dévoilage de roue",
+     "detail": "Avant ou arrière · roue de vélo électrique : 30,00 €",
+     "value": "15,00 €"
+    },
+    {
+     "label": "Purge de frein hydraulique",
+     "detail": "Avant ou arrière",
+     "value": "15,00 €"
+    },
+    {
+     "label": "Diagnostic vélo électrique",
+     "detail": "Passage à la valise : vélos Nakamura et moteurs Bosch (Lapierre, Sunn)",
+     "value": "15,00 €"
+    }
+   ],
+   "note": "Tarifs main-d'œuvre, pièces en sus. Dépôt et devis en caisse.",
+   "duration": 16,
+   "source": "Mail de la direction du magasin du 05/12/2026 « Tarifs atelier cycle » (affiches « Tarifs des services atelier cycles » et « Forfaits révision vélo », planche à codes atelier). Sélection des prestations principales demandée par Damien le 05/12/2026, sur le modèle des ateliers concurrents (forfaits + réparations courantes). Précisions du mail de la direction du magasin du 26/12/2026 (réponse « Atelier cycle : la page du site est en ligne, 8 questions sur les prix et les prestations ») : prix confirmés ; les 25,00 € « roue avec moyeu » sont l'entretien du moyeu (roulements), pas un changement de pneu ; diagnostic et forfait Électrique sur Nakamura et moteurs Bosch (Lapierre, Sunn).",
    "bg": "#1b2028",
    "accent": "#ff7a1a",
    "accentInk": "#1b2028"
@@ -167,56 +223,6 @@
    "accent": "#c8f04b",
    "accentInk": "#0f2a1d",
    "duration": 14
-  },
-  {
-   "type": "video",
-   "id": "nakamura-crossover-gt",
-   "brand": "Nakamura",
-   "src": "../media/nakamura-crossover-gt.mp4",
-   "from": "2026-12-05",
-   "source": "Film Nakamura déposé par Damien le 05/12/2026 dans Drive « Rayon cycle – films Nakamura » (Nakamura - Crossover GT - 19 s.mp4, Drive 1puyWac6Z3JQIUSMR7gKsuIRFwfIIAHdk)",
-   "duration": 22,
-   "codec": "avc1.640029"
-  },
-  {
-   "type": "list",
-   "id": "atelier-reparations",
-   "eyebrow": "Atelier cycles · réparations courantes",
-   "title": "Les petites réparations",
-   "when": "Main-d'œuvre\nhors pièces",
-   "rows": [
-    {
-     "label": "Changement pneu ou chambre à air",
-     "detail": "Roue avec moyeu : 25,00 €",
-     "value": "10,00 €"
-    },
-    {
-     "label": "Réglage dérailleur",
-     "detail": "Avec lubrification de la transmission",
-     "value": "10,00 €"
-    },
-    {
-     "label": "Dévoilage de roue",
-     "detail": "Avant ou arrière · roue de vélo électrique : 30,00 €",
-     "value": "15,00 €"
-    },
-    {
-     "label": "Purge de frein hydraulique",
-     "detail": "Avant ou arrière",
-     "value": "15,00 €"
-    },
-    {
-     "label": "Diagnostic vélo électrique",
-     "detail": "Passage à la valise : vélos compatibles, voir avec le technicien",
-     "value": "15,00 €"
-    }
-   ],
-   "note": "Tarifs main-d'œuvre, pièces en sus. Dépôt et devis en caisse.",
-   "duration": 16,
-   "source": "Mail d'Eugenia du 05/12/2026 « Tarifs atelier cycle » (affiches « Tarifs des services atelier cycles » et « Forfaits révision vélo », planche à codes atelier). Sélection des prestations principales demandée par Damien le 05/12/2026, sur le modèle des ateliers concurrents (forfaits + réparations courantes).",
-   "bg": "#1b2028",
-   "accent": "#ff7a1a",
-   "accentInk": "#1b2028"
   },
   {
    "type": "video",

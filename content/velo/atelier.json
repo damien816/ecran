@@ -1,5 +1,5 @@
 {
- "note": "Atelier cycles. Tarifs repris du mail d'Eugenia du 05/12/2026 (prix TTC, main-d'œuvre hors pièces) ; seulement les prestations principales (décision de Damien du 05/12/2026). Ne pas afficher : identification MFC, montage accessoire, main-d'œuvre au quart d'heure, frais de port.",
+ "note": "Atelier cycles. Tarifs repris du mail de la direction du magasin du 05/12/2026 (prix TTC, main-d'œuvre hors pièces) ; seulement les prestations principales (décision de Damien du 05/12/2026). Ne pas afficher : identification MFC, montage accessoire, main-d'œuvre au quart d'heure, frais de port.",
  "items": [
   {
    "type": "message",
@@ -33,13 +33,13 @@
     },
     {
      "label": "Forfait Électrique",
-     "detail": "Standard et Premium + connexions électriques, diagnostic des moteurs Nakamura (mise à jour, batterie, afficheur), codes erreur",
+     "detail": "Standard et Premium + connexions électriques, diagnostic des moteurs Nakamura et Bosch (mise à jour, batterie, afficheur), codes erreur",
      "value": "69,99 €"
     }
    ],
    "note": "Tarifs main-d'œuvre, pièces en sus. Dépôt et devis en caisse.",
    "duration": 16,
-   "source": "Mail d'Eugenia du 05/12/2026 « Tarifs atelier cycle » (affiches « Tarifs des services atelier cycles » et « Forfaits révision vélo », planche à codes atelier). Sélection des prestations principales demandée par Damien le 05/12/2026, sur le modèle des ateliers concurrents (forfaits + réparations courantes).",
+   "source": "Mail de la direction du magasin du 05/12/2026 « Tarifs atelier cycle » (affiches « Tarifs des services atelier cycles » et « Forfaits révision vélo », planche à codes atelier). Sélection des prestations principales demandée par Damien le 05/12/2026, sur le modèle des ateliers concurrents (forfaits + réparations courantes). Précisions du mail de la direction du magasin du 26/12/2026 (réponse « Atelier cycle : la page du site est en ligne, 8 questions sur les prix et les prestations ») : prix confirmés ; les 25,00 € « roue avec moyeu » sont l'entretien du moyeu (roulements), pas un changement de pneu ; diagnostic et forfait Électrique sur Nakamura et moteurs Bosch (Lapierre, Sunn).",
    "bg": "#1b2028",
    "accent": "#ff7a1a",
    "accentInk": "#1b2028"
@@ -53,7 +53,7 @@
    "rows": [
     {
      "label": "Changement pneu ou chambre à air",
-     "detail": "Roue avec moyeu : 25,00 €",
+     "detail": "Avant ou arrière",
      "value": "10,00 €"
     },
     {
@@ -73,13 +73,13 @@
     },
     {
      "label": "Diagnostic vélo électrique",
-     "detail": "Passage à la valise : vélos compatibles, voir avec le technicien",
+     "detail": "Passage à la valise : vélos Nakamura et moteurs Bosch (Lapierre, Sunn)",
      "value": "15,00 €"
     }
    ],
    "note": "Tarifs main-d'œuvre, pièces en sus. Dépôt et devis en caisse.",
    "duration": 16,
-   "source": "Mail d'Eugenia du 05/12/2026 « Tarifs atelier cycle » (affiches « Tarifs des services atelier cycles » et « Forfaits révision vélo », planche à codes atelier). Sélection des prestations principales demandée par Damien le 05/12/2026, sur le modèle des ateliers concurrents (forfaits + réparations courantes).",
+   "source": "Mail de la direction du magasin du 05/12/2026 « Tarifs atelier cycle » (affiches « Tarifs des services atelier cycles » et « Forfaits révision vélo », planche à codes atelier). Sélection des prestations principales demandée par Damien le 05/12/2026, sur le modèle des ateliers concurrents (forfaits + réparations courantes). Précisions du mail de la direction du magasin du 26/12/2026 (réponse « Atelier cycle : la page du site est en ligne, 8 questions sur les prix et les prestations ») : prix confirmés ; les 25,00 € « roue avec moyeu » sont l'entretien du moyeu (roulements), pas un changement de pneu ; diagnostic et forfait Électrique sur Nakamura et moteurs Bosch (Lapierre, Sunn).",
    "bg": "#1b2028",
    "accent": "#ff7a1a",
    "accentInk": "#1b2028"
