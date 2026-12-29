@@ -1,5 +1,5 @@
 {
- "version": "2026-12-28 18:24",
+ "version": "2026-12-29 08:27",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -154,21 +154,13 @@
    "type": "scores",
    "id": "region",
    "eyebrow": "Nos clubs de la région",
-   "title": "Résultat et programme",
-   "when": "Lorraine · Belgique",
+   "title": "Au programme",
+   "when": "Lorraine",
    "bg": "#0b2f8a",
    "accent": "#ffd400",
    "accentInk": "#0b1a3d",
    "duration": 16,
    "matches": [
-    {
-     "home": "Patro Eisden",
-     "away": "Virton",
-     "hs": 1,
-     "as": 1,
-     "hl": true,
-     "comp": "Challenger Pro League · ven. 18/12"
-    },
     {
      "home": "Metz",
      "away": "Nancy",
@@ -178,7 +170,7 @@
     }
    ],
    "note": "Trêve hivernale : reprise en janvier et février selon les clubs",
-   "to": "2026-12-28"
+   "to": "2027-01-04"
   },
   {
    "type": "scores",
@@ -322,21 +314,13 @@
    "type": "scores",
    "id": "region",
    "eyebrow": "Nos clubs de la région",
-   "title": "Résultat et programme",
-   "when": "Lorraine · Belgique",
+   "title": "Au programme",
+   "when": "Lorraine",
    "bg": "#0b2f8a",
    "accent": "#ffd400",
    "accentInk": "#0b1a3d",
    "duration": 16,
    "matches": [
-    {
-     "home": "Patro Eisden",
-     "away": "Virton",
-     "hs": 1,
-     "as": 1,
-     "hl": true,
-     "comp": "Challenger Pro League · ven. 18/12"
-    },
     {
      "home": "Metz",
      "away": "Nancy",
@@ -346,7 +330,7 @@
     }
    ],
    "note": "Trêve hivernale : reprise en janvier et février selon les clubs",
-   "to": "2026-12-28"
+   "to": "2027-01-04"
   },
   {
    "type": "video",
@@ -500,21 +484,13 @@
    "type": "scores",
    "id": "region",
    "eyebrow": "Nos clubs de la région",
-   "title": "Résultat et programme",
-   "when": "Lorraine · Belgique",
+   "title": "Au programme",
+   "when": "Lorraine",
    "bg": "#0b2f8a",
    "accent": "#ffd400",
    "accentInk": "#0b1a3d",
    "duration": 16,
    "matches": [
-    {
-     "home": "Patro Eisden",
-     "away": "Virton",
-     "hs": 1,
-     "as": 1,
-     "hl": true,
-     "comp": "Challenger Pro League · ven. 18/12"
-    },
     {
      "home": "Metz",
      "away": "Nancy",
@@ -524,7 +500,7 @@
     }
    ],
    "note": "Trêve hivernale : reprise en janvier et février selon les clubs",
-   "to": "2026-12-28"
+   "to": "2027-01-04"
   },
   {
    "type": "scores",
@@ -668,21 +644,13 @@
    "type": "scores",
    "id": "region",
    "eyebrow": "Nos clubs de la région",
-   "title": "Résultat et programme",
-   "when": "Lorraine · Belgique",
+   "title": "Au programme",
+   "when": "Lorraine",
    "bg": "#0b2f8a",
    "accent": "#ffd400",
    "accentInk": "#0b1a3d",
    "duration": 16,
    "matches": [
-    {
-     "home": "Patro Eisden",
-     "away": "Virton",
-     "hs": 1,
-     "as": 1,
-     "hl": true,
-     "comp": "Challenger Pro League · ven. 18/12"
-    },
     {
      "home": "Metz",
      "away": "Nancy",
@@ -692,7 +660,7 @@
     }
    ],
    "note": "Trêve hivernale : reprise en janvier et février selon les clubs",
-   "to": "2026-12-28"
+   "to": "2027-01-04"
   },
   {
    "type": "video",

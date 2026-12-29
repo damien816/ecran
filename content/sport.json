@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28 18:24",
-  "source": "Passage du lundi 28/12 au soir. Ligue 1, 14e journée : 9 scores confirmés (psg.fr, maxifoot.fr ; ligue1.com pour 7 d'entre eux). 15e journée : horaires ligue1.com ; Paris FC – Le Havre décalé au dimanche 17h15 (parisfc.fr) ; Lens – Paris SG 20h45 (ligue1.com, rclens.fr). Metz – Nancy lundi 4/01 à 20h45 (ligue1.com). Virton 1-1 à Patro Eisden le 18/12 (dhnet.be, sofascore), prochain match le 17/01. Coupe de France : 32es du 18 au 20/12 à plus de 7 jours, 16es du 8 au 10/01 : pas de slide. Coupes d'Europe : aucune journée à 7 jours près. Pas de match international. Pas d'affiche : trêve hivernale. Omis : FC Differdange 03, Progrès Niederkorn, FC Rodange 91 et US Bassin de Longwy (en trêve, ni résultat ni match à 10 jours près, relevé du matin) ; dernier résultat du FC Metz (12/12, plus de 10 jours).",
+  "updated": "2026-12-29 08:27",
+  "source": "Passage du mardi 29/12 au matin. Ligue 1, 14e journée : 9 scores confirmés (vavel.fr, lensois.com, ski-nordique.net). 15e journée : horaires ligue1.com (article du 28/12). Metz – Nancy lundi 4/01 à 20h45 (lfp.fr, ligue1.com). Coupe de France : 32es du 18 au 20/12 à plus de 7 jours, 16es les 9 et 10/01 (fff.fr) : pas de slide. Coupes d'Europe : aucune journée à 7 jours près (prochaine Ligue des champions les 19 et 20/01, uefa.com). Trêve internationale : aucune. Pas d'affiche aujourd'hui ni demain. Omis : RE Virton (dernier match le 18/12, prochain le 17/01 : revirton.be) ; US Bassin de Longwy (dernier le 6/12, prochain le 21/02 : sportcorico.com, page FFF illisible) ; FC Differdange 03 et FC Rodange 91 (dernier match connu le 13/12 : flf.lu) ; Progrès Niederkorn (rien de trouvé à 10 jours près) ; dernier résultat du FC Metz (12/12, plus de 10 jours).",
   "items": [
     {
       "type": "scores",
@@ -53,18 +53,17 @@
       "type": "scores",
       "id": "region",
       "eyebrow": "Nos clubs de la région",
-      "title": "Résultat et programme",
-      "when": "Lorraine · Belgique",
+      "title": "Au programme",
+      "when": "Lorraine",
       "bg": "#0b2f8a",
       "accent": "#ffd400",
       "accentInk": "#0b1a3d",
       "duration": 16,
       "matches": [
-        {"home": "Patro Eisden", "away": "Virton", "hs": 1, "as": 1, "hl": true, "comp": "Challenger Pro League · ven. 18/12"},
         {"home": "Metz", "away": "Nancy", "time": "lun. 20h45", "hl": true, "comp": "Ligue 2 · lun. 4/01"}
       ],
       "note": "Trêve hivernale : reprise en janvier et février selon les clubs",
-      "to": "2026-12-28"
+      "to": "2027-01-04"
     }
   ]
 }
