@@ -1,69 +1,273 @@
 {
-  "updated": "2026-12-31 18:24",
-  "source": "Passage du jeudi 31/12 au soir : aucun changement de scores ni d'horaires. Ligue 1, 14e journée : scores repris du matin (déjà confirmés par sources concordantes) ; aucun match en retard signalé depuis. 15e journée : les 9 horaires confirmés sur ligue1.com (articles du 28/12) ; Paris FC – Le Havre dim. 17h15 confirmé par lfp.fr. Metz – Nancy lun. 4/01 à 20h45 (footmercato.net, lessentiel.lu, foot-direct.com). Coupe de France : 32es joués il y a plus de 7 jours, 16es à partir du ven. 8/01 (8 jours) : pas de slide ce soir ; à créer au passage du 1/01 (dont Thaon – Marseille, dim. 10/01, à vérifier sur fff.fr). Coupes d'Europe : aucune journée à 7 jours près. Trêve internationale : aucune. Pas d'affiche aujourd'hui ni demain. Omis : RE Virton (dernier match le 18/12, prochain le 17/01 : revirton.be) ; US Bassin de Longwy (dernier le 6/12, prochain le 21/02 : sportcorico.com, page FFF illisible) ; Progrès Niederkorn, FC Differdange 03 et FC Rodange 91 (trêve, reprise en février : aucun match à 10 jours connu) ; dernier résultat du FC Metz (12/12, plus de 10 jours).",
-  "items": [
+ "updated": "2027-01-01 08:25",
+ "source": "Passage du vendredi 1/01 au matin. Affiches du sam. 2/01 (Brest – Marseille 17h00, Monaco – Nice 21h00) et 9 horaires de la 15e journée : ligue1.com (articles du 28/12). Ligue 1, 14e journée : scores déjà confirmés par sources concordantes, aucun match joué depuis. Coupe de France, 16es : horaires affichés seulement pour les 3 matchs confirmés sur fff.fr (article 18023 : ven. 21h00, sam. 21h00, dim. 21h10) ; jour seul pour les autres. Affiches : presse concordante (Sports Illustrated FR, Ouest-France, Foot01, psg.fr) ; Clermont qualifié après rejet du recours du Red Star (fflose citant la FFF, Sports Illustrated FR). 32es joués il y a plus de 7 jours. Coupes d'Europe : aucune journée à 7 jours près (reprise les 19-21/01, uefa.com). Trêve internationale : aucune. Metz – Nancy lun. 4/01 à 20h45 (ligue1.com). Omis : RE Virton (dernier match le 18/12, prochain le 17/01 : revirton.be) ; US Bassin de Longwy (dernier le 6/12, prochain le 21/02 : sportcorico.com) ; Progrès Niederkorn, FC Differdange 03 et FC Rodange 91 (trêve, reprise en février) ; dernier résultat du FC Metz (12/12, plus de 10 jours).",
+ "items": [
+  {
+   "type": "fixture",
+   "id": "affiche-brest-om",
+   "eyebrow": "Ligue 1 · 15e journée",
+   "home": "Brest",
+   "away": "Marseille",
+   "homeColor": "#e2001a",
+   "awayColor": "#2faee0",
+   "date": "Samedi 2 janvier · 17h00",
+   "place": "Stade Francis-Le Blé, Brest",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 10,
+   "to": "2027-01-02"
+  },
+  {
+   "type": "fixture",
+   "id": "affiche-monaco-nice",
+   "eyebrow": "Ligue 1 · 15e journée",
+   "home": "Monaco",
+   "away": "Nice",
+   "homeColor": "#e30613",
+   "awayColor": "#9e1b32",
+   "date": "Samedi 2 janvier · 21h00",
+   "place": "Stade Louis-II, Monaco",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 10,
+   "to": "2027-01-02"
+  },
+  {
+   "type": "scores",
+   "id": "l1-res",
+   "eyebrow": "Ligue 1",
+   "title": "Les derniers résultats",
+   "when": "14e journée · 11 au 13 décembre",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
     {
-      "type": "scores",
-      "id": "l1-res",
-      "eyebrow": "Ligue 1",
-      "title": "Les derniers résultats",
-      "when": "14e journée · 11 au 13 décembre",
-      "bg": "#101a2c",
-      "accent": "#ffd400",
-      "accentInk": "#101a2c",
-      "duration": 16,
-      "matches": [
-        {"home": "Auxerre", "away": "Toulouse", "hs": 1, "as": 1},
-        {"home": "Paris SG", "away": "Paris FC", "hs": 2, "as": 0},
-        {"home": "Nice", "away": "Lens", "hs": 1, "as": 2},
-        {"home": "Angers", "away": "Strasbourg", "hs": 1, "as": 0},
-        {"home": "Brest", "away": "Troyes", "hs": 0, "as": 1},
-        {"home": "Le Havre", "away": "Le Mans", "hs": 2, "as": 0},
-        {"home": "Lorient", "away": "Lille", "hs": 2, "as": 0},
-        {"home": "Rennes", "away": "Monaco", "hs": 4, "as": 2},
-        {"home": "Lyon", "away": "Marseille", "hs": 1, "as": 2}
-      ],
-      "to": "2027-01-03"
+     "home": "Auxerre",
+     "away": "Toulouse",
+     "hs": 1,
+     "as": 1
     },
     {
-      "type": "scores",
-      "id": "l1-prog",
-      "eyebrow": "Ligue 1",
-      "title": "Le programme",
-      "when": "15e journée · 2 et 3 janvier",
-      "bg": "#101a2c",
-      "accent": "#ffd400",
-      "accentInk": "#101a2c",
-      "duration": 16,
-      "matches": [
-        {"home": "Brest", "away": "Marseille", "time": "sam. 17h00"},
-        {"home": "Monaco", "away": "Nice", "time": "sam. 21h00"},
-        {"home": "Troyes", "away": "Rennes", "time": "sam. 21h00"},
-        {"home": "Toulouse", "away": "Angers", "time": "sam. 21h00"},
-        {"home": "Lorient", "away": "Auxerre", "time": "sam. 21h00"},
-        {"home": "Le Mans", "away": "Lyon", "time": "dim. 15h00"},
-        {"home": "Lille", "away": "Strasbourg", "time": "dim. 17h15"},
-        {"home": "Paris FC", "away": "Le Havre", "time": "dim. 17h15"},
-        {"home": "Lens", "away": "Paris SG", "time": "dim. 20h45"}
-      ],
-      "note": "Reprise après la trêve hivernale",
-      "to": "2027-01-03"
+     "home": "Paris SG",
+     "away": "Paris FC",
+     "hs": 2,
+     "as": 0
     },
     {
-      "type": "scores",
-      "id": "region",
-      "eyebrow": "Nos clubs de la région",
-      "title": "Au programme",
-      "when": "Lorraine",
-      "bg": "#0b2f8a",
-      "accent": "#ffd400",
-      "accentInk": "#0b1a3d",
-      "duration": 16,
-      "matches": [
-        {"home": "Metz", "away": "Nancy", "time": "lun. 20h45", "hl": true, "comp": "Ligue 2 · lun. 4/01"}
-      ],
-      "note": "Trêve hivernale : reprise en janvier et février selon les clubs",
-      "to": "2027-01-04"
+     "home": "Nice",
+     "away": "Lens",
+     "hs": 1,
+     "as": 2
+    },
+    {
+     "home": "Angers",
+     "away": "Strasbourg",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "home": "Brest",
+     "away": "Troyes",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "home": "Le Havre",
+     "away": "Le Mans",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "Lorient",
+     "away": "Lille",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "Rennes",
+     "away": "Monaco",
+     "hs": 4,
+     "as": 2
+    },
+    {
+     "home": "Lyon",
+     "away": "Marseille",
+     "hs": 1,
+     "as": 2
     }
-  ]
+   ],
+   "to": "2027-01-03"
+  },
+  {
+   "type": "scores",
+   "id": "l1-prog",
+   "eyebrow": "Ligue 1",
+   "title": "Le programme",
+   "when": "15e journée · 2 et 3 janvier",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Brest",
+     "away": "Marseille",
+     "time": "sam. 17h00"
+    },
+    {
+     "home": "Monaco",
+     "away": "Nice",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Troyes",
+     "away": "Rennes",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Toulouse",
+     "away": "Angers",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Lorient",
+     "away": "Auxerre",
+     "time": "sam. 21h00"
+    },
+    {
+     "home": "Le Mans",
+     "away": "Lyon",
+     "time": "dim. 15h00"
+    },
+    {
+     "home": "Lille",
+     "away": "Strasbourg",
+     "time": "dim. 17h15"
+    },
+    {
+     "home": "Paris FC",
+     "away": "Le Havre",
+     "time": "dim. 17h15"
+    },
+    {
+     "home": "Lens",
+     "away": "Paris SG",
+     "time": "dim. 20h45"
+    }
+   ],
+   "note": "Reprise après la trêve hivernale",
+   "to": "2027-01-03"
+  },
+  {
+   "type": "scores",
+   "id": "cdf-16es-a",
+   "eyebrow": "Coupe de France",
+   "title": "16es de finale",
+   "when": "ven. 8 et sam. 9 janvier",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Endoume (R1)",
+     "away": "Lyon",
+     "time": "ven. 21h00"
+    },
+    {
+     "home": "Strasbourg",
+     "away": "Le Havre",
+     "time": "sam."
+    },
+    {
+     "home": "Clermont",
+     "away": "Le Mans",
+     "time": "sam."
+    },
+    {
+     "home": "Brest",
+     "away": "Rennes",
+     "time": "sam."
+    },
+    {
+     "home": "Lens",
+     "away": "Auxerre",
+     "time": "sam."
+    },
+    {
+     "home": "Lille",
+     "away": "Troyes",
+     "time": "sam."
+    },
+    {
+     "home": "Concarneau",
+     "away": "Paris SG",
+     "time": "sam. 21h00"
+    }
+   ],
+   "to": "2027-01-09"
+  },
+  {
+   "type": "scores",
+   "id": "cdf-16es-b",
+   "eyebrow": "Coupe de France",
+   "title": "16es de finale",
+   "when": "dim. 10 janvier",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Les Ulis",
+     "away": "Lorient",
+     "time": "dim."
+    },
+    {
+     "home": "Chambly",
+     "away": "Monaco",
+     "time": "dim."
+    },
+    {
+     "home": "Bayonne",
+     "away": "Nice",
+     "time": "dim."
+    },
+    {
+     "home": "Thaon",
+     "away": "Marseille",
+     "time": "dim. 21h10",
+     "hl": true
+    }
+   ],
+   "to": "2027-01-10",
+   "note": "Thaon (National 2) : le club lorrain face à l'OM"
+  },
+  {
+   "type": "scores",
+   "id": "region",
+   "eyebrow": "Nos clubs de la région",
+   "title": "Au programme",
+   "when": "Lorraine",
+   "bg": "#0b2f8a",
+   "accent": "#ffd400",
+   "accentInk": "#0b1a3d",
+   "duration": 16,
+   "matches": [
+    {
+     "home": "Metz",
+     "away": "Nancy",
+     "time": "lun. 20h45",
+     "hl": true,
+     "comp": "Ligue 2 · lun. 4/01"
+    }
+   ],
+   "note": "Trêve hivernale : reprise en janvier et février selon les clubs",
+   "to": "2027-01-04"
+  }
+ ]
 }
