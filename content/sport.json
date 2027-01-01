@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 08:25",
- "source": "Passage du vendredi 1/01 au matin. Affiches du sam. 2/01 (Brest – Marseille 17h00, Monaco – Nice 21h00) et 9 horaires de la 15e journée : ligue1.com (articles du 28/12). Ligue 1, 14e journée : scores déjà confirmés par sources concordantes, aucun match joué depuis. Coupe de France, 16es : horaires affichés seulement pour les 3 matchs confirmés sur fff.fr (article 18023 : ven. 21h00, sam. 21h00, dim. 21h10) ; jour seul pour les autres. Affiches : presse concordante (Sports Illustrated FR, Ouest-France, Foot01, psg.fr) ; Clermont qualifié après rejet du recours du Red Star (fflose citant la FFF, Sports Illustrated FR). 32es joués il y a plus de 7 jours. Coupes d'Europe : aucune journée à 7 jours près (reprise les 19-21/01, uefa.com). Trêve internationale : aucune. Metz – Nancy lun. 4/01 à 20h45 (ligue1.com). Omis : RE Virton (dernier match le 18/12, prochain le 17/01 : revirton.be) ; US Bassin de Longwy (dernier le 6/12, prochain le 21/02 : sportcorico.com) ; Progrès Niederkorn, FC Differdange 03 et FC Rodange 91 (trêve, reprise en février) ; dernier résultat du FC Metz (12/12, plus de 10 jours).",
+ "updated": "2027-01-01 18:30",
+ "source": "Passage du vendredi 1/01 au soir. 16es de Coupe de France : horaires des 11 matchs des clubs de Ligue 1 confirmés par des sources officielles (fff.fr art. 18023 pour Endoume – Lyon, Concarneau – Paris SG et Thaon – Marseille ; rcstrasbourgalsace.fr, clermontfoot.com, sb29.bzh, rclens.fr, aja.fr, losc.fr, fclorient.bzh, asmonaco.com, ogcnice.com pour les autres). Les Ulis – Lorient se joue au Moustoir. Affiches du sam. 2/01 et 9 horaires de la 15e journée : ligue1.com (23/11 et 28/12) ; Brest – Marseille toujours annoncé à 17h00 sur sb29.bzh malgré la tempête Éric. Ligue 1, 14e journée : psg.fr, ligue1.com et maxifoot concordants, aucun match joué depuis. Coupes d'Europe : aucune journée à 7 jours près (reprise les 19-21/01). Pas de trêve internationale. Metz – Nancy lun. 4/01 à 20h45 (L'essentiel, Foot Mercato, reprise du passage du matin : ligue1.com). Omis : RE Virton (dernier match le 18/12, prochain le 17/01 : rtbf.be) ; dernier résultat du FC Metz (12/12, plus de 10 jours) ; repris du passage du matin : US Bassin de Longwy (dernier le 6/12, prochain le 21/02) ; Progrès Niederkorn, FC Differdange 03 et FC Rodange 91 (trêve, reprise en février).",
  "items": [
   {
    "type": "fixture",
@@ -181,27 +181,27 @@
     {
      "home": "Strasbourg",
      "away": "Le Havre",
-     "time": "sam."
+     "time": "sam. 15h00"
     },
     {
      "home": "Clermont",
      "away": "Le Mans",
-     "time": "sam."
+     "time": "sam. 15h00"
     },
     {
      "home": "Brest",
      "away": "Rennes",
-     "time": "sam."
+     "time": "sam. 18h00"
     },
     {
      "home": "Lens",
      "away": "Auxerre",
-     "time": "sam."
+     "time": "sam. 18h00"
     },
     {
      "home": "Lille",
      "away": "Troyes",
-     "time": "sam."
+     "time": "sam. 18h00"
     },
     {
      "home": "Concarneau",
@@ -225,17 +225,17 @@
     {
      "home": "Les Ulis",
      "away": "Lorient",
-     "time": "dim."
+     "time": "dim. 15h00"
     },
     {
      "home": "Chambly",
      "away": "Monaco",
-     "time": "dim."
+     "time": "dim. 15h00"
     },
     {
      "home": "Bayonne",
      "away": "Nice",
-     "time": "dim."
+     "time": "dim. 15h00"
     },
     {
      "home": "Thaon",

@@ -1,5 +1,5 @@
 {
- "version": "2027-01-01 08:25",
+ "version": "2027-01-01 18:30",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -211,27 +211,27 @@
     {
      "home": "Strasbourg",
      "away": "Le Havre",
-     "time": "sam."
+     "time": "sam. 15h00"
     },
     {
      "home": "Clermont",
      "away": "Le Mans",
-     "time": "sam."
+     "time": "sam. 15h00"
     },
     {
      "home": "Brest",
      "away": "Rennes",
-     "time": "sam."
+     "time": "sam. 18h00"
     },
     {
      "home": "Lens",
      "away": "Auxerre",
-     "time": "sam."
+     "time": "sam. 18h00"
     },
     {
      "home": "Lille",
      "away": "Troyes",
-     "time": "sam."
+     "time": "sam. 18h00"
     },
     {
      "home": "Concarneau",
@@ -255,17 +255,17 @@
     {
      "home": "Les Ulis",
      "away": "Lorient",
-     "time": "dim."
+     "time": "dim. 15h00"
     },
     {
      "home": "Chambly",
      "away": "Monaco",
-     "time": "dim."
+     "time": "dim. 15h00"
     },
     {
      "home": "Bayonne",
      "away": "Nice",
-     "time": "dim."
+     "time": "dim. 15h00"
     },
     {
      "home": "Thaon",
@@ -508,27 +508,27 @@
     {
      "home": "Strasbourg",
      "away": "Le Havre",
-     "time": "sam."
+     "time": "sam. 15h00"
     },
     {
      "home": "Clermont",
      "away": "Le Mans",
-     "time": "sam."
+     "time": "sam. 15h00"
     },
     {
      "home": "Brest",
      "away": "Rennes",
-     "time": "sam."
+     "time": "sam. 18h00"
     },
     {
      "home": "Lens",
      "away": "Auxerre",
-     "time": "sam."
+     "time": "sam. 18h00"
     },
     {
      "home": "Lille",
      "away": "Troyes",
-     "time": "sam."
+     "time": "sam. 18h00"
     },
     {
      "home": "Concarneau",
