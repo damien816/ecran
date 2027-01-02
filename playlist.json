@@ -1,5 +1,5 @@
 {
- "version": "2027-01-01 18:30",
+ "version": "2027-01-02 08:23",
  "player": "1.4",
  "updateEveryMinutes": 3,
  "defaultDuration": 12,
@@ -30,19 +30,19 @@
   },
   {
    "type": "fixture",
-   "id": "affiche-monaco-nice",
+   "id": "affiche-lens-psg",
    "eyebrow": "Ligue 1 · 15e journée",
-   "home": "Monaco",
-   "away": "Nice",
-   "homeColor": "#e30613",
-   "awayColor": "#9e1b32",
-   "date": "Samedi 2 janvier · 21h00",
-   "place": "Stade Louis-II, Monaco",
+   "home": "Lens",
+   "away": "Paris SG",
+   "homeColor": "#e2001a",
+   "awayColor": "#1f6fd1",
+   "date": "Dimanche 3 janvier · 20h45",
+   "place": "Stade Bollaert-Delelis, Lens",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
    "duration": 10,
-   "to": "2027-01-02"
+   "to": "2027-01-03"
   },
   {
    "type": "video",
@@ -275,7 +275,7 @@
     }
    ],
    "to": "2027-01-10",
-   "note": "Thaon (National 2) : le club lorrain face à l'OM"
+   "note": "Thaon (National 2) reçoit l'OM au stade Marcel-Picot, près de Nancy"
   },
   {
    "type": "video",
@@ -337,19 +337,19 @@
   },
   {
    "type": "fixture",
-   "id": "affiche-monaco-nice",
+   "id": "affiche-lens-psg",
    "eyebrow": "Ligue 1 · 15e journée",
-   "home": "Monaco",
-   "away": "Nice",
-   "homeColor": "#e30613",
-   "awayColor": "#9e1b32",
-   "date": "Samedi 2 janvier · 21h00",
-   "place": "Stade Louis-II, Monaco",
+   "home": "Lens",
+   "away": "Paris SG",
+   "homeColor": "#e2001a",
+   "awayColor": "#1f6fd1",
+   "date": "Dimanche 3 janvier · 20h45",
+   "place": "Stade Bollaert-Delelis, Lens",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
    "duration": 10,
-   "to": "2027-01-02"
+   "to": "2027-01-03"
   },
   {
    "type": "scores",

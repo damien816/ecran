@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 18:30",
- "source": "Passage du vendredi 1/01 au soir. 16es de Coupe de France : horaires des 11 matchs des clubs de Ligue 1 confirmés par des sources officielles (fff.fr art. 18023 pour Endoume – Lyon, Concarneau – Paris SG et Thaon – Marseille ; rcstrasbourgalsace.fr, clermontfoot.com, sb29.bzh, rclens.fr, aja.fr, losc.fr, fclorient.bzh, asmonaco.com, ogcnice.com pour les autres). Les Ulis – Lorient se joue au Moustoir. Affiches du sam. 2/01 et 9 horaires de la 15e journée : ligue1.com (23/11 et 28/12) ; Brest – Marseille toujours annoncé à 17h00 sur sb29.bzh malgré la tempête Éric. Ligue 1, 14e journée : psg.fr, ligue1.com et maxifoot concordants, aucun match joué depuis. Coupes d'Europe : aucune journée à 7 jours près (reprise les 19-21/01). Pas de trêve internationale. Metz – Nancy lun. 4/01 à 20h45 (L'essentiel, Foot Mercato, reprise du passage du matin : ligue1.com). Omis : RE Virton (dernier match le 18/12, prochain le 17/01 : rtbf.be) ; dernier résultat du FC Metz (12/12, plus de 10 jours) ; repris du passage du matin : US Bassin de Longwy (dernier le 6/12, prochain le 21/02) ; Progrès Niederkorn, FC Differdange 03 et FC Rodange 91 (trêve, reprise en février).",
+ "updated": "2027-01-02 08:23",
+ "source": "Passage du samedi 2/01 au matin. J15 de Ligue 1 : ligue1.com (28/12) et lfp.fr (31/12) ; Paris FC - Le Havre dimanche 17h15 (parisfc.fr). Brest - Marseille maintenu à 17h00 : footballclubdemarseille.fr (2/01, 06h45), sb29.bzh. Ligue 1, 14e journée : psg.fr et maxifoot concordants, aucun match joué depuis. 16es de Coupe de France : horaires confirmés par des sources officielles au passage du 1/01, recoupés avec eurofootnews et actu-alt-plus ; Thaon - Marseille au stade Marcel-Picot (fff.fr art. 18037). Metz - Nancy lun. 4/01 à 20h45 (ligue1.com art. 6199). Coupes d'Europe : aucune journée à 7 jours près (reprise les 19-21/01). Pas de trêve internationale. Omis : RE Virton (dernier match le 18/12, prochain le 17/01 : rtbf.be) ; dernier résultat du FC Metz (12/12, plus de 10 jours) ; repris des passages précédents : US Bassin de Longwy (dernier le 6/12, prochain le 21/02), Progrès Niederkorn, FC Differdange 03 et FC Rodange 91 (trêve, reprise en février).",
  "items": [
   {
    "type": "fixture",
@@ -20,19 +20,19 @@
   },
   {
    "type": "fixture",
-   "id": "affiche-monaco-nice",
+   "id": "affiche-lens-psg",
    "eyebrow": "Ligue 1 · 15e journée",
-   "home": "Monaco",
-   "away": "Nice",
-   "homeColor": "#e30613",
-   "awayColor": "#9e1b32",
-   "date": "Samedi 2 janvier · 21h00",
-   "place": "Stade Louis-II, Monaco",
+   "home": "Lens",
+   "away": "Paris SG",
+   "homeColor": "#e2001a",
+   "awayColor": "#1f6fd1",
+   "date": "Dimanche 3 janvier · 20h45",
+   "place": "Stade Bollaert-Delelis, Lens",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
    "duration": 10,
-   "to": "2027-01-02"
+   "to": "2027-01-03"
   },
   {
    "type": "scores",
@@ -245,7 +245,7 @@
     }
    ],
    "to": "2027-01-10",
-   "note": "Thaon (National 2) : le club lorrain face à l'OM"
+   "note": "Thaon (National 2) reçoit l'OM au stade Marcel-Picot, près de Nancy"
   },
   {
    "type": "scores",
