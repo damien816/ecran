@@ -1,23 +1,7 @@
 {
- "updated": "2027-01-02 08:23",
- "source": "Passage du samedi 2/01 au matin. J15 de Ligue 1 : ligue1.com (28/12) et lfp.fr (31/12) ; Paris FC - Le Havre dimanche 17h15 (parisfc.fr). Brest - Marseille maintenu à 17h00 : footballclubdemarseille.fr (2/01, 06h45), sb29.bzh. Ligue 1, 14e journée : psg.fr et maxifoot concordants, aucun match joué depuis. 16es de Coupe de France : horaires confirmés par des sources officielles au passage du 1/01, recoupés avec eurofootnews et actu-alt-plus ; Thaon - Marseille au stade Marcel-Picot (fff.fr art. 18037). Metz - Nancy lun. 4/01 à 20h45 (ligue1.com art. 6199). Coupes d'Europe : aucune journée à 7 jours près (reprise les 19-21/01). Pas de trêve internationale. Omis : RE Virton (dernier match le 18/12, prochain le 17/01 : rtbf.be) ; dernier résultat du FC Metz (12/12, plus de 10 jours) ; repris des passages précédents : US Bassin de Longwy (dernier le 6/12, prochain le 21/02), Progrès Niederkorn, FC Differdange 03 et FC Rodange 91 (trêve, reprise en février).",
+ "updated": "2027-01-02 19:02",
+ "source": "Passage du samedi 2/01 au soir. Brest 2-1 Marseille terminé : coeurmarseillais.fr (compte rendu de 18h54), news.footeo.com (compte rendu de 18h56). Programme J15 : ligue1.com (28/12) et lfp.fr (31/12), recoupés avec wesportfr.com ; Paris FC - Le Havre dimanche 17h15 (report LFP du 23/11, footmercato et kickfootball). 16es de Coupe de France : horaires de sources officielles (passage du 1/01), recoupés ce soir avec eurofootnews et actu-alt-plus. Metz - Nancy lun. 4/01 à 20h45 (ligue1.com art. 6199). Coupes d'Europe : aucune journée à 7 jours près (reprise les 19-21/01). Pas de trêve internationale. Omis : RE Virton (dernier match le 18/12, prochain le 17/01 : revirton.be) ; dernier résultat du FC Metz (12/12) ; repris des passages précédents : US Bassin de Longwy (dernier le 6/12, prochain le 21/02), Progrès Niederkorn, FC Differdange 03 et FC Rodange 91 (trêve, reprise en février).",
  "items": [
-  {
-   "type": "fixture",
-   "id": "affiche-brest-om",
-   "eyebrow": "Ligue 1 · 15e journée",
-   "home": "Brest",
-   "away": "Marseille",
-   "homeColor": "#e2001a",
-   "awayColor": "#2faee0",
-   "date": "Samedi 2 janvier · 17h00",
-   "place": "Stade Francis-Le Blé, Brest",
-   "bg": "#101a2c",
-   "accent": "#ffd400",
-   "accentInk": "#101a2c",
-   "duration": 10,
-   "to": "2027-01-02"
-  },
   {
    "type": "fixture",
    "id": "affiche-lens-psg",
@@ -35,89 +19,52 @@
    "to": "2027-01-03"
   },
   {
+   "type": "fixture",
+   "id": "affiche-lemans-lyon",
+   "eyebrow": "Ligue 1 · 15e journée",
+   "home": "Le Mans",
+   "away": "Lyon",
+   "homeColor": "#c8102e",
+   "awayColor": "#1f4ea8",
+   "date": "Dimanche 3 janvier · 15h00",
+   "place": "Stade Marie-Marvingt, Le Mans",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 10,
+   "to": "2027-01-03"
+  },
+  {
    "type": "scores",
    "id": "l1-res",
    "eyebrow": "Ligue 1",
-   "title": "Les derniers résultats",
-   "when": "14e journée · 11 au 13 décembre",
+   "title": "Le match de 17h",
+   "when": "15e journée · samedi 2 janvier",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
    "duration": 16,
    "matches": [
     {
-     "home": "Auxerre",
-     "away": "Toulouse",
-     "hs": 1,
-     "as": 1
-    },
-    {
-     "home": "Paris SG",
-     "away": "Paris FC",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "home": "Nice",
-     "away": "Lens",
-     "hs": 1,
-     "as": 2
-    },
-    {
-     "home": "Angers",
-     "away": "Strasbourg",
-     "hs": 1,
-     "as": 0
-    },
-    {
      "home": "Brest",
-     "away": "Troyes",
-     "hs": 0,
-     "as": 1
-    },
-    {
-     "home": "Le Havre",
-     "away": "Le Mans",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "home": "Lorient",
-     "away": "Lille",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "home": "Rennes",
-     "away": "Monaco",
-     "hs": 4,
-     "as": 2
-    },
-    {
-     "home": "Lyon",
      "away": "Marseille",
-     "hs": 1,
-     "as": 2
+     "hs": 2,
+     "as": 1
     }
    ],
    "to": "2027-01-03"
   },
   {
    "type": "scores",
-   "id": "l1-prog",
+   "id": "l1-prog-sam",
    "eyebrow": "Ligue 1",
-   "title": "Le programme",
-   "when": "15e journée · 2 et 3 janvier",
+   "title": "Samedi soir",
+   "when": "15e journée · 2 janvier",
    "bg": "#101a2c",
    "accent": "#ffd400",
    "accentInk": "#101a2c",
    "duration": 16,
    "matches": [
-    {
-     "home": "Brest",
-     "away": "Marseille",
-     "time": "sam. 17h00"
-    },
     {
      "home": "Monaco",
      "away": "Nice",
@@ -137,7 +84,22 @@
      "home": "Lorient",
      "away": "Auxerre",
      "time": "sam. 21h00"
-    },
+    }
+   ],
+   "to": "2027-01-02",
+   "note": "Reprise après la trêve hivernale"
+  },
+  {
+   "type": "scores",
+   "id": "l1-prog-dim",
+   "eyebrow": "Ligue 1",
+   "title": "Dimanche",
+   "when": "15e journée · 3 janvier",
+   "bg": "#101a2c",
+   "accent": "#ffd400",
+   "accentInk": "#101a2c",
+   "duration": 16,
+   "matches": [
     {
      "home": "Le Mans",
      "away": "Lyon",
@@ -159,7 +121,6 @@
      "time": "dim. 20h45"
     }
    ],
-   "note": "Reprise après la trêve hivernale",
    "to": "2027-01-03"
   },
   {
